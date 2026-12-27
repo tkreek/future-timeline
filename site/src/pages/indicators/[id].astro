@@ -75,15 +75,15 @@ const inside = latestBands.filter(x => x.b && v.latest && v.latest.value >= x.b.
 
   <Chart type="fan" data={chartData} minHeight={300}
     title="What each scenario predicts"
-    subtitle={`Each line follows the expected value through ${fmtDate(bandEnd)}. The shaded 90% band shows where we expect nine in ten readings to fall under that scenario.${ind.scale === "log" ? " Equal steps on the vertical axis represent equal ratios." : ""}`}
+    subtitle={`Each colored line follows the expected value through ${fmtDate(bandEnd)}. The shaded 90% band shows where we expect nine in ten readings to fall under that scenario. Select a scenario to highlight its range.${ind.scale === "log" ? " Equal steps on the vertical axis represent equal ratios." : ""}`}
     ariaLabel={`Fan chart for ${ind.name}: three scenario bands with actual observations plotted on top`}
     table={{ columns: ["Date", "Actual", ...SIDS.map(sc => `${scenarioName(sc)} mid (90% band)`)], numeric: [1], rows: tableRows }}
     note={`Unit: ${ind.unit}${ind.transform !== "level" ? ` (${transformLabel.toLowerCase()})` : ""}. Source: ${ind.source.name}.${ind.baseline.note ? ` Baseline: ${ind.baseline.note.replace(/\.\s*$/, "")}.` : ""}`}>
     <ul slot="legend" class="legend">
-      {SIDS.map(sc => <li class={`s-${sc}`}><span class="sw-band"></span>{scenarioName(sc)}</li>)}
-      {v.points.length > 0 && <li><span class="sw-dot"></span>Observed</li>}
+      {SIDS.map(sc => <li class={`s-${sc}`}><button type="button" class="range-key" data-range={sc} aria-pressed="false"><span class="sw-band"></span>{scenarioName(sc)}</button></li>)}
+      {obs.length > 0 && <li><span class="sw-dot"></span>Observed</li>}
       <li><span class="sw-dot" style="background:var(--surface);border:2px solid var(--ink);box-shadow:none"></span>Baseline</li>
-      <li><span class="sw-dash"></span>Data cutoff</li>
+      {s.asOf >= start && s.asOf <= end && <li><span class="sw-dash"></span>Data cutoff</li>}
     </ul>
   </Chart>
 
@@ -108,9 +108,9 @@ const inside = latestBands.filter(x => x.b && v.latest && v.latest.value >= x.b.
               </tbody>
             </table>
           </div>
-          <p class="chart-note">Distance is (actual − expected) / σ, with σ = (high − low) / 3.29{ind.scale === "log" ? ", computed in log space" : ""}. Weight in scenario updates: {ind.weight}.</p>
+          <p class="chart-note">Distance shows how many standard deviations (σ) the reading sits above or below the midpoint. One σ equals the band width divided by 3.29{ind.scale === "log" ? ", computed in log space" : ""}. Weight in scenario updates: {ind.weight}.</p>
         </>
-      ) : <p class="muted">Awaiting first reading. The first reading will be compared against the bands here.</p>}
+      ) : <p class="muted">When the first reading arrives, we’ll compare it with each scenario’s expected range.</p>}
     </div>
     <div class="card">
       <h2 style="font-size:1.1rem">Why we chose these ranges</h2>
@@ -127,14 +127,14 @@ const inside = latestBands.filter(x => x.b && v.latest && v.latest.value >= x.b.
   </section>
 
   <section class="section">
-    <div class="section-head"><h2>Related questions</h2></div>
+    <div class="section-head"><h2>Related questions</h2><a href={href("forecasts/")}>All forecasts →</a></div>
     {related.length ? <div class="card" style="padding:6px 10px"><ForecastTable views={related} compact caption="Questions linked to this indicator" /></div>
       : <EmptyState title="No linked questions" body="Questions that reference this indicator will appear here." />}
   </section>
 
   {ev.length > 0 && (
     <section class="section">
-      <div class="section-head"><h2>Evidence</h2></div>
+      <div class="section-head"><h2>Evidence</h2><a href={href("evidence/")}>All evidence →</a></div>
       <div class="card" style="padding:8px 20px"><EvidenceList items={ev} highlight={`indicator:${ind.id}`} /></div>
     </section>
   )}

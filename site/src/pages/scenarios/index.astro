@@ -39,15 +39,15 @@ const note = readmeNote();
   </div>
 
   <section class="section">
-    <Chart type="scenario-history" data={chartData} title="Probability over time" subtitle="A dashed line shows the daily preview when available." ariaLabel="Line chart of scenario probabilities over time"
-      table={{ columns: ["Date", "Kind", ...SIDS.map(id => scenarioName(id)), "Note"], numeric: [2, 3, 4], rows: chartData.rows.map(r => [r.date, r.kind, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1), r.note]) }}>
+    <Chart type="scenario-history" data={chartData} title={chartData.rows.length < 2 && !chartData.nowcast ? "Starting probabilities" : "Probability over time"} subtitle={chartData.nowcast ? "The dashed line shows the daily preview." : undefined} ariaLabel="Scenario probabilities"
+      table={{ columns: ["Date", "Update", ...SIDS.map(id => scenarioName(id)), "Note"], numeric: [2, 3, 4], rows: [...chartData.rows, ...(chartData.nowcast ? [{ ...chartData.nowcast, kind: "Daily preview", note: "Pending weekly review" }] : [])].map(r => [r.date, r.kind === "prior" ? "Starting estimate" : r.kind, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1), r.note]) }}>
       <ul slot="legend" class="legend">{SIDS.map(id => <li class={`s-${id}`}><span class="sw-line"></span>{scenarioName(id)}</li>)}{chartData.nowcast && <li><span class="sw-dash"></span>Daily preview</li>}</ul>
     </Chart>
   </section>
 
   <section class="section">
-    <div class="section-head"><h2>Signpost board</h2><a href={href("indicators/")}>All indicators →</a></div>
-    <p class="muted" style="max-width:760px">Which scenario's predicted path each indicator's latest reading sits closest to.</p>
+    <div class="section-head"><h2>Which indicators fit each scenario?</h2><a href={href("indicators/")}>All indicators →</a></div>
+    <p class="muted" style="max-width:760px">We group indicators by the scenario closest to their latest reading.</p>
     {inds.some(v => v.closest) ? (
       <div class="grid grid-3">
         {SIDS.map(id => {
@@ -59,7 +59,7 @@ const note = readmeNote();
                 <ul style="list-style:none;padding:0;margin:0;font-size:0.9rem">
                   {list.map(v => <li style="padding:6px 0;border-top:1px solid var(--grid);display:flex;justify-content:space-between;gap:10px"><a href={href(`indicators/${v.ind.id}/`)}>{v.ind.name}</a><span class="num muted" style="white-space:nowrap">{v.latest ? fmtValue(v.latest.value, v.ind.unit) : ""}</span></li>)}
                 </ul>
-              ) : <p class="muted" style="font-size:0.88rem">No indicators currently closest.</p>}
+              ) : <p class="muted" style="font-size:0.88rem">No readings are closest to this scenario yet.</p>}
             </div>
           );
         })}

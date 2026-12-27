@@ -53,16 +53,16 @@ const f3 = (x: number | null | undefined) => (x == null ? "–" : x.toFixed(3));
           <p class="chart-note">Dashed line: 0.25, the score of always saying 50%.</p>
           <details class="table-view"><summary>Table view</summary><div class="table-wrap"><table><thead><tr><th>Forecaster</th><th class="n">Brier</th><th>Basis</th></tr></thead><tbody>{bars.map(b => <tr><td>{b[0]}</td><td class="n">{f3(b[1])}</td><td>{b[2]}</td></tr>)}</tbody></table></div></details>
         </figure>
-        <Chart type="calibration" data={{ bins: tr!.calibration }} title="Calibration" subtitle="Of the questions we gave about X%, how many happened? Dots on the dashed diagonal mean well calibrated; dot size is the number of questions."
+        <Chart type="calibration" data={{ bins: tr!.calibration }} title="Calibration" subtitle="Do events happen as often as we predict? On the dashed line, forecasts match outcomes. Larger dots represent more questions."
           ariaLabel="Calibration plot of forecast probability against observed frequency" minHeight={300}
-          table={{ columns: ["Bin", "Avg forecast", "Observed", "n"], numeric: [1, 2, 3], rows: tr!.calibration.map(c => [c.bin, pct(c.predicted), c.observed == null ? "–" : pct(c.observed), c.n]) }} />
+          table={{ columns: ["Group", "Average forecast", "Observed", "Questions"], numeric: [1, 2, 3], rows: tr!.calibration.map(c => [c.bin, pct(c.predicted), c.observed == null ? "–" : pct(c.observed), c.n]) }} />
       </div>
       <section class="section">
         <div class="section-head"><h2>Resolved questions</h2></div>
         <div class="card" style="padding:6px 10px">
           <div class="table-wrap">
             <table>
-              <thead><tr><th scope="col">Question</th><th scope="col">Outcome</th><th scope="col" class="n">Final forecast</th><th scope="col" class="n">Time-avg Brier</th><th scope="col" class="n">Market</th></tr></thead>
+              <thead><tr><th scope="col">Question</th><th scope="col">Outcome</th><th scope="col" class="n">Final forecast</th><th scope="col" class="n">Average Brier score</th><th scope="col" class="n">Market</th></tr></thead>
               <tbody>
                 {tr!.perQuestion.map(r => (
                   <tr>

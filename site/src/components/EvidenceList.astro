@@ -5,10 +5,11 @@ import { href } from "../lib/url.ts";
 import { fmtDate, categoryLabel } from "../lib/format.ts";
 interface Props { items: Evidence[]; filterable?: boolean; highlight?: string }
 const { items, filterable = false, highlight } = Astro.props;
+const titles = new Map(site().questions.map(q => [q.id, q.title]));
 const indName = new Map(site().indicators.map(i => [i.id, i.name]));
 function targetLink(t: string) {
   const [kind, id] = t.split(":");
-  if (kind === "question") return { url: href(`forecasts/${id}/`), label: id };
+  if (kind === "question") return { url: href(`forecasts/${id}/`), label: titles.get(id) ?? id };
   if (kind === "indicator") return { url: href(`indicators/${id}/`), label: indName.get(id) ?? id };
   return { url: href(`scenarios/${id}/`), label: scenarioName(id) };
 }
@@ -41,7 +42,7 @@ const strength = ["", "weak", "moderate", "strong"];
         </div>
       )}
       {e.observation && (
-        <p class="muted" style="font-size:0.8rem;margin-top:6px">Observation recorded: <a href={href(`indicators/${e.observation.indicatorId}/`)}>{indName.get(e.observation.indicatorId) ?? e.observation.indicatorId}</a> = {e.observation.value} ({fmtDate(e.observation.date)})</p>
+        <p class="muted" style="font-size:0.8rem;margin-top:6px">Reading for <a href={href(`indicators/${e.observation.indicatorId}/`)}>{indName.get(e.observation.indicatorId) ?? e.observation.indicatorId}</a> = {e.observation.value} ({fmtDate(e.observation.date)})</p>
       )}
     </li>
   ))}

@@ -47,14 +47,14 @@ const ev = evidenceFor(`scenario:${id}`).slice(0, 12);
   </div>
   <div class="grid grid-main">
     <div style="min-width:0">
-      <Chart type="scenario-history" data={chartData} title={`${sc.name} over time`} subtitle="Other scenarios in gray for context." ariaLabel={`Line chart of ${sc.name} probability over time, with the other scenarios de-emphasised`}
-        table={{ columns: ["Date", ...SIDS.map(x => scenarioName(x))], numeric: [1, 2, 3], rows: chartData.rows.map(r => [r.date, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1)]) }} />
+      <Chart type="scenario-history" data={chartData} title={chartData.rows.length === 1 && !chartData.nowcast ? "Starting probabilities" : `${sc.name} over time`} subtitle={chartData.rows.length === 1 && !chartData.nowcast ? SIDS.map(x => `${scenarioName(x)} ${pct(cur.probs[x])}`).join(" · ") : "Gray lines show the other scenarios."} ariaLabel="Scenario probabilities"
+        table={{ columns: ["Date", ...SIDS.map(x => scenarioName(x))], numeric: [1, 2, 3], rows: [...chartData.rows, ...(chartData.nowcast ? [{ ...chartData.nowcast, date: `${chartData.nowcast.date} (preview)` }] : [])].map(r => [r.date, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1)]) }} />
       {doc ? <article class="prose section" style="margin-top:32px"><Fragment set:html={doc} /></article> : <p class="muted section">The full scenario essay is still to come.</p>}
     </div>
     <aside style="min-width:0;display:grid;gap:16px;align-content:start">
       <div class="card">
-        <h2 style="font-size:1.05rem">Signposts</h2>
-        <p class="muted" style="font-size:0.85rem">Indicators ranked by how close their latest reading is to this scenario's path (in σ).</p>
+        <h2 style="font-size:1.05rem">Indicators to watch</h2>
+        <p class="muted" style="font-size:0.85rem">Indicators ranked by how close their latest reading is to this scenario's path, measured in standard deviations.</p>
         {inds.length ? (
           <ul style="list-style:none;padding:0;margin:0;font-size:0.88rem">
             {inds.map(v => {

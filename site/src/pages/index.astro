@@ -20,6 +20,9 @@ const chartData = {
   names,
   short: Object.fromEntries(SIDS.map(id => [id, scenarioShort(id)])),
 };
+const leader = [...SIDS].sort((a, b) => cur.probs[b] - cur.probs[a])[0];
+const leaders = SIDS.filter(id => cur.probs[id] === cur.probs[leader]);
+const snapshot = chartData.rows.length < 2 && !chartData.nowcast;
 const views = allQuestionViews();
 const open = views.filter(v => !v.resolved);
 const movers = open.filter(v => v.d7 != null && Math.abs(v.d7) >= 0.001).sort((a, b) => Math.abs(b.d7!) - Math.abs(a.d7!)).slice(0, 5);
@@ -32,47 +35,40 @@ const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
 ---
 <Base section="">
   <header class="page-head">
-    <span class="kicker">The 2027 Monitor · Data as of {fmtDate(s.asOf)}</span>
-    <h1>Which 2027 are we heading into?</h1>
-    <p class="dek">A living, scored forecast of AI's impact on 2027. Three scenarios, tracked indicators with predicted paths, and dated questions, updated every week and graded against reality and prediction markets.</p>
+    <span class="kicker">Data as of {fmtDate(s.asOf)}</span>
+    <h1>How will AI change 2027?</h1>
+    <p class="dek">We use {inds.length || "key"} indicators to update {views.length || "our"} forecasts every week. <a href={href("track-record/")}>Track our accuracy →</a></p>
   </header>
 
   <section class="grid grid-main" aria-labelledby="scen-h">
     <div style="min-width:0">
       <div class="card" style="padding-bottom:12px">
-        <h2 id="scen-h" class="sr-only">Scenario probabilities</h2>
+        <h2 id="scen-h">{leaders.length === 1 ? `${scenarioName(leader)} leads at ${pct(cur.probs[leader])}` : "Scenario probabilities are tied at the top"}</h2>
+        {leaders.length === 1 && <p class="lead-summary">{s.scenarios.find(sc => sc.id === leader)?.summary}</p>}
         <div class="prob-row">
           {SIDS.map(id => (
             <a class="p" href={href(`scenarios/${id}/`)} style="color:inherit;text-decoration:none">
               <span class={`n s-${id}`}><span class="sw" aria-hidden="true"></span>{scenarioName(id)}</span>
               <span class="v">{pct(cur.probs[id])}</span>
-              {prev && <span class="d muted"><Delta d={cur.probs[id] - prev.probs[id]} /> pts on the week</span>}
+              {prev && <span class="d muted"><Delta d={cur.probs[id] - prev.probs[id]} /> pts since last update</span>}
             </a>
           ))}
         </div>
-        <Chart type="scenario-history" data={chartData} bare minHeight={260}
-          ariaLabel="Line chart of scenario probabilities over time"
-          table={{ columns: ["Date", "Kind", ...SIDS.map(id => scenarioName(id))], numeric: [2, 3, 4],
-            rows: [...chartData.rows.map(r => [r.date, r.kind, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1)]),
-              ...(chartData.nowcast ? [[chartData.nowcast.date, "nowcast (provisional)", pct(chartData.nowcast.steady, 1), pct(chartData.nowcast.acceleration, 1), pct(chartData.nowcast.turbulence, 1)]] : [])] }}>
-          <ul slot="legend" class="legend">
-            {SIDS.map(id => <li class={`s-${id}`}><span class="sw-line"></span>{scenarioName(id)}</li>)}
-            {chartData.nowcast && <li><span class="sw-dash"></span>Provisional nowcast</li>}
-          </ul>
-        </Chart>
-        <p class="chart-note">{cur.kind === "prior" ? "Showing lock-date priors. " : `Official numbers from the weekly update of ${fmtDate(cur.date)}. `}{chartData.nowcast ? `Dashed segment: the daily nowcast for ${fmtDate(chartData.nowcast.date)}, provisional until the next weekly review.` : ""}</p>
+        <Chart type="scenario-history" data={chartData} bare minHeight={snapshot ? 14 : 260}
+          ariaLabel={snapshot ? "Starting scenario probabilities" : "Scenario probabilities over time"}
+          table={{ columns: ["Date", "Update", ...SIDS.map(id => scenarioName(id))], numeric: [2, 3, 4],
+            rows: [...chartData.rows.map(r => [r.date, r.kind === "prior" ? "Starting estimate" : r.kind === "override" ? "Reviewer override" : "Weekly review", pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1)]),
+              ...(chartData.nowcast ? [[chartData.nowcast.date, "Daily preview", pct(chartData.nowcast.steady, 1), pct(chartData.nowcast.acceleration, 1), pct(chartData.nowcast.turbulence, 1)]] : [])] }} />
+        <p class="chart-note">{cur.kind === "prior" ? "Starting estimates. Weekly updates begin after Jan 7, 2027." : `Official forecast · ${fmtDate(cur.date)}`}{chartData.nowcast && ` The dashed line previews the ${fmtDate(chartData.nowcast.date)} estimate before review.`}</p>
+        <a class="explore" href={href("scenarios/")}>Compare the three scenarios →</a>
       </div>
-      <div class="card" style="margin-top:16px">
-        <span class="kicker">Latest daily brief</span>
-        {brief ? (
-          <>
-            <h3><a href={href(`briefs/${brief.slug}/`)}>{brief.meta.headline}</a></h3>
-            <p class="muted" style="font-size:0.8rem;margin-bottom:6px">{fmtDate(brief.meta.date)}</p>
-            <p style="font-size:0.9rem">{excerpt(brief.body, 200)}</p>
-            <a href={href("briefs/")} style="font-size:0.85rem">All briefs →</a>
-          </>
-        ) : <p class="muted" style="font-size:0.9rem">Daily briefs begin with the first daily run.</p>}
-      </div>
+      {brief && (<div class="card" style="margin-top:16px">
+        <span class="kicker">Daily brief</span>
+        <h3><a href={href(`briefs/${brief.slug}/`)}>{brief.meta.headline}</a></h3>
+        <p class="muted" style="font-size:0.8rem;margin-bottom:6px">{fmtDate(brief.meta.date)}</p>
+        <p style="font-size:0.9rem">{excerpt(brief.body, 200)}</p>
+        <a href={href("briefs/")} style="font-size:0.85rem">All briefs →</a>
+      </div>)}
     </div>
 
     <aside class="grid" style="align-content:start;gap:16px">
@@ -83,7 +79,7 @@ const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
             <h3><a href={href(`reviews/${review.slug}/`)}>{review.meta.headline}</a></h3>
             <p class="muted" style="font-size:0.85rem">Weekly review {review.meta.week}{review.meta.date ? `, ${fmtDate(review.meta.date)}` : ""}</p>
           </>
-        ) : <p class="muted" style="font-size:0.9rem">No weekly review yet. The first one lands after the forecast lock on Jan 7, 2027.</p>}
+        ) : <p class="muted" style="font-size:0.9rem">The starting forecasts lock on Jan 7, 2027. The first Sunday review will explain which odds changed and why.</p>}
         {movers.length > 0 ? (
           <>
             <h4 style="font-size:0.8rem;color:var(--ink-2);margin:12px 0 6px;font-weight:600">Biggest 7-day moves</h4>
@@ -96,14 +92,22 @@ const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
               ))}
             </ul>
           </>
-        ) : <p class="muted" style="font-size:0.85rem;margin-top:8px">No forecast moves in the last 7 days.</p>}
+        ) : review && <p class="muted">No forecasts moved in the past seven days.</p>}
+        <a class="explore" href={href("reviews/")}>Weekly reviews →</a>
+      </div>
+      <div class="card">
+        <span class="kicker">What to watch next</span>
+        {upcoming.length ? upcoming.slice(0, 2).map(r => (
+          <a class="next-release" href={r.url}><time datetime={r.date}>{fmtDate(r.date, { year: false })}</time>{r.name}</a>
+        )) : <p>New release dates will appear as sources announce them.</p>}
+        <a class="explore" href="#calendar">Release calendar ↓</a>
       </div>
     </aside>
   </section>
 
   <section class="section" aria-labelledby="ind-h">
     <div class="section-head">
-      <h2 id="ind-h">Indicators: which world is the data in?</h2>
+      <h2 id="ind-h">Signals to watch</h2>
       <a href={href("indicators/")}>All indicators →</a>
     </div>
     {inds.length ? (
@@ -116,14 +120,14 @@ const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
   <section class="section grid grid-main" aria-label="Forecasts and calendar">
     <div style="min-width:0">
       <div class="section-head">
-        <h2>Forecasts resolving soonest</h2>
+        <h2>Next questions due</h2>
         <a href={href("forecasts/")}>All {views.length || ""} questions →</a>
       </div>
       {tableViews.length ? <div class="card" style="padding:6px 10px"><ForecastTable views={tableViews} compact caption="Open forecasts resolving soonest" /></div>
         : <EmptyState title="No forecast questions yet" body="Questions are drafted before the lock on Jan 7, 2027." />}
     </div>
     <div style="min-width:0">
-      <div class="section-head"><h2>Upcoming releases</h2></div>
+      <div class="section-head"><h2 id="calendar">Upcoming releases</h2></div>
       {upcoming.length ? (
         <ul class="feed card" style="padding:4px 18px">
           {upcoming.map(r => (
@@ -139,7 +143,7 @@ const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
             </li>
           ))}
         </ul>
-      ) : <EmptyState title="No upcoming releases listed" body="The data-release calendar lives in model/calendar.yaml." />}
+      ) : <EmptyState title="No upcoming releases listed" body="We’ll list upcoming releases and the forecasts they could affect as dates become available." />}
     </div>
   </section>
 </Base>

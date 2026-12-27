@@ -87,6 +87,23 @@ function scenarioHistory(host: HTMLElement, d: ScenarioData, C: Colors) {
   const allVals = d.rows.flatMap(r => SIDS.map(s => r[s])).concat(d.nowcast ? SIDS.map(s => d.nowcast![s]) : []);
   const ymax = Math.min(1, Math.ceil((Math.max(...allVals) + 0.06) * 10) / 10);
   const color = (s: SidT) => (d.emphasis && s !== d.emphasis ? C.ink3 : C[s]);
+  if (d.rows.length === 1 && !d.nowcast) {
+    // A single date describes a distribution, not a trend.
+    host.style.minHeight = "0";
+    const bar = document.createElement("div");
+    bar.className = "segbar thin snapshot";
+    for (const id of SIDS) {
+      const part = document.createElement("span");
+      part.className = `seg s-${id}`;
+      part.style.flex = String(last[id]);
+      part.tabIndex = 0;
+      part.dataset.tip = `${fmtD(D(last.date))};;${pct(last[id])}|${d.names[id]}`;
+      part.setAttribute("aria-label", `${d.names[id]} ${pct(last[id])}`);
+      bar.append(part);
+    }
+    host.append(bar);
+    return;
+  }
   const order = d.emphasis ? [...SIDS.filter(s => s !== d.emphasis), d.emphasis] : SIDS;
   const marks: Plot.Markish[] = [Plot.gridY({ stroke: C.grid, strokeOpacity: 1, ticks: 5 }), Plot.ruleY([0], { stroke: C.axis })];
   for (const s of order) {
@@ -100,8 +117,8 @@ function scenarioHistory(host: HTMLElement, d: ScenarioData, C: Colors) {
     marks.push(Plot.dot([{ date: D(last.date), p: last[s] }], { x: "date", y: "p", r: 4, fill: color(s), stroke: C.surface, strokeWidth: 2 }));
   }
   const plot = Plot.plot({
-    width, height: d.height ?? (narrow ? 260 : 320), marginLeft: 40, marginRight: narrow ? 52 : 130, marginTop: 14, marginBottom: 28,
-    x: { type: "utc", label: null, ticks: narrow ? 4 : 7 },
+    width, height: d.height ?? (narrow ? 260 : 320), marginLeft: 40, marginRight: narrow ? 52 : 130, marginTop: 14, marginBottom: 42,
+    x: { type: "utc", label: null, ticks: narrow ? 3 : 6 },
     y: { domain: [0, ymax], label: null, tickFormat: (v: number) => `${Math.round(v * 100)}%`, tickSize: 0, ticks: 5 },
     style: baseStyle(C), marks,
   }) as unknown as PlotLike;
@@ -118,7 +135,7 @@ function scenarioHistory(host: HTMLElement, d: ScenarioData, C: Colors) {
     const isNow = !!d.nowcast && i === d.rows.length;
     const r = isNow ? d.nowcast! : d.rows[i];
     const rows: TipRow[] = [...SIDS].sort((a, b) => r[b] - r[a]).map(s => ({ color: C[s], label: d.names[s], value: pct(r[s]), y: r[s], key: isNow ? "dash" : "line" }));
-    const kind = isNow ? "Provisional nowcast" : (d.rows[i].kind === "prior" ? "Prior" : d.rows[i].kind === "override" ? "Override" : "Weekly update");
+    const kind = isNow ? "Daily preview" : (d.rows[i].kind === "prior" ? "Starting estimate" : d.rows[i].kind === "override" ? "Override" : "Weekly update");
     return { title: `${fmtD(xs[i])} · ${kind}`, rows, note: isNow ? "Not official until the weekly review." : d.rows[i].note || undefined };
   }, { label: "Scenario probabilities over time" });
 }
@@ -137,7 +154,7 @@ function stepAt<T extends { t: number; p: number }>(arr: T[], t: number): number
   return v;
 }
 function questionHistory(host: HTMLElement, d: QuestionData, C: Colors) {
-  if (!d.points.length) return empty(host, "No forecast history yet. The first official forecast is written at the weekly update.");
+  if (!d.points.length) return empty(host, "No forecast history yet. The first weekly review will start the timeline.");
   const width = host.clientWidth, narrow = width < 520;
   const open = d.status === "open";
   const pts = d.points.map(p => ({ ...p, t: D(p.date).getTime() }));
@@ -146,6 +163,28 @@ function questionHistory(host: HTMLElement, d: QuestionData, C: Colors) {
   const line = open && asOfT > lastP.t ? [...pts, { ...lastP, t: asOfT, date: d.asOf }] : pts;
   const mk = d.market.map(m => ({ ...m, t: D(m.date).getTime() })).sort((a, b) => a.t - b.t);
   const resT = D(d.resolutionDate).getTime();
+  if (pts.length === 1 && mk.length <= 1 && !d.evidence.length && line.length === 1) {
+    host.style.minHeight = "0";
+    const series = [{ name: "Our forecast", p: lastP.p, color: C.ink, t: lastP.t }];
+    if (mk.length) series.push({ name: d.marketLabel, ...mk[0], color: C.ink3 });
+    for (const row of series) {
+      const track = document.createElement("div");
+      track.className = "comparison";
+      track.tabIndex = 0;
+      track.dataset.tip = `${fmtD(row.t)};;${pct(row.p)}|${row.name}`;
+      const label = document.createElement("span");
+      label.textContent = row.name;
+      const meter = document.createElement("span");
+      meter.className = "meter";
+      const fill = document.createElement("span");
+      fill.style.width = `${row.p * 100}%`;
+      fill.style.background = row.color;
+      meter.append(fill);
+      track.append(label, meter, pct(row.p));
+      host.append(track);
+    }
+    return;
+  }
   const x0 = pts[0].t - 3 * 86400000;
   // Show the runway to resolution, but don't let a distant date squash the history into a sliver.
   const span = Math.max(asOfT, lastP.t) - pts[0].t;
@@ -160,7 +199,7 @@ function questionHistory(host: HTMLElement, d: QuestionData, C: Colors) {
   ];
   const refs: { t: number; label: string }[] = [];
   if (open && resT <= x1) refs.push({ t: resT, label: `Resolves ${fmtD(resT).replace(/, \d{4}$/, "")}` });
-  if (open && asOfT < resT - 20 * 86400000 && asOfT > pts[0].t) refs.push({ t: asOfT, label: "Today" });
+  if (open && asOfT < resT - 20 * 86400000 && asOfT > pts[0].t) refs.push({ t: asOfT, label: "Data cutoff" });
   for (const r of refs) marks.push(Plot.ruleX([new Date(r.t)], { stroke: C.ink2, strokeWidth: 1.5, strokeDasharray: "6,4" }));
   if (mk.length) {
     marks.push(Plot.line(mk.map(m => ({ x: new Date(m.t), y: m.p })), { x: "x", y: "y", stroke: C.ink3, strokeWidth: 1.5, curve: "step-after" }));
@@ -177,16 +216,16 @@ function questionHistory(host: HTMLElement, d: QuestionData, C: Colors) {
   const endPt = line[line.length - 1];
   marks.push(Plot.dot([{ x: new Date(endPt.t), y: endPt.p }], { x: "x", y: "y", r: 4.5, fill: C.ink, stroke: C.surface, strokeWidth: 2 }));
   const plot = Plot.plot({
-    width, height: narrow ? 260 : 320, marginLeft: 40, marginRight: narrow ? 44 : 96, marginTop: 22, marginBottom: 28,
-    x: { type: "utc", domain: [new Date(x0), new Date(x1)], label: null, ticks: narrow ? 4 : 8 },
+    width, height: narrow ? 260 : 320, marginLeft: 40, marginRight: narrow ? 44 : 96, marginTop: narrow && clipped ? 34 : 22, marginBottom: 42,
+    x: { type: "utc", domain: [new Date(x0), new Date(x1)], label: null, ticks: narrow ? 3 : 7 },
     y: { domain: [0, 1], label: null, tickFormat: (v: number) => `${Math.round(v * 100)}%`, tickSize: 0, ticks: [0, 0.25, 0.5, 0.75, 1] },
     r: { type: "identity" },
     style: baseStyle(C), marks,
   }) as unknown as PlotLike;
   host.append(plot);
   const x = plot.scale("x")!, y = plot.scale("y")!;
-  if (clipped) svgText(plot, x.apply(new Date(x1)), 8, [{ text: `Resolves ${fmtD(resT)} →`, fill: C.ink2 }], "end", 11);
-  for (const r of refs) svgText(plot, x.apply(new Date(r.t)), 8, [{ text: r.label, fill: C.ink2 }], r.t === resT ? "end" : "middle", 11).setAttribute("dx", r.t === resT ? "-4" : "0");
+  if (clipped) svgText(plot, width - 4, 8, [{ text: `Resolves ${fmtD(resT)} →`, fill: C.ink2 }], "end", 11);
+  for (const r of refs) svgText(plot, x.apply(new Date(r.t)), narrow && clipped ? 21 : 8, [{ text: r.label, fill: C.ink2 }], r.t === resT ? "end" : "middle", 11).setAttribute("dx", r.t === resT ? "-4" : "0");
   const ends = [{ y: y.apply(endPt.p), parts: [{ text: pct(endPt.p), weight: 700, fill: C.ink }, ...(narrow ? [] : [{ text: open ? " Forecast" : " Final", fill: C.ink2 }])] }];
   if (mk.length && !narrow) ends.push({ y: y.apply(mk[mk.length - 1].p), parts: [{ text: pct(mk[mk.length - 1].p), weight: 600, fill: C.ink2 }, { text: " Market", fill: C.ink2 }] });
   const endX = x.apply(new Date(Math.max(endPt.t, mk.length ? mk[mk.length - 1].t : 0))) + 10;
@@ -227,13 +266,13 @@ function fan(host: HTMLElement, d: FanData, C: Colors) {
   if (!log && lo < 0 && hi > 0) marks.push(Plot.ruleY([0], { stroke: C.axis }));
   for (const s of SIDS) {
     const p = paths[s].map(b => ({ x: new Date(b.t), low: b.low, mid: b.mid, high: b.high }));
-    marks.push(Plot.areaY(p, { x: "x", y1: "low", y2: "high", fill: C[s], fillOpacity: 0.13 }));
+    marks.push(Plot.areaY(p, { className: `range-${s}`, x: "x", y1: "low", y2: "high", fill: C[s], fillOpacity: 0.13 }));
   }
   for (const s of SIDS) {
     const p = paths[s].map(b => ({ x: new Date(b.t), low: b.low, mid: b.mid, high: b.high }));
-    marks.push(Plot.line(p, { x: "x", y: "low", stroke: C[s], strokeWidth: 1, strokeOpacity: 0.5 }));
-    marks.push(Plot.line(p, { x: "x", y: "high", stroke: C[s], strokeWidth: 1, strokeOpacity: 0.5 }));
-    marks.push(Plot.line(p, { x: "x", y: "mid", stroke: C[s], strokeWidth: 1.5 }));
+    marks.push(Plot.line(p, { className: `range-${s}`, x: "x", y: "low", stroke: C[s], strokeWidth: 1, strokeOpacity: 0.5 }));
+    marks.push(Plot.line(p, { className: `range-${s}`, x: "x", y: "high", stroke: C[s], strokeWidth: 1, strokeOpacity: 0.5 }));
+    marks.push(Plot.line(p, { className: `range-${s}`, x: "x", y: "mid", stroke: C[s], strokeWidth: 1.5 }));
   }
   const asOfT = D(d.asOf).getTime();
   if (asOfT >= t0 && asOfT <= t1) marks.push(Plot.ruleX([new Date(asOfT)], { stroke: C.ink2, strokeWidth: 1.5, strokeDasharray: "6,4" }));
@@ -246,21 +285,36 @@ function fan(host: HTMLElement, d: FanData, C: Colors) {
   marks.push(Plot.dot([{ x: new Date(bT), y: d.ind.baseline.value }], { x: "x", y: "y", r: 5, fill: C.surface, stroke: C.ink, strokeWidth: 2 }));
   const yTick = (v: number) => fmtTick(v, d.ind.unit);
   const plot = Plot.plot({
-    width, height: narrow ? 300 : 420, marginLeft: 52, marginRight: narrow ? 16 : 100, marginTop: 24, marginBottom: 30,
-    x: { type: "utc", domain: [new Date(t0), new Date(t1)], label: null, ticks: narrow ? 4 : 8 },
+    width, height: narrow ? 300 : 420, marginLeft: 52, marginRight: narrow ? 16 : 100, marginTop: 24, marginBottom: 42,
+    x: { type: "utc", domain: [new Date(t0), new Date(t1)], label: null, ticks: narrow ? 3 : 7 },
     y: { type: log ? "log" : "linear", domain: [lo, hi], label: null, tickFormat: yTick, tickSize: 0, ticks: yt },
     style: baseStyle(C), marks,
   }) as unknown as PlotLike;
   host.append(plot);
   const x = plot.scale("x")!, y = plot.scale("y")!;
-  if (asOfT >= t0 && asOfT <= t1) svgText(plot, x.apply(new Date(asOfT)), 10, [{ text: "Today", fill: C.ink2 }], "middle", 11);
-  svgText(plot, x.apply(new Date(bT)), y.apply(d.ind.baseline.value) + 16, [{ text: "Baseline", fill: C.ink2 }], "middle", 11);
+  if (asOfT >= t0 && asOfT <= t1) svgText(plot, x.apply(new Date(asOfT)), 10, [{ text: "Data cutoff", fill: C.ink2 }], "middle", 11);
+
   if (!narrow) {
     endLabels(plot, SIDS.filter(s => paths[s].length).map(s => {
       const b = paths[s][paths[s].length - 1];
       return { y: y.apply(b.mid), parts: [{ text: (d.short ?? d.names)[s], fill: C.ink2 }] };
     }), x.apply(new Date(t1)) + 8, 14);
   }
+  // Keep the selected range across redraws, including theme switches.
+  const keys = Array.from(host.closest("figure")!.querySelectorAll<HTMLButtonElement>("[data-range]"));
+  function highlight(selected?: string) {
+    for (const key of keys) {
+      const id = key.dataset.range;
+      key.setAttribute("aria-pressed", String(id === selected));
+      for (const mark of plot.querySelectorAll(`.range-${id}`)) {
+        mark.setAttribute("opacity", selected && id !== selected ? "0.16" : "1");
+      }
+    }
+  }
+  for (const key of keys) {
+    key.onclick = () => highlight(key.getAttribute("aria-pressed") === "true" ? undefined : key.dataset.range);
+  }
+  highlight(keys.find(key => key.getAttribute("aria-pressed") === "true")?.dataset.range);
   // crosshair stops: observations, checkpoints and a monthly grid
   const grid = new Set<number>([...obs.map(o => o.t), ...SIDS.flatMap(s => paths[s].map(b => b.t))].filter(t => t >= t0 && t <= t1));
   for (let dt = new Date(t0); dt.getTime() <= t1; dt = new Date(Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth() + 1, 1))) grid.add(Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth(), 1));
@@ -274,7 +328,7 @@ function fan(host: HTMLElement, d: FanData, C: Colors) {
     if (o) rows.push({ color: C.ink, label: o.method === "manual" ? "Actual (manual)" : "Actual", value: fmtV(o.value, d.ind.unit), y: o.value, key: "dot" });
     if (t >= firstBand) for (const s of SIDS) {
       const b = bandAt(d.ind, s, iso);
-      if (b) rows.push({ color: C[s], label: `${d.names[s]} (${fmtV(b.low, d.ind.unit)}–${fmtV(b.high, d.ind.unit)})`, value: fmtV(b.mid, d.ind.unit), y: b.mid });
+      if (b) rows.push({ color: C[s], label: `${d.short?.[s] ?? d.names[s]} · 90% range ${fmtV(b.low, d.ind.unit)}–${fmtV(b.high, d.ind.unit)}`, value: fmtV(b.mid, d.ind.unit), y: b.mid });
     }
     if (!rows.length) rows.push({ color: C.ink3, label: "No observation", value: "–" });
     return { title: fmtD(t) + (t === bT ? " · Baseline" : ""), rows, note: o?.note };
@@ -301,7 +355,7 @@ function calibration(host: HTMLElement, d: CalData, C: Colors) {
   }) as unknown as PlotLike;
   host.append(plot);
   nearestPoint(host, plot, pts.map(p => ({ x: p.predicted, y: p.observed! })), (i) => ({
-    title: `Bin ${pts[i].bin}`,
+    title: `Probability group ${pts[i].bin}`,
     rows: [
       { color: C.accent, label: "observed", value: pct(pts[i].observed), key: "dot" },
       { color: C.ink2, label: "average forecast", value: pct(pts[i].predicted), key: "dash" },

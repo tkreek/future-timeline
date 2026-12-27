@@ -27,11 +27,13 @@ const mh = s.marketHistory.filter(m => m.questionId === q.id);
 const byDay = new Map<string, number[]>();
 for (const m of [...mh, ...v.quotes]) { const d = m.fetchedAt.slice(0, 10); byDay.set(d, [...(byDay.get(d) ?? []), m.p]); }
 const market = [...byDay].map(([date, ps]) => ({ date, p: ps.reduce((a, b) => a + b, 0) / ps.length })).sort((a, b) => a.date.localeCompare(b.date));
+const snapshot = v.hist.length === 1 && market.length <= 1 && !ev.length && (q.status !== "open" || s.asOf <= v.hist[0].date);
 const platforms = [...new Set([...mh, ...v.quotes].map(m => m.platform))];
-const marketLabel = platforms.length === 1 ? PLATFORM_LABEL[platforms[0]] ?? platforms[0] : "Markets (avg.)";
+const marketLabel = platforms.length === 1 ? PLATFORM_LABEL[platforms[0]] ?? platforms[0] : "Market average";
 
+const reasonText = (text: string) => text.replace("Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.", "Starting forecast based on the three scenarios and any initial adjustment.");
 const chartData = {
-  points: v.hist.map(h => ({ date: h.date, p: h.p, kind: h.kind, reason: h.reason })),
+  points: v.hist.map(h => ({ date: h.date, p: h.p, kind: h.kind, reason: reasonText(h.reason) })),
   market, marketLabel,
   evidence: ev.map(e => {
     const im = e.impacts.find(i => i.target === `question:${q.id}`)!;
@@ -51,7 +53,7 @@ const changes = v.hist.filter(h => h.kind !== "weekly");
   </header>
 
   <section class="grid grid-main" aria-label="Current forecast">
-    <div style="min-width:0">
+    <div class="question-stack">
       <div class="card">
         <div style="display:flex;gap:32px;flex-wrap:wrap;align-items:flex-end;margin-bottom:12px">
           <div>
@@ -69,69 +71,68 @@ const changes = v.hist.filter(h => h.kind !== "weekly");
           {q.status !== "open" && lastHist && <p class="muted" style="margin:0">Final forecast before resolution: <strong>{pct(lastHist.p)}</strong></p>}
         </div>
         <Chart type="question-history" data={chartData} bare minHeight={260}
-          ariaLabel={`Step chart of the forecast probability for ${q.id} over time`}
-          table={{ columns: ["Date", "Chance of yes", "Update", "Reason"], numeric: [1], rows: v.hist.map(h => [h.date, pct(h.p, 1), h.kind, h.reason]) }}>
-          <ul slot="legend" class="legend">
+          ariaLabel={snapshot ? "Forecast comparison" : `Step chart of the forecast probability for ${q.id} over time`}
+          table={{ columns: ["Date", "Chance of yes", "Update", "Reason"], numeric: [1], rows: [...v.hist.map(h => [h.date, pct(h.p, 1), h.kind, reasonText(h.reason)]), ...market.map(m => [m.date, pct(m.p, 1), marketLabel, ""])] }}>
+          {!snapshot && <ul slot="legend" class="legend">
             <li><span class="sw-line" style="background:var(--ink)"></span>Our forecast</li>
             {market.length > 0 && <li><span class="sw-line" style="background:var(--ink-3)"></span>{marketLabel}</li>}
             {ev.length > 0 && <li><span aria-hidden="true" style="margin-right:6px">▲▼</span>Evidence for / against</li>}
-            {q.status === "open" && <li><span class="sw-dash"></span>Today and resolution date</li>}
-          </ul>
+          </ul>}
         </Chart>
+        {snapshot && <p class="chart-note">As of {fmtDate(v.hist[0].date)}. {q.status === "open" && "The next update will start the trend line."}</p>}
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.1rem">How each scenario shapes the odds</h2>
+        <p class="muted" style="font-size:0.88rem">We multiply each scenario’s probability by the chance of a “yes” in that scenario. The segments add up to our forecast before adjustments.</p>
+        <ContribBar q={q} probs={probs} probsDate={probsDate} />
       </div>
     </div>
-    <aside class="card" style="align-self:start">
-      <h2 style="font-size:1.05rem">How we decide</h2>
-      <p style="font-size:0.92rem">{q.resolution.criteria}</p>
-      <dl class="kv">
-        <dt>Source</dt><dd>{q.resolution.source}</dd>
-        <dt>Resolves by</dt><dd>{fmtDate(q.resolution.date)}{q.status === "open" && daysLeft >= 0 ? <span class="muted"> ({daysLeft} days)</span> : null}</dd>
-        <dt>Status</dt><dd><span class={`status status-${q.status}`}>{STATUS_LABEL[q.status]}</span>{q.resolvedOn ? <span class="muted"> on {fmtDate(q.resolvedOn)}</span> : null}</dd>
-        <dt>Created</dt><dd>{fmtDate(q.createdOn)}</dd>
-        {q.lockedOn && <><dt>Locked</dt><dd>{fmtDate(q.lockedOn)}</dd></>}
-      </dl>
-      {q.resolutionNote && <p style="font-size:0.88rem;margin-top:12px"><strong>Resolution note.</strong> {q.resolutionNote}</p>}
-      {q.notes && <p class="muted" style="font-size:0.85rem;margin-top:12px">{q.notes}</p>}
+    <aside class="question-stack">
+      <div class="card">
+        <h2 style="font-size:1.05rem">How we decide</h2>
+        <p style="font-size:0.92rem">{q.resolution.criteria}</p>
+        <dl class="kv">
+          <dt>Source</dt><dd>{q.resolution.source}</dd>
+          <dt>Resolves by</dt><dd>{fmtDate(q.resolution.date)}{q.status === "open" && daysLeft >= 0 ? <span class="muted"> ({daysLeft} days)</span> : null}</dd>
+          <dt>Status</dt><dd><span class={`status status-${q.status}`}>{STATUS_LABEL[q.status]}</span>{q.resolvedOn ? <span class="muted"> on {fmtDate(q.resolvedOn)}</span> : null}</dd>
+          <dt>Created</dt><dd>{fmtDate(q.createdOn)}</dd>
+          {q.lockedOn && <><dt>Locked</dt><dd>{fmtDate(q.lockedOn)}</dd></>}
+        </dl>
+        {q.resolutionNote && <p style="font-size:0.88rem;margin-top:12px"><strong>Resolution note.</strong> {q.resolutionNote}</p>}
+        {q.notes && <p class="muted" style="font-size:0.85rem;margin-top:12px">{q.notes}</p>}
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.1rem">Market comparison</h2>
+        {v.quotes.length ? (
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Platform</th><th scope="col" class="n">Price</th><th scope="col">Match</th><th scope="col" class="n">Volume</th></tr></thead>
+              <tbody>
+                {v.quotes.map(m => {
+                  const ref = q.markets.find(x => x.platform === m.platform && x.ref === m.ref);
+                  return <tr><td><a href={m.url} rel="noopener">{PLATFORM_LABEL[m.platform]}</a></td><td class="n"><strong>{pct(m.p)}</strong></td><td class="muted">{ref?.comparability ?? "–"}</td><td class="n muted">{m.volume != null ? Math.round(m.volume).toLocaleString("en-US") : "–"}</td></tr>;
+                })}
+              </tbody>
+            </table>
+          </div>
+        ) : q.markets.length ? <p class="muted">Matched markets: {q.markets.map(m => PLATFORM_LABEL[m.platform]).join(", ")}. Prices will appear after the first market update.</p>
+          : <p class="muted" style="font-size:0.9rem">Without a comparable market, we’ll measure updates against our original forecast.</p>}
+        {v.quotes.length > 0 && <p class="chart-note">Fetched {fmtDate(s.markets.fetchedAt.slice(0, 10))}. "Match" is how closely the market's resolution criteria track ours.</p>}
+        {changes.length > 0 && (
+          <>
+            <h3 style="font-size:0.95rem;margin-top:20px">Forecast log</h3>
+            <ul class="feed">
+              {changes.map(h => <li style="padding:8px 0"><div class="meta"><time datetime={h.date}>{fmtDate(h.date)}</time><span>{h.kind}</span><strong style="color:var(--ink)" class="num">{pct(h.p, 1)}</strong></div><p style="font-size:0.88rem;margin:2px 0 0">{reasonText(h.reason)}</p></li>)}
+            </ul>
+          </>
+        )}
+      </div>
     </aside>
-  </section>
-
-  <section class="section grid grid-2" aria-label="Breakdown and markets">
-    <div class="card">
-      <h2 style="font-size:1.1rem">How each scenario shapes the odds</h2>
-      <p class="muted" style="font-size:0.88rem">We multiply each scenario’s probability by the chance of a “yes” in that scenario. The segments add up to our forecast before adjustments.</p>
-      <ContribBar q={q} probs={probs} probsDate={probsDate} />
-    </div>
-    <div class="card">
-      <h2 style="font-size:1.1rem">Market comparison</h2>
-      {v.quotes.length ? (
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th scope="col">Platform</th><th scope="col" class="n">Price</th><th scope="col">Match</th><th scope="col" class="n">Volume</th></tr></thead>
-            <tbody>
-              {v.quotes.map(m => {
-                const ref = q.markets.find(x => x.platform === m.platform && x.ref === m.ref);
-                return <tr><td><a href={m.url} rel="noopener">{PLATFORM_LABEL[m.platform]}</a></td><td class="n"><strong>{pct(m.p)}</strong></td><td class="muted">{ref?.comparability ?? "–"}</td><td class="n muted">{m.volume != null ? Math.round(m.volume).toLocaleString("en-US") : "–"}</td></tr>;
-              })}
-            </tbody>
-          </table>
-        </div>
-      ) : q.markets.length ? <p class="muted">Matched markets: {q.markets.map(m => PLATFORM_LABEL[m.platform]).join(", ")}. Prices will appear after the first market update.</p>
-        : <p class="muted" style="font-size:0.9rem">Without a comparable market, we’ll measure updates against our original forecast.</p>}
-      {v.quotes.length > 0 && <p class="chart-note">Fetched {fmtDate(s.markets.fetchedAt.slice(0, 10))}. "Match" is how closely the market's resolution criteria track ours.</p>}
-      {changes.length > 0 && (
-        <>
-          <h3 style="font-size:0.95rem;margin-top:20px">Forecast log</h3>
-          <ul class="feed">
-            {changes.map(h => <li style="padding:8px 0"><div class="meta"><time datetime={h.date}>{fmtDate(h.date)}</time><span>{h.kind}</span><strong style="color:var(--ink)" class="num">{pct(h.p, 1)}</strong></div><p style="font-size:0.88rem;margin:2px 0 0">{h.reason}</p></li>)}
-          </ul>
-        </>
-      )}
-    </div>
   </section>
 
   {inds.length > 0 && (
     <section class="section">
-      <div class="section-head"><h2>Linked indicators</h2></div>
+      <div class="section-head"><h2>Linked indicators</h2><a href={href("indicators/")}>All indicators →</a></div>
       <div class="indicator-strip">{inds.map(iv => <IndicatorTile v={iv} fan />)}</div>
     </section>
   )}
