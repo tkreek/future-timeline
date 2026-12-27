@@ -2,10 +2,10 @@
 import Base from "../../layouts/Base.astro";
 import ForecastTable from "../../components/ForecastTable.astro";
 import EmptyState from "../../components/EmptyState.astro";
-import { site, allQuestionViews } from "../../lib/data.ts";
-import { categoryLabel, CATEGORY_ORDER, fmtDate } from "../../lib/format.ts";
+import { href } from "../../lib/url.ts";
+import { allQuestionViews } from "../../lib/data.ts";
+import { categoryLabel, CATEGORY_ORDER } from "../../lib/format.ts";
 
-const s = site();
 const views = allQuestionViews();
 const cats = CATEGORY_ORDER.filter(c => views.some(v => v.q.category === c));
 const openN = views.filter(v => !v.resolved).length;
@@ -13,8 +13,8 @@ const openN = views.filter(v => !v.resolved).length;
 <Base title="Forecasts" section="forecasts">
   <header class="page-head">
     <span class="kicker">Forecast board</span>
-    <h1>Every question, every probability</h1>
-    <p class="dek">{views.length ? `${views.length} binary questions with explicit resolution criteria (${openN} open). ` : ""}Each forecast is P(yes) = Σ P(scenario) · P(yes | scenario), plus a capped, logged adjustment. Changes are versioned weekly{s.latest.date !== "1970-01-01" ? `; latest official update ${fmtDate(s.latest.date)}` : ""}.</p>
+    <h1>What are the odds?</h1>
+    <p class="dek">{views.length ? `${openN} of ${views.length} questions are open. ` : ""}Each percentage is our chance of a “yes.” Choose a question to see what would count and how each <a href={href("scenarios/")}>scenario</a> affects the odds.</p>
   </header>
   {views.length ? (
     <>
@@ -31,19 +31,19 @@ const openN = views.filter(v => !v.resolved).length;
         </select>
         <label class="sr-only" for="sort">Sort by</label>
         <select class="input" id="sort">
-          <option value="id">Sort: ID</option>
-          <option value="res">Sort: resolves soonest</option>
-          <option value="p">Sort: highest chance</option>
-          <option value="d7">Sort: biggest 7-day move</option>
+          <option value="id">Question number</option>
+          <option value="res">Earliest deadline</option>
+          <option value="p">Highest chance first</option>
+          <option value="d7">Biggest weekly change</option>
         </select>
         <span class="count" aria-live="polite" id="q-count"></span>
       </div>
       <div class="card" style="padding:6px 10px" id="board">
         <ForecastTable views={views} caption="All forecast questions" />
       </div>
-      <p class="chart-note">7d and 30d columns show the change in percentage points. Market is the average of matched prediction-market prices where a comparable market exists.</p>
+      <p class="chart-note">Changes over 7 and 30 days are in percentage points. Market shows the average price across comparable prediction markets.</p>
     </>
-  ) : <EmptyState title="No questions yet" body="The question set (model/questions.yaml) is being drafted ahead of the Jan 7, 2027 lock." />}
+  ) : <EmptyState title="No questions yet" body="We’re drafting questions for the Jan 7, 2027 forecast lock." />}
 </Base>
 <script>
   const tbody = document.querySelector<HTMLTableSectionElement>("#board tbody");
@@ -64,7 +64,7 @@ const openN = views.filter(v => !v.resolved).length;
     const key = sort?.value ?? "id";
     const val = (r: HTMLTableRowElement) => key === "p" ? -Number(r.dataset.p) : key === "d7" ? -Math.abs(Number(r.dataset.d7)) : key === "res" ? r.dataset.res ?? "" : r.dataset.id ?? "";
     rows.sort((a, b) => { const x = val(a), y = val(b); return x < y ? -1 : x > y ? 1 : 0; }).forEach(r => tbody.append(r));
-    if (count) count.textContent = `${n} of ${rows.length} questions`;
+    if (count) count.textContent = n === 0 ? "No matches. Try another topic or status." : `${n} of ${rows.length} questions`;
   }
   chips.forEach(c => c.addEventListener("click", () => {
     cat = c.dataset.value ?? "";

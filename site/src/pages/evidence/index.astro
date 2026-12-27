@@ -22,8 +22,8 @@ const groups = [["scenario", "Scenarios"], ["indicator", "Indicators"], ["questi
 <Base title="Evidence log" section="evidence">
   <header class="page-head">
     <span class="kicker">Evidence log</span>
-    <h1>What we've read, and what it moved</h1>
-    <p class="dek">Every item the daily run judged relevant: date, source, a short summary, and impact tags saying which questions, indicators or scenarios it bears on, in which direction, and how strongly. Evidence informs the weekly review; it never moves a forecast on its own.</p>
+    <h1>The evidence behind the forecasts</h1>
+    <p class="dek">See which forecasts each report supports or challenges. We weigh the evidence at the weekly review before changing any odds.</p>
   </header>
   {items.length ? (
     <>
@@ -49,9 +49,9 @@ const groups = [["scenario", "Scenarios"], ["indicator", "Indicators"], ["questi
         <EvidenceList items={items} filterable />
         <p id="ev-none" class="muted" hidden style="padding:20px 0;text-align:center">No evidence matches these filters.</p>
       </div>
-      <p class="chart-note">{items.length} items from {fmtDate(items.at(-1)!.date)} to {fmtDate(items[0].date)}. ▲ raises, ▼ lowers the target; more arrows mean stronger evidence.</p>
+      <p class="chart-note">{items.length} items from {fmtDate(items.at(-1)!.date)} to {fmtDate(items[0].date)}. ▲ points up and ▼ points down. More arrows mean stronger evidence.</p>
     </>
-  ) : <EmptyState title="No evidence yet" body="The daily run starts logging evidence (data/evidence/*.jsonl) once the pipeline is live." />}
+  ) : <EmptyState title="The evidence log starts with the first daily brief" body="Each entry will link a source to the questions, indicators or scenarios it could affect." />}
 </Base>
 <script>
   const q = document.getElementById("ev-q") as HTMLInputElement | null;

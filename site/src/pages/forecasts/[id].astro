@@ -60,28 +60,28 @@ const changes = v.hist.filter(h => h.kind !== "weekly");
           </div>
           {q.status === "open" && (
             <dl class="kv" style="font-size:0.88rem">
-              <dt>7 days</dt><dd><Delta d={v.d7} /> pts</dd>
-              <dt>30 days</dt><dd><Delta d={v.d30} /> pts</dd>
+              <dt>7 days</dt><dd><Delta d={v.d7} />{v.d7 != null && " pts"}</dd>
+              <dt>30 days</dt><dd><Delta d={v.d30} />{v.d30 != null && " pts"}</dd>
               {v.marketP != null && <><dt>Markets</dt><dd class="num">{pct(v.marketP)}</dd></>}
-              {v.provisional != null && Math.abs(v.provisional - (v.p ?? 0)) >= 0.001 && <><dt>Nowcast</dt><dd class="num">{pct(v.provisional)} <span class="muted">(provisional)</span></dd></>}
+              {v.provisional != null && Math.abs(v.provisional - (v.p ?? 0)) >= 0.001 && <><dt>Daily preview</dt><dd class="num">{pct(v.provisional)} <span class="muted">(provisional)</span></dd></>}
             </dl>
           )}
           {q.status !== "open" && lastHist && <p class="muted" style="margin:0">Final forecast before resolution: <strong>{pct(lastHist.p)}</strong></p>}
         </div>
         <Chart type="question-history" data={chartData} bare minHeight={260}
           ariaLabel={`Step chart of the forecast probability for ${q.id} over time`}
-          table={{ columns: ["Date", "P(yes)", "Kind", "Reason"], numeric: [1], rows: v.hist.map(h => [h.date, pct(h.p, 1), h.kind, h.reason]) }}>
+          table={{ columns: ["Date", "Chance of yes", "Update", "Reason"], numeric: [1], rows: v.hist.map(h => [h.date, pct(h.p, 1), h.kind, h.reason]) }}>
           <ul slot="legend" class="legend">
             <li><span class="sw-line" style="background:var(--ink)"></span>Our forecast</li>
             {market.length > 0 && <li><span class="sw-line" style="background:var(--ink-3)"></span>{marketLabel}</li>}
-            {ev.length > 0 && <li><span aria-hidden="true" style="margin-right:6px">▲▼</span>Evidence (raises / lowers)</li>}
+            {ev.length > 0 && <li><span aria-hidden="true" style="margin-right:6px">▲▼</span>Evidence for / against</li>}
             {q.status === "open" && <li><span class="sw-dash"></span>Today and resolution date</li>}
           </ul>
         </Chart>
       </div>
     </div>
     <aside class="card" style="align-self:start">
-      <h2 style="font-size:1.05rem">Resolution</h2>
+      <h2 style="font-size:1.05rem">How we decide</h2>
       <p style="font-size:0.92rem">{q.resolution.criteria}</p>
       <dl class="kv">
         <dt>Source</dt><dd>{q.resolution.source}</dd>
@@ -97,8 +97,8 @@ const changes = v.hist.filter(h => h.kind !== "weekly");
 
   <section class="section grid grid-2" aria-label="Breakdown and markets">
     <div class="card">
-      <h2 style="font-size:1.1rem">Why this number: breakdown by scenario</h2>
-      <p class="muted" style="font-size:0.88rem">Each segment is P(scenario) × P(yes | scenario). Together they make the scenario-mix probability.</p>
+      <h2 style="font-size:1.1rem">How each scenario shapes the odds</h2>
+      <p class="muted" style="font-size:0.88rem">We multiply each scenario’s probability by the chance of a “yes” in that scenario. The segments add up to our forecast before adjustments.</p>
       <ContribBar q={q} probs={probs} probsDate={probsDate} />
     </div>
     <div class="card">
@@ -115,8 +115,8 @@ const changes = v.hist.filter(h => h.kind !== "weekly");
             </tbody>
           </table>
         </div>
-      ) : q.markets.length ? <p class="muted">Matched markets: {q.markets.map(m => PLATFORM_LABEL[m.platform]).join(", ")}. No prices fetched yet.</p>
-        : <p class="muted" style="font-size:0.9rem">No comparable prediction market. This question is scored against the no-change baseline only.</p>}
+      ) : q.markets.length ? <p class="muted">Matched markets: {q.markets.map(m => PLATFORM_LABEL[m.platform]).join(", ")}. Prices will appear after the first market update.</p>
+        : <p class="muted" style="font-size:0.9rem">Without a comparable market, we’ll measure updates against our original forecast.</p>}
       {v.quotes.length > 0 && <p class="chart-note">Fetched {fmtDate(s.markets.fetchedAt.slice(0, 10))}. "Match" is how closely the market's resolution criteria track ours.</p>}
       {changes.length > 0 && (
         <>
@@ -139,6 +139,6 @@ const changes = v.hist.filter(h => h.kind !== "weekly");
   <section class="section">
     <div class="section-head"><h2>Evidence</h2><a href={href("evidence/")}>Full evidence log →</a></div>
     {ev.length ? <div class="card" style="padding:8px 20px"><EvidenceList items={ev} highlight={`question:${q.id}`} /></div>
-      : <EmptyState title="No evidence tagged yet" body="Evidence items from the daily run that bear on this question will be listed here." />}
+      : <EmptyState title="What could change the odds?" body="Reports will appear here when the daily review finds evidence for or against this outcome." />}
   </section>
 </Base>

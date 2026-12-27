@@ -22,8 +22,8 @@ const note = readmeNote();
 <Base title="Scenarios" section="scenarios">
   <header class="page-head">
     <span class="kicker">Scenarios</span>
-    <h1>Three stories for 2027</h1>
-    <p class="dek">Each scenario is internally consistent: a lens, not a prediction. Their probabilities update every week from indicator readings, using a tempered Bayesian rule with a 3% floor and a 10-point weekly cap.</p>
+    <h1>Three paths for AI in 2027</h1>
+    <p class="dek">Each week we compare new <a href={href("indicators/")}>indicator readings</a> with these three paths. Better matches gain probability. Our <a href={href("methodology/")}>methodology</a> explains the limits on weekly changes.</p>
   </header>
   <div class="grid grid-3">
     {s.scenarios.map(sc => (
@@ -31,7 +31,7 @@ const note = readmeNote();
         <h3>{sc.name}</h3>
         <div style="display:flex;align-items:baseline;gap:12px">
           <span style="font-size:2.4rem;font-weight:700;letter-spacing:-0.02em">{pct(cur.probs[sc.id])}</span>
-          <span class="muted" style="font-size:0.85rem"><Delta d={cur.probs[sc.id] - prior[sc.id]} /> pts since lock (prior {pct(prior[sc.id])})</span>
+          <span class="muted" style="font-size:0.85rem"><Delta d={cur.probs[sc.id] - prior[sc.id]} /> pts from the starting estimate ({pct(prior[sc.id])})</span>
         </div>
         <p style="font-size:0.92rem;margin-top:8px">{sc.summary}</p>
       </a>
@@ -39,9 +39,9 @@ const note = readmeNote();
   </div>
 
   <section class="section">
-    <Chart type="scenario-history" data={chartData} title="Probability over time" subtitle="Official weekly numbers; the dashed tail is the provisional daily nowcast." ariaLabel="Line chart of scenario probabilities over time"
+    <Chart type="scenario-history" data={chartData} title="Probability over time" subtitle="A dashed line shows the daily preview when available." ariaLabel="Line chart of scenario probabilities over time"
       table={{ columns: ["Date", "Kind", ...SIDS.map(id => scenarioName(id)), "Note"], numeric: [2, 3, 4], rows: chartData.rows.map(r => [r.date, r.kind, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1), r.note]) }}>
-      <ul slot="legend" class="legend">{SIDS.map(id => <li class={`s-${id}`}><span class="sw-line"></span>{scenarioName(id)}</li>)}{chartData.nowcast && <li><span class="sw-dash"></span>Provisional nowcast</li>}</ul>
+      <ul slot="legend" class="legend">{SIDS.map(id => <li class={`s-${id}`}><span class="sw-line"></span>{scenarioName(id)}</li>)}{chartData.nowcast && <li><span class="sw-dash"></span>Daily preview</li>}</ul>
     </Chart>
   </section>
 
@@ -64,8 +64,8 @@ const note = readmeNote();
           );
         })}
       </div>
-    ) : <div class="empty"><strong>No indicator readings yet</strong><p>Signposts light up as observations arrive.</p></div>}
+    ) : <div class="empty"><strong>No indicator readings yet</strong><p>The first readings will show which scenario fits best.</p></div>}
   </section>
   {note && <section class="section prose"><h2>How the scenarios relate</h2><Fragment set:html={note} /></section>}
-  <p class="chart-note" style="margin-top:24px">Last official update: {fmtDate(cur.date)}.</p>
+  <p class="chart-note" style="margin-top:24px">Estimates as of {fmtDate(cur.date)}.</p>
 </Base>

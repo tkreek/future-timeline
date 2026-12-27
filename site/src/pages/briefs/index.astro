@@ -10,8 +10,8 @@ const s = site();
 <Base title="Daily briefs" section="briefs">
   <header class="page-head">
     <span class="kicker">Daily briefs</span>
-    <h1>What happened today, and what it means for the model</h1>
-    <p class="dek">Written by the daily run after it triages the news, records observations, and computes a provisional nowcast. Official numbers change only at the <a href={href("reviews/")}>weekly review</a>.</p>
+    <h1>What changed today?</h1>
+    <p class="dek">Each brief covers new evidence and previews how the odds could change. We publish official forecasts at the <a href={href("reviews/")}>weekly review</a>.</p>
   </header>
   {s.briefs.length ? (
     <ul class="feed card" style="padding:4px 22px">
@@ -23,5 +23,5 @@ const s = site();
         </li>
       ))}
     </ul>
-  ) : <EmptyState title="No briefs yet" body="The first daily brief is written by the first scheduled daily run." />}
+  ) : <EmptyState title="Daily coverage starts soon" body="The first brief will summarize the day’s news and flag forecasts to watch." />}
 </Base>

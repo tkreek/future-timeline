@@ -1,6 +1,7 @@
 ---
 /** Breakdown of P(yes) = Σ P(s)·P(yes|s): a tall segmented bar on a 0–100% track, plus a meter list per scenario. */
 import { SIDS, scenarioName, type Question, type ScenarioProbs } from "../lib/data.ts";
+import { href } from "../lib/url.ts";
 import { pct } from "../lib/format.ts";
 import { applyAdjustment } from "../lib/bands.ts";
 interface Props { q: Question; probs: ScenarioProbs; probsDate: string | null }
@@ -10,10 +11,10 @@ const mix = parts.reduce((a, b) => a + b.c, 0);
 const adjusted = applyAdjustment(mix, q.adjustment ?? 0);
 ---
 <div class="contrib">
-  <div class="segbar" role="img" aria-label={`Scenario contributions to P(yes): ${parts.map(p => `${scenarioName(p.s)} ${pct(p.c, 1)}`).join(", ")}; total ${pct(mix, 1)}`}>
+  <div class="segbar" role="img" aria-label={`Scenario contributions to the chance of yes: ${parts.map(p => `${scenarioName(p.s)} ${pct(p.c, 1)}`).join(", ")}; total ${pct(mix, 1)}`}>
     {parts.map(p => (
       <span class={`seg s-${p.s}`} style={`width:${(p.c * 100).toFixed(2)}%`} tabindex="0"
-        data-tip={`${scenarioName(p.s)};;${pct(p.c, 1)}|contribution;;${pct(p.ps)}|P(scenario);;${pct(p.py)}|P(yes | scenario)`}>
+        data-tip={`${scenarioName(p.s)};;${pct(p.c, 1)}|contribution;;${pct(p.ps)}|Weight;;${pct(p.py)}|Yes in this scenario`}>
         {p.c >= 0.12 ? pct(p.c) : ""}
       </span>
     ))}
@@ -24,20 +25,20 @@ const adjusted = applyAdjustment(mix, q.adjustment ?? 0);
   </ul>
   <div class="table-wrap" style="margin-top:8px">
     <table>
-      <thead><tr><th scope="col">Scenario</th><th scope="col" class="n">P(scenario)</th><th scope="col">P(yes | scenario)</th><th scope="col" class="n">Contribution</th></tr></thead>
+      <thead><tr><th scope="col">Scenario</th><th scope="col" class="n">Weight</th><th scope="col">Yes in this scenario</th><th scope="col" class="n">Contribution</th></tr></thead>
       <tbody>
         {parts.map(p => (
           <tr>
-            <td><span class={`sw s-${p.s}`} aria-hidden="true"></span>{scenarioName(p.s)}</td>
+            <td><span class={`sw s-${p.s}`} aria-hidden="true"></span><a href={href(`scenarios/${p.s}/`)}>{scenarioName(p.s)}</a></td>
             <td class="n">{pct(p.ps)}</td>
             <td style="min-width:140px"><div style="display:flex;gap:8px;align-items:center"><div class={`meter s-${p.s}`} style="flex:1"><span style={`width:${p.py * 100}%`}></span></div><span class="num" style="min-width:3em;text-align:right">{pct(p.py)}</span></div></td>
             <td class="n">{pct(p.c, 1)}</td>
           </tr>
         ))}
         <tr><td><strong>Scenario mix</strong></td><td class="n">100%</td><td></td><td class="n"><strong>{pct(mix, 1)}</strong></td></tr>
-        {q.adjustment ? <tr><td>Judgmental adjustment</td><td></td><td class="muted">{q.adjustment > 0 ? "+" : ""}{q.adjustment.toFixed(2)} log-odds</td><td class="n"><strong>{pct(adjusted, 1)}</strong></td></tr> : null}
+        {q.adjustment ? <tr><td>Reviewer adjustment</td><td></td><td class="muted">{q.adjustment > 0 ? "+" : ""}{q.adjustment.toFixed(2)} log-odds (natural log of the odds)</td><td class="n"><strong>{pct(adjusted, 1)}</strong></td></tr> : null}
       </tbody>
     </table>
   </div>
-  <p class="chart-note">Scenario probabilities {probsDate ? `as of ${probsDate}` : "are lock-date priors"}. P(yes | scenario) is fixed at lock; movement comes from scenario updates and logged adjustments.</p>
+  <p class="chart-note">Scenario probabilities {probsDate ? `as of ${probsDate}` : "are starting estimates"}. On Jan 7, 2027 we fix the chance of “yes” within each scenario. After that, only scenario weights and documented adjustments can move the forecast.</p>
 </div>

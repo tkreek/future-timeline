@@ -41,15 +41,15 @@ const ev = evidenceFor(`scenario:${id}`).slice(0, 12);
     <p class="dek">{sc.summary}</p>
   </header>
   <div class="stats" style="margin-bottom:24px;max-width:720px">
-    <div class="stat"><div class="label">Current probability</div><div class="value">{pct(cur.probs[id])}</div><div class="delta muted"><Delta d={cur.probs[id] - sc.prior} /> pts since lock</div></div>
-    <div class="stat"><div class="label">Lock-date prior</div><div class="value">{pct(sc.prior)}</div></div>
-    {chartData.nowcast && <div class="stat"><div class="label">Provisional nowcast</div><div class="value">{pct(chartData.nowcast[id])}</div></div>}
+    <div class="stat"><div class="label">Current probability</div><div class="value">{pct(cur.probs[id])}</div><div class="delta muted"><Delta d={cur.probs[id] - sc.prior} /> pts since the start</div></div>
+    <div class="stat"><div class="label">Starting probability</div><div class="value">{pct(sc.prior)}</div></div>
+    {chartData.nowcast && <div class="stat"><div class="label">Daily preview</div><div class="value">{pct(chartData.nowcast[id])}</div></div>}
   </div>
   <div class="grid grid-main">
     <div style="min-width:0">
       <Chart type="scenario-history" data={chartData} title={`${sc.name} over time`} subtitle="Other scenarios in gray for context." ariaLabel={`Line chart of ${sc.name} probability over time, with the other scenarios de-emphasised`}
         table={{ columns: ["Date", ...SIDS.map(x => scenarioName(x))], numeric: [1, 2, 3], rows: chartData.rows.map(r => [r.date, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1)]) }} />
-      {doc ? <article class="prose section" style="margin-top:32px"><Fragment set:html={doc} /></article> : <p class="muted section">Narrative not found at {sc.narrativePath}.</p>}
+      {doc ? <article class="prose section" style="margin-top:32px"><Fragment set:html={doc} /></article> : <p class="muted section">The full scenario essay is still to come.</p>}
     </div>
     <aside style="min-width:0;display:grid;gap:16px;align-content:start">
       <div class="card">
@@ -75,7 +75,7 @@ const ev = evidenceFor(`scenario:${id}`).slice(0, 12);
   {hinge.length > 0 && (
     <section class="section">
       <div class="section-head"><h2>Questions that hinge on this scenario</h2></div>
-      <p class="muted" style="max-width:760px">Open questions where P(yes | {sc.name}) differs most from the other scenarios. If {sc.name} gains ground, these move the most.</p>
+      <p class="muted" style="max-width:760px">These open questions have the biggest gap between the chance of “yes” under {sc.name} and the other scenarios.</p>
       <div class="card" style="padding:6px 10px"><ForecastTable views={hinge.map(h => h.v)} compact caption={`Questions most sensitive to ${sc.name}`} /></div>
     </section>
   )}

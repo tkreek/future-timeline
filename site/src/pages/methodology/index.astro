@@ -5,10 +5,14 @@ import { renderMarkdown, sections, slugify } from "../../lib/markdown.ts";
 import { href } from "../../lib/url.ts";
 
 const plan = readRepoFile("docs/PLAN.md") ?? "";
-const wanted = [/^2\.\s/, /^5\.\s/, /^6\.\s/];
+const wanted = [/^5\.\s/, /^6\.\s/];
 const secs = sections(plan).filter(s => wanted.some(r => r.test(s.heading))).map(s => {
-  const heading = s.heading.replace(/^\d+\.\s*/, "");
-  return { heading, id: slugify(heading), html: renderMarkdown(s.body, { fromRel: "docs/PLAN.md", keepTitle: true }).html };
+  const heading = s.heading.startsWith("5.") ? "Sources" : "Research and credits";
+  return { heading, id: slugify(heading), html: renderMarkdown(s.body
+    .replace(/^### 5\.1 .*$/m, "### Data series")
+    .replace(/^### 5\.2 .*$/m, "### News and research")
+    .replace(/^The full list lives .*$/m, "")
+    .replace("What we pull", "What we track").replace("What we take", "Contribution"), { fromRel: "docs/PLAN.md", keepTitle: true }).html };
 });
 const repo = process.env.REPO_URL;
 ---
@@ -16,24 +20,30 @@ const repo = process.env.REPO_URL;
   <header class="page-head">
     <span class="kicker">Methodology &amp; credits</span>
     <h1>How the model works</h1>
-    <p class="dek">An explicit model (scenarios, indicators, questions) updated weekly with written reasoning, and scored against reality. Here is the machinery, the sources, and the work we borrow.</p>
+    <p class="dek">We start with three possible paths for AI in 2027. New data changes how likely each path looks. That changes the odds on individual questions.</p>
   </header>
   <div class="doc-layout">
     <article class="prose">
-      <h2 id="reading">How to read this site</h2>
-      <ul>
-        <li><strong>Official vs. provisional.</strong> Scenario probabilities and forecasts change officially once a week, at the <a href={href("reviews/")}>weekly review</a>. The daily run computes a <em>nowcast</em>, drawn dashed, which previews where the numbers are heading but isn't scored.</li>
-        <li><strong>Scenario bands.</strong> Each <a href={href("indicators/")}>indicator</a> has a 90% interval per scenario, interpolated from a baseline through dated checkpoints. A reading's distance from a band's centre is measured in σ, where σ = (high − low) / 3.29.</li>
-        <li><strong>Breakdown by scenario.</strong> Every <a href={href("forecasts/")}>question</a> carries P(yes | scenario) for each scenario. Its forecast is the probability-weighted mix, plus a capped judgmental adjustment in log-odds with a written rationale.</li>
-        <li><strong>Evidence.</strong> The <a href={href("evidence/")}>evidence log</a> records what we read and which targets it bears on. Evidence informs the weekly review; it never moves numbers directly.</li>
-        <li><strong>Scoring.</strong> The <a href={href("track-record/")}>track record</a> grades resolved questions with Brier scores, against a no-change baseline and prediction markets.</li>
-      </ul>
-      {secs.length ? secs.map(s => (<><h2 id={s.id}>{s.heading}</h2><Fragment set:html={s.html} /></>)) : <p class="muted">The full methodology lives in docs/PLAN.md.</p>}
+      <h2 id="reading">From evidence to forecasts</h2>
+      <p>Each day we collect readings and log <a href={href("evidence/")}>evidence</a>. The <em>nowcast</em> is a daily preview of how the odds might change. A dashed line marks it on scenario charts. Only the <a href={href("reviews/")}>weekly review</a> sets official forecasts. We score those forecasts and keep the full history.</p>
+      <h2 id="ranges">How readings change the odds</h2>
+      <p>For each <a href={href("indicators/")}>indicator</a>, we draw a path between dated estimates under each scenario. The shaded 90% band is the range we expect to contain the reading nine times out of ten if that scenario holds.</p>
+      <p>We compare each reading with the center of each band. A narrower range makes the same miss more surprising. We assume a normal distribution and divide the band width by 3.29 to estimate one standard deviation. For indicators on a logarithmic scale we do this after taking logarithms.</p>
+      <p>Each week we multiply each scenario’s previous probability by the likelihood of the new readings and rescale the three probabilities to total 100%. Related indicators can tell the same story, so we raise each likelihood to the indicator’s weight times 0.25 to reduce double counting.</p>
+      <p>Each scenario keeps at least a 3% chance. A weekly change of more than 10 percentage points requires a written explanation from a reviewer.</p>
+      <h2 id="questions">How we forecast a yes</h2>
+      <p>For each <a href={href("forecasts/")}>question</a>, we estimate the chance of “yes” under each scenario. We fix those estimates on Jan 7, 2027. We multiply each estimate by the probability of its scenario and add the three results.</p>
+      <p>A reviewer can adjust the result with a written explanation and supporting evidence. The weekly limit is ±0.5 in <em>log-odds</em>. That’s the natural logarithm of the chance of yes divided by the chance of no. We record changes to the model itself separately.</p>
+      <h2 id="scores">How we keep score</h2>
+      <p>Each question specifies the deadline, source and rule for deciding the outcome. We record yes as 1 and no as 0. We exclude annulled questions.</p>
+      <p>The <a href={href("track-record/")}>Brier score</a> is the squared difference between the forecast probability and the outcome. Lower is better. We track the final forecast and the average score over the life of the question. We compare our updates with the original forecast held constant and with comparable prediction markets.</p>
+      <p>We also track logarithmic scores, which penalize confident mistakes, and calibration. Calibration asks whether events with similar forecasts happen about as often as predicted. We group forecasts into ten probability ranges for that comparison.</p>
+      {secs.length ? secs.map(s => (<><h2 id={s.id}>{s.heading}</h2><Fragment set:html={s.html} /></>)) : <p class="muted">Source and credit tables are currently unavailable.</p>}
       {repo && <p>Everything here is open: <a href={repo} rel="noopener">source, data and full history on GitHub</a>.</p>}
     </article>
     <nav class="toc" aria-label="On this page">
       <div class="kicker">On this page</div>
-      <ol><li><a href="#reading">How to read this site</a></li>{secs.map(s => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}</ol>
+      <ol><li><a href="#reading">From evidence to forecasts</a></li><li><a href="#ranges">Scenario updates</a></li><li><a href="#questions">Question forecasts</a></li><li><a href="#scores">Scoring</a></li>{secs.map(s => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}</ol>
     </nav>
   </div>
 </Base>

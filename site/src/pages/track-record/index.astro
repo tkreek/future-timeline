@@ -24,8 +24,8 @@ const f3 = (x: number | null | undefined) => (x == null ? "–" : x.toFixed(3));
 <Base title="Track record" section="track-record">
   <header class="page-head">
     <span class="kicker">Track record</span>
-    <h1>How good are these forecasts?</h1>
-    <p class="dek">Every forecast is timestamped and versioned in git. When a question resolves, we score it with the Brier score (squared error; 0 is perfect, 0.25 is a permanent coin flip) and compare against a no-change baseline and prediction markets.</p>
+    <h1>How accurate are our forecasts?</h1>
+    <p class="dek">The Brier score measures the squared gap between our forecast and the outcome, scored as 1 for yes or 0 for no. Lower is better. A perfect forecast scores 0. Always predicting 50% scores 0.25. We compare our updates with the original forecasts and prediction markets.</p>
   </header>
   {has ? (
     <>
@@ -81,7 +81,7 @@ const f3 = (x: number | null | undefined) => (x == null ? "–" : x.toFixed(3));
       </section>
     </>
   ) : (
-    <EmptyState title="No resolved questions yet" body="Scores appear as soon as the first question resolves. About a third of questions resolve by mid-2027, so early calibration feedback comes fast." />
+    <EmptyState title="No resolved questions yet" body="Scoring starts with the first known outcome. About a third of the questions are due by mid-2027." />
   )}
   <section class="section">
     <div class="section-head"><h2>Next to resolve</h2><a href={href("forecasts/")}>All forecasts →</a></div>

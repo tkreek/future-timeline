@@ -13,8 +13,8 @@ const tally = SIDS.map(s => ({ s, n: withStatus.filter(v => v.closest === s).len
 <Base title="Indicators" section="indicators">
   <header class="page-head">
     <span class="kicker">Indicators</span>
-    <h1>Which world is the data in?</h1>
-    <p class="dek">Each tracked series has a predicted path under every scenario: a 90% band from the baseline through dated checkpoints. Reality plotted on top shows which story the data is telling. Weekly updates weigh each reading against those bands.</p>
+    <h1>Which scenario fits the data?</h1>
+    <p class="dek">Each shaded range is a 90% band. If that scenario plays out, we expect the reading to fall inside the range nine times out of ten. Choose an indicator to compare all three paths.</p>
   </header>
   {views.length ? (
     <>
@@ -25,7 +25,7 @@ const tally = SIDS.map(s => ({ s, n: withStatus.filter(v => v.closest === s).len
             {tally.filter(t => t.n).map(t => <span class={`seg s-${t.s}`} style={`width:${(t.n / withStatus.length) * 100}%`} tabindex="0" data-tip={`${scenarioName(t.s)};;${t.n}|of ${withStatus.length} indicators`}>{t.n}</span>)}
           </div>
           <ul class="legend" style="margin-top:8px">{tally.map(t => <li class={`s-${t.s}`}><span class="sw"></span>{scenarioName(t.s)} · {t.n}</li>)}</ul>
-          <p class="chart-note">"Closest" is the scenario whose band centre is nearest the latest observation, measured in standard deviations (σ = band width / 3.29). One reading is a weak signal; the weekly update weights and tempers them.</p>
+          <p class="chart-note">“Closest” compares the latest reading with each forecast midpoint in standard deviations. The weekly review weighs all readings together.</p>
         </div>
       )}
       {cats.map(c => (
@@ -41,5 +41,5 @@ const tally = SIDS.map(s => ({ s, n: withStatus.filter(v => v.closest === s).len
         <li><span class="sw-line" style="background:var(--ink)"></span>Actual</li>
       </ul>
     </>
-  ) : <EmptyState title="Indicators are being defined" body="About 30 series (model/indicators.yaml), each with a 90% band per scenario, are on the way." />}
+  ) : <EmptyState title="Indicators are being defined" body="Each chart will compare new readings with three forecast ranges." />}
 </Base>

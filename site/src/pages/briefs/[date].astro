@@ -24,7 +24,7 @@ const ev = site().evidence.filter(e => b.meta.evidence.includes(e.id));
   <div class="doc-layout">
     <article class="prose"><Fragment set:html={html} /></article>
     <aside style="display:grid;gap:16px;align-content:start">
-      {b.meta.scenarioNowcast && <div class="card"><h2 style="font-size:0.95rem">Scenario nowcast</h2><ProbSplit probs={b.meta.scenarioNowcast} label="Nowcast" /><p class="chart-note">Provisional, as of this brief.</p></div>}
+      {b.meta.scenarioNowcast && <div class="card"><h2 style="font-size:0.95rem">Daily preview</h2><ProbSplit probs={b.meta.scenarioNowcast} label="Daily preview" /><p class="chart-note">These estimates may change at the weekly review.</p></div>}
       <nav class="card" aria-label="Other briefs" style="font-size:0.9rem;display:grid;gap:6px">
         {newer && <a href={href(`briefs/${newer.slug}/`)}>← Newer: {fmtDate(newer.meta.date)}</a>}
         {older && <a href={href(`briefs/${older.slug}/`)}>Older: {fmtDate(older.meta.date)} →</a>}
