@@ -1,0 +1,657 @@
+{
+  "id": "sf-home-price-yoy",
+  "updatedAt": "2026-12-27T04:50:25.514Z",
+  "points": [
+    {
+      "date": "2019-01-01",
+      "value": 1.8113,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-02-01",
+      "value": 1.1967,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-03-01",
+      "value": 0.9406,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-04-01",
+      "value": 1.5494,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-05-01",
+      "value": 0.7634,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-06-01",
+      "value": 0.6032,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-07-01",
+      "value": -0.0387,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-08-01",
+      "value": -0.0896,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-09-01",
+      "value": -0.7003,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-10-01",
+      "value": -0.1991,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-11-01",
+      "value": 0.7705,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-12-01",
+      "value": 2.4062,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-01-01",
+      "value": 3.2722,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-02-01",
+      "value": 3.6838,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-03-01",
+      "value": 3.597,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-04-01",
+      "value": 2.4504,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-05-01",
+      "value": 1.9758,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-06-01",
+      "value": 1.4259,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-07-01",
+      "value": 2.6726,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-08-01",
+      "value": 4.3194,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-09-01",
+      "value": 6.4621,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-10-01",
+      "value": 8.2794,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-11-01",
+      "value": 9.0935,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-12-01",
+      "value": 9.3818,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-01",
+      "value": 10.3128,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-02-01",
+      "value": 11.0187,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-03-01",
+      "value": 12.0574,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-04-01",
+      "value": 14.8054,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-05-01",
+      "value": 17.8408,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-06-01",
+      "value": 21.5825,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-07-01",
+      "value": 21.7659,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-08-01",
+      "value": 21.2717,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-09-01",
+      "value": 19.8923,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-01",
+      "value": 18.7086,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-11-01",
+      "value": 18.5113,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-12-01",
+      "value": 19.1645,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-01",
+      "value": 21.1352,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-02-01",
+      "value": 22.8285,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-03-01",
+      "value": 23.8508,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-04-01",
+      "value": 22.5226,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-05-01",
+      "value": 20.4088,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-06-01",
+      "value": 15.7808,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-01",
+      "value": 10.6525,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-08-01",
+      "value": 5.5733,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-09-01",
+      "value": 2.3638,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-01",
+      "value": 0.6792,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-11-01",
+      "value": -1.3894,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-12-01",
+      "value": -4.0419,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-01",
+      "value": -7.656,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-02-01",
+      "value": -10.1716,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-03-01",
+      "value": -11.3693,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-01",
+      "value": -11.293,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-05-01",
+      "value": -11.2298,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-06-01",
+      "value": -9.8913,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-01",
+      "value": -6.2381,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-08-01",
+      "value": -2.426,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-09-01",
+      "value": 0.5819,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-01",
+      "value": 1.7457,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-11-01",
+      "value": 2.3691,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-12-01",
+      "value": 3.3893,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-01-01",
+      "value": 4.5405,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-02-01",
+      "value": 5.1892,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-03-01",
+      "value": 5.0041,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 4.596,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-05-01",
+      "value": 4.3085,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-06-01",
+      "value": 4.4963,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 3.5373,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-08-01",
+      "value": 2.8919,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-09-01",
+      "value": 1.9765,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 1.5035,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-11-01",
+      "value": 2.0139,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-12-01",
+      "value": 2.797,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 2.9853,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-02-01",
+      "value": 2.9847,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-03-01",
+      "value": 1.5578,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-04-01",
+      "value": 0.1572,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-05-01",
+      "value": -0.775,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-06-01",
+      "value": -2.1078,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-07-01",
+      "value": -1.9309,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-08-01",
+      "value": -1.4553,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-09-01",
+      "value": -0.8698,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-10-01",
+      "value": 0.2339,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-11-01",
+      "value": 0.3824,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-12-01",
+      "value": -0.1041,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-01-01",
+      "value": -0.4053,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-02-01",
+      "value": -0.3533,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-03-01",
+      "value": 0.3356,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-04-01",
+      "value": 1.398,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-05-01",
+      "value": 2.3294,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-06-01",
+      "value": 3.2376,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 3.5163,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-08-01",
+      "value": 3.3786,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-09-01",
+      "value": 3.7102,
+      "source": "https://fred.stlouisfed.org/series/SFXRSA",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    }
+  ]
+}

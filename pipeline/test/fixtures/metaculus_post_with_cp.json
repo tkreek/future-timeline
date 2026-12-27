@@ -1,0 +1,16 @@
+{
+  "id": 12345,
+  "title": "Will X happen by 2027?",
+  "nr_forecasters": 321,
+  "question": {
+    "id": 12000, "type": "binary", "status": "open", "resolution": null,
+    "aggregations": {
+      "recency_weighted": {
+        "history": [],
+        "latest": { "start_time": 1798300000, "end_time": null, "forecaster_count": 321,
+          "interval_lower_bounds": [0.21], "centers": [0.27], "interval_upper_bounds": [0.34],
+          "means": [0.29], "forecast_values": [0.73, 0.27] }
+      }
+    }
+  }
+}

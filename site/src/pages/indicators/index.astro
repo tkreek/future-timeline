@@ -1,0 +1,45 @@
+---
+import Base from "../../layouts/Base.astro";
+import IndicatorTile from "../../components/IndicatorTile.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { allIndicatorViews, SIDS, scenarioName } from "../../lib/data.ts";
+import { categoryLabel, CATEGORY_ORDER } from "../../lib/format.ts";
+
+const views = allIndicatorViews();
+const cats = CATEGORY_ORDER.filter(c => views.some(v => v.ind.category === c));
+const withStatus = views.filter(v => v.closest);
+const tally = SIDS.map(s => ({ s, n: withStatus.filter(v => v.closest === s).length }));
+---
+<Base title="Indicators" section="indicators">
+  <header class="page-head">
+    <span class="kicker">Indicators</span>
+    <h1>Which world is the data in?</h1>
+    <p class="dek">Each tracked series has a predicted path under every scenario: a 90% band from the baseline through dated checkpoints. Reality plotted on top shows which story the data is telling. Weekly updates weigh each reading against those bands.</p>
+  </header>
+  {views.length ? (
+    <>
+      {withStatus.length > 0 && (
+        <div class="card" style="margin-bottom:28px">
+          <h2 style="font-size:1rem;margin-bottom:10px">Latest readings, by closest scenario</h2>
+          <div class="segbar" role="img" aria-label={tally.map(t => `${scenarioName(t.s)}: ${t.n}`).join(", ")}>
+            {tally.filter(t => t.n).map(t => <span class={`seg s-${t.s}`} style={`width:${(t.n / withStatus.length) * 100}%`} tabindex="0" data-tip={`${scenarioName(t.s)};;${t.n}|of ${withStatus.length} indicators`}>{t.n}</span>)}
+          </div>
+          <ul class="legend" style="margin-top:8px">{tally.map(t => <li class={`s-${t.s}`}><span class="sw"></span>{scenarioName(t.s)} · {t.n}</li>)}</ul>
+          <p class="chart-note">"Closest" is the scenario whose band centre is nearest the latest observation, measured in standard deviations (σ = band width / 3.29). One reading is a weak signal; the weekly update weights and tempers them.</p>
+        </div>
+      )}
+      {cats.map(c => (
+        <section class="section" style="margin-top:28px" aria-labelledby={`cat-${c}`}>
+          <div class="section-head"><h2 id={`cat-${c}`}>{categoryLabel(c)}</h2></div>
+          <div class="indicator-strip" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">
+            {views.filter(v => v.ind.category === c).map(v => <IndicatorTile v={v} fan />)}
+          </div>
+        </section>
+      ))}
+      <ul class="legend" style="margin-top:20px">
+        {SIDS.map(s => <li class={`s-${s}`}><span class="sw-band"></span>{scenarioName(s)} band</li>)}
+        <li><span class="sw-line" style="background:var(--ink)"></span>Actual</li>
+      </ul>
+    </>
+  ) : <EmptyState title="Indicators are being defined" body="About 30 series (model/indicators.yaml), each with a 90% band per scenario, are on the way." />}
+</Base>

@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2027-03-28T20:00:00Z",
+  "resolvedCount": 3,
+  "brier": {
+    "model": 0.168,
+    "noChangeBaseline": 0.169,
+    "markets": 0.13
+  },
+  "calibration": [
+    {
+      "bin": "0–10%",
+      "predicted": 0.05,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "10–20%",
+      "predicted": 0.15,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "20–30%",
+      "predicted": 0.25,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "30–40%",
+      "predicted": 0.309,
+      "observed": 0,
+      "n": 1
+    },
+    {
+      "bin": "40–50%",
+      "predicted": 0.449,
+      "observed": 0,
+      "n": 1
+    },
+    {
+      "bin": "50–60%",
+      "predicted": 0.548,
+      "observed": 1,
+      "n": 1
+    },
+    {
+      "bin": "60–70%",
+      "predicted": 0.65,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "70–80%",
+      "predicted": 0.75,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "80–90%",
+      "predicted": 0.85,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "90–100%",
+      "predicted": 0.95,
+      "observed": null,
+      "n": 0
+    }
+  ],
+  "perQuestion": [
+    {
+      "id": "Q009",
+      "outcome": 0,
+      "finalP": 0.309,
+      "timeAvgBrier": 0.096
+    },
+    {
+      "id": "Q010",
+      "outcome": 1,
+      "finalP": 0.548,
+      "timeAvgBrier": 0.212,
+      "marketP": 0.64
+    },
+    {
+      "id": "Q011",
+      "outcome": 0,
+      "finalP": 0.449,
+      "timeAvgBrier": 0.196
+    }
+  ]
+}

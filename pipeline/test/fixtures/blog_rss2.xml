@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Example AI Blog</title>
+    <link>https://www.example.com/</link>
+    <item>
+      <title>Lab&#8217;s new model &amp; agents</title>
+      <link>https://www.example.com/posts/new-model/?utm_source=rss&amp;utm_medium=feed#comments</link>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[<p>The model scores <b>80%</b> on GDPval&nbsp;&mdash; up from 70%.</p>]]></description>
+    </item>
+    <item>
+      <title>Guid-only item</title>
+      <guid isPermaLink="true">https://example.com/posts/guid-only</guid>
+      <dc:date>2026-12-25T08:00:00Z</dc:date>
+    </item>
+    <item>
+      <title>Old news</title>
+      <link>https://example.com/posts/old</link>
+      <pubDate>Mon, 01 Dec 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Undated item</title>
+      <link>https://example.com/posts/undated</link>
+    </item>
+    <item>
+      <title>Already logged as evidence</title>
+      <link>http://example.com/posts/logged</link>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 EST</pubDate>
+    </item>
+  </channel>
+</rss>

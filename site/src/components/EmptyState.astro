@@ -1,0 +1,9 @@
+---
+interface Props { title: string; body?: string }
+const { title, body } = Astro.props;
+---
+<div class="empty" role="status">
+  <strong>{title}</strong>
+  {body && <p>{body}</p>}
+  <slot />
+</div>

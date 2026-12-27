@@ -1,0 +1,141 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chart from "../../components/Chart.astro";
+import ForecastTable from "../../components/ForecastTable.astro";
+import EvidenceList from "../../components/EvidenceList.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import ScenarioBadge from "../../components/ScenarioBadge.astro";
+import { site, indicatorView, questionView, evidenceFor, SIDS, scenarioName, scenarioShort, type Indicator } from "../../lib/data.ts";
+import { bandAt, bandPath, addDays, toIso, toTime } from "../../lib/bands.ts";
+import { href } from "../../lib/url.ts";
+import { fmtDate, fmtPeriod, fmtValue, categoryLabel, unitSuffix } from "../../lib/format.ts";
+
+export function getStaticPaths() {
+  return site().indicators.map(ind => ({ params: { id: ind.id }, props: { ind } }));
+}
+const { ind } = Astro.props as { ind: Indicator };
+const s = site();
+const v = indicatorView(ind);
+const names = Object.fromEntries(s.scenarios.map(x => [x.id, x.name]));
+const allPaths = SIDS.flatMap(sc => bandPath(ind, sc));
+const bandEnd = allPaths.reduce((m, b) => (b.date > m ? b.date : m), ind.baseline.date);
+const fifteenBack = toIso(toTime(ind.baseline.date) - 456 * 86400000);
+const firstObs = v.points[0]?.date;
+const start = firstObs && firstObs < ind.baseline.date ? (firstObs > fifteenBack ? firstObs : fifteenBack) : addDays(ind.baseline.date, -30);
+const end = addDays(bandEnd > (v.latest?.date ?? "") ? bandEnd : v.latest!.date, 12);
+const obs = v.points.filter(p => p.date >= start).map(p => ({ date: p.date, value: p.value, note: p.note, method: p.method }));
+const chartData = {
+  ind: { name: ind.name, unit: ind.unit, scale: ind.scale, baseline: ind.baseline, expectations: ind.expectations },
+  obs, asOf: s.asOf, names, short: Object.fromEntries(SIDS.map(x => [x, scenarioShort(x)])), start, end: addDays(end, 0),
+};
+// table view rows: checkpoints and observations
+const dates = [...new Set([...obs.map(o => o.date), ...allPaths.map(b => b.date)])].sort();
+const fmt = (x: number | undefined | null) => fmtValue(x, ind.unit);
+const tableRows = dates.map(d => {
+  const o = obs.find(x => x.date === d);
+  return [d, o ? fmt(o.value) : "", ...SIDS.map(sc => { const b = d >= ind.baseline.date ? bandAt(ind, sc, d) : null; return b ? `${fmt(b.mid)} (${fmt(b.low)}–${fmt(b.high)})` : ""; })];
+});
+const latestBands = v.latest ? SIDS.map(sc => ({ sc, b: bandAt(ind, sc, v.latest!.date), z: v.z[sc] })) : [];
+const relatedIds = [...new Set([...ind.relatedQuestions, ...s.questions.filter(q => q.indicators.includes(ind.id)).map(q => q.id)])];
+const related = relatedIds.map(id => s.questions.find(q => q.id === id)).filter((q): q is NonNullable<typeof q> => !!q).map(questionView);
+const ev = evidenceFor(`indicator:${ind.id}`).concat(s.evidence.filter(e => e.observation?.indicatorId === ind.id && !e.impacts.some(i => i.target === `indicator:${ind.id}`)));
+const dirLabel = { up: "Higher values signal more AI impact", down: "Lower values signal more AI impact", ambiguous: "Direction of AI impact is ambiguous" }[ind.aiImpactDirection];
+const transformLabel = { level: "Level", yoy_pct: "Year-over-year % change", yoy_change: "Year-over-year change" }[ind.transform];
+const inside = latestBands.filter(x => x.b && v.latest && v.latest.value >= x.b.low && v.latest.value <= x.b.high).map(x => x.sc);
+---
+<Base title={ind.name} section="indicators" description={ind.description}>
+  <nav aria-label="Breadcrumb" class="muted" style="font-size:0.85rem;margin-bottom:10px"><a href={href("indicators/")}>Indicators</a> / {categoryLabel(ind.category)}</nav>
+  <header class="page-head" style="max-width:900px">
+    <span class="kicker">{categoryLabel(ind.category)} · {ind.frequency} · {unitSuffix(ind.unit) || ind.unit}</span>
+    <h1>{ind.name}</h1>
+    <p class="dek">{ind.description}</p>
+  </header>
+
+  <div class="stats" style="margin-bottom:20px">
+    <div class="stat">
+      <div class="label">Latest reading</div>
+      <div class="value">{v.latest ? fmt(v.latest.value) : "–"}</div>
+      <div class="delta muted">{v.latest ? fmtPeriod(v.latest.date, ind.frequency) : "No observations yet"}</div>
+    </div>
+    <div class="stat">
+      <div class="label">Baseline</div>
+      <div class="value">{fmt(ind.baseline.value)}</div>
+      <div class="delta muted">{fmtPeriod(ind.baseline.date, ind.frequency)}</div>
+    </div>
+    <div class="stat">
+      <div class="label">Closest scenario</div>
+      <div class="value" style="font-size:1.25rem;padding-top:6px">{v.closest ? <ScenarioBadge id={v.closest} full /> : "–"}</div>
+      <div class="delta muted">{v.closest && v.z[v.closest] != null ? `${v.z[v.closest]! >= 0 ? "+" : "−"}${Math.abs(v.z[v.closest]!).toFixed(1)}σ from its centre` : "Needs an observation"}</div>
+    </div>
+    <div class="stat">
+      <div class="label">Inside the 90% band of</div>
+      <div class="value" style="font-size:1rem;padding-top:8px;display:flex;gap:6px;flex-wrap:wrap">{v.latest ? (inside.length ? inside.map(sc => <ScenarioBadge id={sc} />) : <span class="muted">None</span>) : "–"}</div>
+    </div>
+  </div>
+
+  <Chart type="fan" data={chartData} minHeight={300}
+    title="Predicted paths vs. reality"
+    subtitle={`Shaded: each scenario's 90% band, widening from the baseline through ${fmtDate(bandEnd)}. Line: actual observations${ind.scale === "log" ? " (log scale)" : ""}.`}
+    ariaLabel={`Fan chart for ${ind.name}: three scenario bands with actual observations plotted on top`}
+    table={{ columns: ["Date", "Actual", ...SIDS.map(sc => `${scenarioName(sc)} mid (90% band)`)], numeric: [1], rows: tableRows }}
+    note={`Unit: ${ind.unit}${ind.transform !== "level" ? ` (${transformLabel.toLowerCase()})` : ""}. Source: ${ind.source.name}.${ind.baseline.note ? ` Baseline: ${ind.baseline.note.replace(/\.\s*$/, "")}.` : ""}`}>
+    <ul slot="legend" class="legend">
+      {SIDS.map(sc => <li class={`s-${sc}`}><span class="sw-band"></span>{scenarioName(sc)}</li>)}
+      <li><span class="sw-dot"></span>Actual</li>
+      <li><span class="sw-dot" style="background:var(--surface);border:2px solid var(--ink);box-shadow:none"></span>Baseline</li>
+      <li><span class="sw-dash"></span>Today</li>
+    </ul>
+  </Chart>
+
+  <section class="section grid grid-2" style="margin-top:24px">
+    <div class="card">
+      <h2 style="font-size:1.1rem">Where the latest reading sits</h2>
+      {v.latest ? (
+        <>
+          <p class="muted" style="font-size:0.88rem">{fmt(v.latest.value)} on {fmtDate(v.latest.date)}, compared with each scenario's expected band on that date.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Scenario</th><th scope="col" class="n">Expected</th><th scope="col" class="n">90% band</th><th scope="col" class="n">Distance</th></tr></thead>
+              <tbody>
+                {latestBands.map(x => (
+                  <tr>
+                    <td><span class={`sw s-${x.sc}`} aria-hidden="true"></span>{scenarioName(x.sc)}{x.sc === v.closest && <span class="muted"> · closest</span>}</td>
+                    <td class="n">{x.b ? fmt(x.b.mid) : "–"}</td>
+                    <td class="n">{x.b ? `${fmt(x.b.low)}–${fmt(x.b.high)}` : "–"}</td>
+                    <td class="n">{x.z != null ? `${x.z >= 0 ? "+" : "−"}${Math.abs(x.z).toFixed(1)}σ` : "–"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="chart-note">Distance is (actual − expected) / σ, with σ = (high − low) / 3.29{ind.scale === "log" ? ", computed in log space" : ""}. Weight in scenario updates: {ind.weight}.</p>
+        </>
+      ) : <p class="muted">No observations yet. The first reading will be compared against the bands here.</p>}
+    </div>
+    <div class="card">
+      <h2 style="font-size:1.1rem">Why these bands</h2>
+      <p style="font-size:0.95rem">{ind.rationale}</p>
+      <dl class="kv">
+        <dt>Source</dt><dd><a href={ind.source.url} rel="noopener">{ind.source.name}</a> <span class="muted">({ind.source.method})</span></dd>
+        <dt>Unit</dt><dd>{ind.unit}</dd>
+        <dt>Transform</dt><dd>{transformLabel}</dd>
+        <dt>Scale</dt><dd>{ind.scale}</dd>
+        <dt>Signal</dt><dd>{dirLabel}</dd>
+        <dt>Observations</dt><dd>{v.points.length}{v.points.length ? `, ${fmtDate(v.points[0].date)} to ${fmtDate(v.latest!.date)}` : ""}</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Related questions</h2></div>
+    {related.length ? <div class="card" style="padding:6px 10px"><ForecastTable views={related} compact caption="Questions linked to this indicator" /></div>
+      : <EmptyState title="No linked questions" body="Questions that reference this indicator will appear here." />}
+  </section>
+
+  {ev.length > 0 && (
+    <section class="section">
+      <div class="section-head"><h2>Evidence</h2></div>
+      <div class="card" style="padding:8px 20px"><EvidenceList items={ev} highlight={`indicator:${ind.id}`} /></div>
+    </section>
+  )}
+</Base>

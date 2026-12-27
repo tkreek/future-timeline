@@ -1,0 +1,39 @@
+---
+/** Small server-rendered fan chart: three scenario bands + actual observations. */
+import type { Indicator } from "../lib/data.ts";
+import { bandPath, SIDS, toTime } from "../lib/bands.ts";
+interface Props { ind: Indicator; points: { date: string; value: number }[]; width?: number; height?: number; label: string }
+const { ind, points, width = 240, height = 70, label } = Astro.props;
+const pad = 4;
+const paths = Object.fromEntries(SIDS.map(s => [s, bandPath(ind, s)])) as Record<string, ReturnType<typeof bandPath>>;
+const bandStart = Math.min(...SIDS.map(s => (paths[s][0] ? toTime(paths[s][0].date) : Infinity)));
+const bandEnd = Math.max(...SIDS.map(s => (paths[s].at(-1) ? toTime(paths[s].at(-1)!.date) : -Infinity)));
+const obs = points.filter(p => toTime(p.date) >= bandStart - 365 * 86400000);
+const t0 = Math.min(bandStart, ...obs.map(o => toTime(o.date)));
+const t1 = Math.max(bandEnd, ...obs.map(o => toTime(o.date)));
+const log = ind.scale === "log";
+const f = (v: number) => (log ? Math.log(Math.max(v, 1e-9)) : v);
+const vals = [...SIDS.flatMap(s => paths[s].flatMap(b => [b.low, b.high])), ...obs.map(o => o.value)].map(f).filter(Number.isFinite);
+const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+const X = (t: number) => pad + ((t - t0) / (t1 - t0 || 1)) * (width - 2 * pad);
+const Y = (v: number) => height - pad - ((f(v) - lo) / span) * (height - 2 * pad);
+const area = (s: string) => {
+  const p = paths[s];
+  if (!p.length) return "";
+  return "M" + p.map(b => `${X(toTime(b.date)).toFixed(1)},${Y(b.high).toFixed(1)}`).join("L") + "L" +
+    [...p].reverse().map(b => `${X(toTime(b.date)).toFixed(1)},${Y(b.low).toFixed(1)}`).join("L") + "Z";
+};
+const mid = (s: string) => paths[s].length ? "M" + paths[s].map(b => `${X(toTime(b.date)).toFixed(1)},${Y(b.mid).toFixed(1)}`).join("L") : "";
+const obsPath = obs.length ? "M" + obs.map(o => `${X(toTime(o.date)).toFixed(1)},${Y(o.value).toFixed(1)}`).join("L") : "";
+const lastObs = obs.at(-1);
+const ok = Number.isFinite(t0) && Number.isFinite(t1) && vals.length > 0;
+---
+{ok ? (
+  <svg class="spark" width="100%" height={height} viewBox={`0 0 ${width} ${height}`} preserveAspectRatio="none" role="img" aria-label={label}>
+    {SIDS.map(s => <path class={`sp-band s-${s}`} d={area(s)} />)}
+    {SIDS.map(s => <path class={`sp-mid s-${s}`} d={mid(s)} vector-effect="non-scaling-stroke" />)}
+    {obsPath && <path class="sp-line" d={obsPath} vector-effect="non-scaling-stroke" />}
+  </svg>
+) : (
+  <svg class="spark" width="100%" height={height} viewBox={`0 0 ${width} ${height}`} role="img" aria-label={`${label}: no bands`}><text class="sp-empty" x="4" y={height / 2}>no bands yet</text></svg>
+)}

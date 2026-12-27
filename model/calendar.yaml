@@ -1,0 +1,284 @@
+# Upcoming data releases (Release[] in core/src/schema.ts). Shown on the site and used by the daily run
+# (agent/playbooks/daily.md, step 3). Coverage: 2026-12-31 through 2027-04-29.
+#
+# Verified against official schedules on 2026-12-27:
+#   BLS Employment Situation / JOLTS / CPI / Productivity: https://www.bls.gov/schedule/news_release/
+#   BEA GDP + Personal Income: https://www.bea.gov/news/schedule/next-year
+#   FOMC: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (statement day = 2nd day)
+#   Challenger 2027 release dates: https://www.challengergray.com/blog/2027-challenger-report-release-dates/
+#   TSMC Q4 2026 conference: investor.tsmc.com
+# "(est.)" = not yet announced. Inferred from the same release in prior years. Replace with the
+# confirmed date once it's announced (big-tech earnings dates usually land in the first half of January).
+# indicators/questions link to ids in model/indicators.yaml and model/questions.yaml.
+
+releases:
+  - date: "2026-12-31"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-01-05"
+    name: JOLTS (Nov 2026)
+    source: BLS
+    url: https://www.bls.gov/news.release/jolts.htm
+    indicators: [information-job-openings-rate, pbs-quits-rate]
+    questions: []
+  - date: "2027-01-06"
+    name: ADP National Employment Report (Dec 2026) (est.)
+    source: ADP Research
+    url: https://adpemploymentreport.com/
+    indicators: []
+    questions: []
+  - date: "2027-01-07"
+    name: Challenger Job Cuts Report (Dec 2026)
+    source: "Challenger, Gray & Christmas"
+    url: https://www.challengergray.com/blog/2027-challenger-report-release-dates/
+    indicators: [challenger-ai-job-cuts-ytd]
+    questions: []
+  - date: "2027-01-08"
+    name: Employment Situation (Dec 2026)
+    source: BLS
+    url: https://www.bls.gov/news.release/empsit.htm
+    indicators: [unemployment-rate, information-employment, pbs-employment, computer-systems-design-employment, bachelors-unemployment-rate]
+    questions: []
+  - date: "2027-01-13"
+    name: Consumer Price Index (Dec 2026)
+    source: BLS
+    url: https://www.bls.gov/news.release/cpi.htm
+    indicators: [electricity-cpi-yoy]
+    questions: []
+  - date: "2027-01-14"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-01-14"
+    name: TSMC Q4 2026 earnings
+    source: TSMC
+    url: https://investor.tsmc.com/english/quarterly-results/2026/q4
+    indicators: []
+    questions: []
+  - date: "2027-01-27"
+    name: FOMC statement (Jan 26–27 meeting)
+    source: Federal Reserve
+    url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+    indicators: []
+    questions: []
+  - date: "2027-01-27"
+    name: Meta Q4 2026 earnings (est.)
+    source: Meta
+    url: https://investor.atmeta.com/investor-events/default.aspx
+    indicators: [hyperscaler-capex]
+    questions: []
+  - date: "2027-01-27"
+    name: Microsoft FY27 Q2 (Dec quarter) earnings (est.)
+    source: Microsoft
+    url: https://www.microsoft.com/en-us/investor/events/events-upcoming
+    indicators: [hyperscaler-capex]
+    questions: []
+  - date: "2027-01-28"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-01-28"
+    name: "GDP (Q4 2026, advance) + Personal Income & Outlays (Dec 2026)"
+    source: BEA
+    url: https://www.bea.gov/news/schedule/next-year
+    indicators: []
+    questions: []
+  - date: "2027-02-02"
+    name: JOLTS (Dec 2026)
+    source: BLS
+    url: https://www.bls.gov/news.release/jolts.htm
+    indicators: [information-job-openings-rate, pbs-quits-rate]
+    questions: []
+  - date: "2027-02-03"
+    name: ADP National Employment Report (Jan 2027) (est.)
+    source: ADP Research
+    url: https://adpemploymentreport.com/
+    indicators: []
+    questions: []
+  - date: "2027-02-03"
+    name: Alphabet Q4 2026 earnings (est.)
+    source: Alphabet
+    url: https://abc.xyz/investor/events/
+    indicators: [hyperscaler-capex]
+    questions: []
+  - date: "2027-02-04"
+    name: Amazon Q4 2026 earnings (est.)
+    source: Amazon
+    url: https://ir.aboutamazon.com/events/default.aspx
+    indicators: [hyperscaler-capex]
+    questions: []
+  - date: "2027-02-04"
+    name: Challenger Job Cuts Report (Jan 2027)
+    source: "Challenger, Gray & Christmas"
+    url: https://www.challengergray.com/blog/2027-challenger-report-release-dates/
+    indicators: [challenger-ai-job-cuts-ytd]
+    questions: []
+  - date: "2027-02-04"
+    name: "Productivity and Costs (Q4 2026, preliminary)"
+    source: BLS
+    url: https://www.bls.gov/news.release/prod2.htm
+    indicators: [productivity-yoy, labor-share]
+    questions: []
+  - date: "2027-02-05"
+    name: Employment Situation (Jan 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/empsit.htm
+    indicators: [unemployment-rate, information-employment, pbs-employment, computer-systems-design-employment, bachelors-unemployment-rate]
+    questions: []
+  - date: "2027-02-11"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-02-11"
+    name: Consumer Price Index (Jan 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/cpi.htm
+    indicators: [electricity-cpi-yoy]
+    questions: []
+  - date: "2027-02-24"
+    name: NVIDIA Q4 FY2027 earnings (est.)
+    source: NVIDIA
+    url: https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx
+    indicators: []
+    questions: []
+  - date: "2027-02-25"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-02-25"
+    name: "GDP (Q4 2026, second) + Personal Income & Outlays (Jan 2027)"
+    source: BEA
+    url: https://www.bea.gov/news/schedule/next-year
+    indicators: []
+    questions: []
+  - date: "2027-02-26"
+    name: "Labor Market for Recent College Graduates (2026 Q4 update) (est., expected in February)"
+    source: NY Fed
+    url: https://www.newyorkfed.org/research/college-labor-market
+    indicators: [nyfed-recent-grad-unemployment]
+    questions: []
+  - date: "2027-03-03"
+    name: ADP National Employment Report (Feb 2027) (est.)
+    source: ADP Research
+    url: https://adpemploymentreport.com/
+    indicators: []
+    questions: []
+  - date: "2027-03-04"
+    name: Challenger Job Cuts Report (Feb 2027)
+    source: "Challenger, Gray & Christmas"
+    url: https://www.challengergray.com/blog/2027-challenger-report-release-dates/
+    indicators: [challenger-ai-job-cuts-ytd]
+    questions: []
+  - date: "2027-03-04"
+    name: "Productivity and Costs (Q4 2026, revised)"
+    source: BLS
+    url: https://www.bls.gov/news.release/prod2.htm
+    indicators: [productivity-yoy, labor-share]
+    questions: []
+  - date: "2027-03-05"
+    name: Employment Situation (Feb 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/empsit.htm
+    indicators: [unemployment-rate, information-employment, pbs-employment, computer-systems-design-employment, bachelors-unemployment-rate]
+    questions: []
+  - date: "2027-03-09"
+    name: JOLTS (Jan 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/jolts.htm
+    indicators: [information-job-openings-rate, pbs-quits-rate]
+    questions: []
+  - date: "2027-03-10"
+    name: Consumer Price Index (Feb 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/cpi.htm
+    indicators: [electricity-cpi-yoy]
+    questions: []
+  - date: "2027-03-11"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-03-17"
+    name: FOMC statement + Summary of Economic Projections (Mar 16–17 meeting)
+    source: Federal Reserve
+    url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+    indicators: []
+    questions: []
+  - date: "2027-03-25"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-03-30"
+    name: JOLTS (Feb 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/jolts.htm
+    indicators: [information-job-openings-rate, pbs-quits-rate]
+    questions: []
+  - date: "2027-03-31"
+    name: ADP National Employment Report (Mar 2027) (est.)
+    source: ADP Research
+    url: https://adpemploymentreport.com/
+    indicators: []
+    questions: []
+  - date: "2027-03-31"
+    name: "GDP (Q4 2026, third) + corporate profits + Personal Income & Outlays (Feb 2027)"
+    source: BEA
+    url: https://www.bea.gov/news/schedule/next-year
+    indicators: []
+    questions: []
+  - date: "2027-04-01"
+    name: Challenger Job Cuts Report (Mar 2027)
+    source: "Challenger, Gray & Christmas"
+    url: https://www.challengergray.com/blog/2027-challenger-report-release-dates/
+    indicators: [challenger-ai-job-cuts-ytd]
+    questions: []
+  - date: "2027-04-02"
+    name: Employment Situation (Mar 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/empsit.htm
+    indicators: [unemployment-rate, information-employment, pbs-employment, computer-systems-design-employment, bachelors-unemployment-rate]
+    questions: []
+  - date: "2027-04-08"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-04-13"
+    name: Consumer Price Index (Mar 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/cpi.htm
+    indicators: [electricity-cpi-yoy]
+    questions: []
+  - date: "2027-04-22"
+    name: Census Business Trends and Outlook Survey biweekly release (est.)
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
+    questions: []
+  - date: "2027-04-28"
+    name: FOMC statement (Apr 27–28 meeting)
+    source: Federal Reserve
+    url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+    indicators: []
+    questions: []
+  - date: "2027-04-29"
+    name: "GDP (Q1 2027, advance) + Personal Income & Outlays (Mar 2027)"
+    source: BEA
+    url: https://www.bea.gov/news/schedule/next-year
+    indicators: []
+    questions: []

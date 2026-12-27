@@ -1,0 +1,1056 @@
+# Future Timeline forecast questions. Schema: core/src/schema.ts (Question). Conventions: model/README.md.
+# P(yes) = Σ prior_s · pGivenScenario_s (+ adjustment in log-odds). Lock-date priors: steady .55, acceleration .20, turbulence .25.
+# Q001-Q020 migrate P01-P20 from predictions.md (legacyId). Several were re-thresholded or reframed because they had
+# already effectively resolved in 2026. See each question's `notes`, and predictions.md for the historical table.
+# pGivenScenario and resolution fields are FROZEN after lockedOn (2027-01-07).
+questions:
+
+  # ═════════════════════════ Migrated from predictions.md (P01-P20) ═════════════════════════
+
+  - id: Q001
+    legacyId: P01
+    title: Will a publicly available AI model reach a METR 50% time horizon of at least 320 hours in 2027?
+    category: capabilities
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, METR publishes a 50% time-horizon point estimate of at least
+        320 human working hours for a model that is publicly available (generally available via API or a consumer
+        product) at the time of publication. Use METR's headline estimate on its then-current primary task suite
+        (as of Nov 2026, TH1.1 + TH2 pooled), not alternative human-time estimates or confidence bounds. NO otherwise.
+      source: METR publications (metr.org blog, time-horizons page, reports)
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.42, acceleration: 0.80, turbulence: 0.22 }
+    adjustment: 0
+    indicators: [metr-time-horizon]
+    markets:
+      - { platform: kalshi, ref: KXMETRHORIZON-27DEC31-T320, url: "https://kalshi.com/markets/kxmetrhorizon", comparability: close }
+      - { platform: manifold, ref: "2g5OlNc0ly#128+ hours", url: "https://manifold.markets/Benthamite/what-will-the-frontier-metr-time-ho-zsSz9zytSP", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Re-thresholded from the original ">=40 hours". METR's Nov-2026 update already puts GPT-6 Astra at 40 h
+      (Opus 5.5 at 39 h) on the pooled suite, so the original bar was effectively met before the lock. 320 h
+      (two work-months) keeps the question at its original ~45% and matches Kalshi's "at least 2 months" strike
+      (Kalshi counts any model, ours requires a public one). The task suite tops out near 200 h, so the risk that
+      METR declines to publish such an estimate is part of this forecast.
+
+  - id: Q002
+    legacyId: P02
+    title: Will the combined 2027 capital expenditures of Microsoft, Alphabet, Amazon and Meta exceed their combined 2026 capex?
+    category: economy
+    resolution:
+      criteria: >-
+        Sum each company's capital expenditures for calendar 2027 and calendar 2026, as reported in 10-K/10-Q filings
+        or earnings releases (Microsoft: sum the four fiscal quarters that make up each calendar year). Use the same
+        definition for both years (the company's headline capex figure, including finance leases if that headline
+        includes them). YES if the 2027 total is greater than the 2026 total.
+      source: Company 10-K / 10-Q filings and earnings releases (SEC EDGAR)
+      date: "2028-02-28"
+    pGivenScenario: { steady: 0.93, acceleration: 0.97, turbulence: 0.62 }
+    adjustment: 0
+    indicators: [hyperscaler-capex]
+    markets:
+      - { platform: manifold, ref: 8LclOupNOQ, url: "https://manifold.markets/ChristopherBerzins/will-amazon-microsoft-alphabet-meta", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: 2026 combined guidance is about $720-740B. Even in turbulence, cuts would have to start early in 2027 to bring the full year below 2026.
+
+  - id: Q003
+    legacyId: P03
+    title: Will the Nasdaq-100 close at least 20% below its peak at some point in 2027?
+    category: economy
+    resolution:
+      criteria: >-
+        YES if on any trading day from 2027-01-04 to 2027-12-31 the Nasdaq-100 (NDX) closes at least 20% below the
+        highest NDX close recorded from 2026-01-01 up to that day. The 2026 high so far is 31,224.69 (2026-10-06),
+        which implies a threshold of 24,979.75 unless a new high is set. Closing prices only.
+      source: Nasdaq / FRED series NASDAQ100
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.13, acceleration: 0.20, turbulence: 0.66 }
+    adjustment: 0
+    indicators: [nasdaq-100, hy-credit-spread]
+    markets:
+      - { platform: manifold, ref: 5n5Rly9yCU, url: "https://manifold.markets/ManiPart/will-the-ai-bubble-pop-before-2028", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      "Peak" sharpened to the running maximum since 2026-01-01, so the late-2026 high counts. NDX fell 19.8%
+      peak-to-trough in Oct-Nov 2026 and sits 10.3% below the peak as of 2026-12-24. Markets price elevated
+      downside (Kalshi 2027 recession ~26%).
+
+  - id: Q004
+    legacyId: P04
+    title: Will OpenAI's shares begin trading publicly by the end of 2027?
+    category: economy
+    resolution:
+      criteria: >-
+        YES if shares of OpenAI (or its successor or parent holding the OpenAI business) begin trading on a US or
+        major foreign exchange via an IPO, direct listing, or SPAC merger between 2027-01-01 and 2027-12-31.
+        A confidential or public S-1 alone is not enough.
+      source: SEC EDGAR, exchange announcements, major financial press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.72, acceleration: 0.70, turbulence: 0.40 }
+    adjustment: 0
+    indicators: [ai-lab-revenue-run-rate, nasdaq-100]
+    markets:
+      - { platform: polymarket, ref: will-openai-ipo-by-june-30-2027, url: "https://polymarket.com/event/openai-ipo-by", comparability: close }
+      - { platform: kalshi, ref: KXIPOOPENAI-27JUN01, url: "https://kalshi.com/markets/kxipoopenai", comparability: close }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Reframed. The original "OpenAI or Anthropic files publicly for an IPO" resolved in 2026: Anthropic filed a
+      public S-1 on 2026-10-26 and listed on Nasdaq (ANT) on 2026-11-19. OpenAI filed a confidential draft S-1 in
+      June 2026. Markets price an OpenAI IPO by mid-2027 at ~52-59%. The mixture (~0.64) deliberately breaks the
+      ±0.03 migration rule because the original question no longer exists.
+
+  - id: Q005
+    legacyId: P05
+    title: Will a Fortune 100 company announce at least 10,000 layoffs explicitly attributed to AI in 2027?
+    category: labor
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, a company on the 2026 Fortune 500 list ranked 1-100 announces job
+        cuts of at least 10,000 positions (one announcement or one named program) and the company's own statement
+        (press release, SEC filing, CEO/CFO memo or public remarks) cites AI or automation as a primary reason. Reports
+        that merely speculate about AI, or statements naming AI as one of several minor factors, do not count.
+      source: Company statements, SEC filings, major press (WSJ, Bloomberg, Reuters)
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.30, acceleration: 0.50, turbulence: 0.40 }
+    adjustment: 0
+    indicators: [challenger-ai-job-cuts-ytd]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q006
+    legacyId: P06
+    title: Will a US federal law that preempts state AI laws be enacted in 2027?
+    category: policy
+    resolution:
+      criteria: >-
+        YES if a federal statute signed into law (or enacted over a veto) between 2027-01-01 and 2027-12-31 contains a
+        provision that expressly preempts, or imposes a moratorium on enforcing, state laws regulating the development
+        or deployment of AI systems, either generally or for a broad class such as frontier or general-purpose models.
+        Preemption limited to a narrow non-AI domain, executive orders, and agency rules do not count.
+      source: congress.gov, Federal Register, major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.07, acceleration: 0.15, turbulence: 0.05 }
+    adjustment: 0
+    indicators: [state-ai-bills-enacted]
+    markets:
+      - { platform: manifold, ref: Nsu60yAERt, url: "https://manifold.markets/AdamK/will-a-federal-moratorium-on-all-st", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Lowered from 15% to ~8% (outside the ±0.03 migration rule). Democrats won both chambers in Nov 2026 and take
+      control in Jan 2027. Most Democrats and 200+ state lawmakers oppose preemption, and the White House-backed
+      approach (e.g., the Obernolte draft) had stalled even under GOP control. Acceleration (national-security
+      framing) is the main route to YES.
+
+  - id: Q007
+    legacyId: P07
+    title: Will a state actor's theft of frontier AI model weights be publicly confirmed in 2027?
+    category: policy
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, a frontier AI lab (OpenAI, Anthropic, Google DeepMind, Meta, xAI or
+        a comparable lab) or a national government (e.g., a US agency, DOJ indictment, or allied government) publicly
+        confirms that weights of one of that lab's frontier models were exfiltrated by, or on behalf of, a state actor.
+        The theft itself may predate 2027. Unconfirmed media reports do not count.
+      source: Lab statements, government statements / indictments, major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.08, acceleration: 0.18, turbulence: 0.08 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: manifold, ref: 9LpZ8ELU2c, url: "https://manifold.markets/Terminator2/will-a-frontier-ai-lab-confirm-that", comparability: close }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q008
+    legacyId: P08
+    title: Will a cyberattack causing at least $1B in damage or a major infrastructure outage be attributed to largely autonomous AI in 2027?
+    category: policy
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, a national government (agency or official report) or a major security
+        firm (e.g., Mandiant/Google, Microsoft, CrowdStrike, Palo Alto Networks, Anthropic or OpenAI threat intelligence)
+        attributes to an attack carried out largely autonomously by AI agents either (a) estimated damage of at least
+        $1B, or (b) an outage of critical infrastructure (power, water, telecom, payments, healthcare systems) affecting
+        at least 100,000 people or lasting more than 24 hours. The attack may have happened earlier if attribution
+        comes in 2027.
+      source: Government advisories (CISA, NCSC, etc.), security firm reports, major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.13, acceleration: 0.22, turbulence: 0.20 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: metaculus, ref: "45427", url: "https://www.metaculus.com/questions/45427/", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Sharpened "major infrastructure outage" to a numeric threshold. Autonomous AI-driven intrusions were already
+      documented in 2026 (e.g., AI-generated exploits against US water systems), but none reached $1B in damage.
+
+  - id: Q009
+    legacyId: P09
+    title: Will AI be primarily credited with solving a Millennium Prize Problem in 2027?
+    category: capabilities
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, a proof or disproof of one of the six unsolved Millennium Prize
+        Problems is announced in which an AI system is credited with the primary contribution, and by 2028-01-31 the
+        result is widely regarded as correct: a complete formal verification (e.g., Lean) accepted by experts, OR public
+        endorsement by at least two leading experts in the relevant field reported by Quanta Magazine or Nature. An
+        official Clay Mathematics Institute award is not required.
+      source: Quanta Magazine, Nature, Clay Mathematics Institute, expert statements
+      date: "2028-01-31"
+    pGivenScenario: { steady: 0.33, acceleration: 0.65, turbulence: 0.25 }
+    adjustment: 0
+    indicators: [eci-frontier]
+    markets:
+      - { platform: manifold, ref: UsRnlu52sz, url: "https://manifold.markets/DanielMittelman/will-an-ai-solve-a-millennium-probl", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Re-thresholded. The original bar ("a math problem open 20+ years that professional mathematicians worked on")
+      was cleared in May 2026, when an OpenAI model disproved Erdős's 1946 unit-distance conjecture (confirmed by
+      Gowers and others), and AI has since helped close ~100 Erdős problems. Raising the bar to Millennium Problems
+      keeps the question near its original ~35%. Markets are more bullish (Manifold 56% on stricter Clay-confirmation
+      wording; Kalshi 74% for an Anthropic announcement).
+
+  - id: Q010
+    legacyId: P10
+    title: Will the FDA approve a drug discovered mainly by AI in 2027?
+    category: capabilities
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, the FDA grants a first approval (NDA/BLA) for a new molecular entity
+        whose sponsor or originator publicly describes target identification or molecular design as primarily performed
+        by AI/machine-learning models (generative or predictive ML; e.g., Insilico's rentosertib, Recursion, Isomorphic
+        or Exscientia-origin molecules). Molecules designed mainly by physics-based computational chemistry (e.g.,
+        Schrödinger FEP-designed zasocitinib, which is covered by Q046), and drugs where AI only assisted trials or
+        repurposing, do not count.
+      source: FDA approvals (Drugs@FDA, FDA press releases), sponsor statements
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.06, acceleration: 0.10, turbulence: 0.06 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: manifold, ref: EPElZACUpd, url: "https://manifold.markets/KevinRooseMG/will-the-fda-approve-an-aidiscovere", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Sharpened to exclude physics-based design. Takeda's zasocitinib (designed with Schrödinger's platform) has a
+      Q1-2027 PDUFA date and would otherwise make this question mostly about one approval. The Manifold market
+      explicitly counts zasocitinib, so it is not comparable here (see Q046).
+
+  - id: Q011
+    legacyId: P11
+    title: Will the NY Fed's recent-graduate unemployment rate for 2027:Q3 be higher than for 2026:Q3?
+    category: labor
+    resolution:
+      criteria: >-
+        Using the most recent NY Fed "Labor Market for Recent College Graduates" release published by 2027-12-31
+        (expected Nov 2027, covering 2027:Q3), YES if the recent-graduate unemployment rate for the latest available
+        quarter is strictly higher than the same quarter of 2026 as shown in that same release (vintage-consistent).
+        If 2027:Q3 is not available by 2027-12-31, compare the latest available 2027 quarter with the same 2026
+        quarter. Ties resolve NO.
+      source: Federal Reserve Bank of New York
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.38, acceleration: 0.60, turbulence: 0.60 }
+    adjustment: 0
+    indicators: [nyfed-recent-grad-unemployment]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: "2026:Q3 was 5.2%, down from a ~5.9% peak in late 2025."
+
+  - id: Q012
+    legacyId: P12
+    title: Will driverless paid robotaxi service operate in at least 30 US metro areas on 2027-12-31?
+    category: adoption
+    resolution:
+      criteria: >-
+        YES if on 2027-12-31 members of the general public (no invitation or waitlist) can hail and pay for rides in
+        vehicles with no human safety driver or safety monitor on board, in at least 30 distinct US metropolitan
+        statistical areas, counting all operators combined (Waymo, Tesla, Zoox, May Mobility, etc.). Airport-only or
+        campus-only services do not count.
+      source: Company announcements and service maps; major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.60, acceleration: 0.72, turbulence: 0.42 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: manifold, ref: "2qy2A6LtS0#30-39|40+", url: "https://manifold.markets/JoshYou/waymo-service-in-how-many-top50-us", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Re-thresholded from ">=10 metros". Waymo alone already serves ~15 US cities (Dec 2026, up from 5 at the start
+      of 2026). Markets expect Waymo at 20-29 top-50 metros by end-2027 (~59%) and Tesla driverless in 10+ metros by
+      Aug 2027 (~86%), so 30 distinct metros keeps this near its original 60%.
+
+  - id: Q013
+    legacyId: P13
+    title: Will a company report at least 10,000 humanoid robots deployed in paid commercial work by the end of 2027?
+    category: adoption
+    resolution:
+      criteria: >-
+        YES if by 2027-12-31 a single company (manufacturer or operator) discloses at least 10,000 humanoid robots
+        (bipedal or wheeled-base with humanoid upper body) cumulatively deployed with customers doing paid
+        commercial work, such as manufacturing, logistics, retail or services. Units shipped for research, education,
+        entertainment or demos, and robots used only internally by the maker, do not count.
+      source: Company disclosures (filings, earnings, press releases)
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.13, acceleration: 0.25, turbulence: 0.10 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: metaculus, ref: "19879", url: "https://www.metaculus.com/questions/19879/", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: About 13,000 humanoids shipped worldwide in 2025 (Omdia), mostly Chinese makers and mostly research or pilot units. Unitree targets 10-20K units in 2026.
+
+  - id: Q014
+    legacyId: P14
+    title: Will Nvidia be the world's most valuable public company at the close on 2027-12-31?
+    category: economy
+    resolution:
+      criteria: >-
+        YES if Nvidia has the largest market capitalization of any publicly traded company at the close of trading on
+        the last trading day of 2027 (2027-12-31), per companiesmarketcap.com or Bloomberg/Reuters reporting.
+      source: companiesmarketcap.com, Bloomberg, Reuters
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.20, acceleration: 0.38, turbulence: 0.07 }
+    adjustment: 0
+    indicators: [nasdaq-100, hyperscaler-capex]
+    markets:
+      - { platform: polymarket, ref: will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-2027, url: "https://polymarket.com/event/largest-company-end-of-december-2027", comparability: exact }
+      - { platform: manifold, ref: "5qnc0gsqcZ#NVIDIA", url: "https://manifold.markets/256/largest-company-end-of-2027", comparability: exact }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Lowered from 55% to ~20% (outside the ±0.03 migration rule). As of 2026-12-23 Apple is ~$4.96T, Alphabet
+      ~$3.5T, and Nvidia and Microsoft ~$3.3-3.4T. Nvidia would need to outperform Apple by ~47%. Polymarket 22.5%,
+      Manifold 21%.
+
+  - id: Q015
+    legacyId: P15
+    title: Will a Pew or Gallup survey published in 2027 show that a majority of US adults use AI chatbots at least weekly?
+    category: society
+    resolution:
+      criteria: >-
+        YES if a Pew Research Center or Gallup survey of US adults (all adults, not only workers), published between
+        2027-01-01 and 2027-12-31, reports that more than 50% use AI chatbots (or "AI chatbots/assistants such as
+        ChatGPT") at least once a week, either directly or as the sum of frequency categories at or above weekly in the
+        published topline. Employee-only surveys do not count.
+      source: Pew Research Center, Gallup
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.33, acceleration: 0.48, turbulence: 0.28 }
+    adjustment: 0
+    indicators: [chatgpt-weekly-users, btos-ai-use-rate]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Lowered from 55% to ~35% (outside the ±0.03 migration rule). Pew's Feb-2026 survey found about 50% use chatbots
+      at all and 24% daily, with 25% "several times a week or less", which implies roughly 35-40% weekly or more.
+      Gallup's 2026 figures cover employees only (32% use AI at work a few times a week or more).
+
+  - id: Q016
+    legacyId: P16
+    title: Will the US and China sign a binding bilateral or multilateral AI agreement in 2027?
+    category: policy
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, the US and China both sign a treaty or formal agreement whose primary
+        subject is AI and which contains binding commitments (e.g., verification, limits, or legally binding obligations).
+        Joint statements, dialogues, MOUs without binding terms, and summit declarations do not count.
+      source: US State Department / White House, PRC MFA, major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.03, acceleration: 0.04, turbulence: 0.02 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: polymarket, ref: us-x-china-ai-safety-agreement-by-december-31-2027, url: "https://polymarket.com/event/us-x-china-ai-safety-agreement-by", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Polymarket (~33%) counts any announced "AI safety agreement", a much lower bar than a binding signed agreement.
+
+  - id: Q017
+    legacyId: P17
+    title: Will the best AI model score at least 90% "as good as or better than an expert" on GDPval in 2027?
+    category: capabilities
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-12-31, OpenAI, a model's developer, or an independent evaluator using
+        OpenAI's GDPval grading protocol reports a wins+ties rate of at least 90% versus industry experts on the GDPval
+        gold set (or an OpenAI-designated successor version of GDPval). Elo-only variants (e.g., GDPval-AA) and
+        unrelated benchmarks (e.g., GDPx) do not count.
+      source: OpenAI GDPval publications, lab model cards, independent evaluators
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.52, acceleration: 0.80, turbulence: 0.40 }
+    adjustment: 0
+    indicators: [gdpval-best]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      Re-thresholded from ">=80%". GPT-5.5 reportedly scored 84.9% (Apr 2026), GPT-5.4 83%, Claude Opus 4.7 80.3%.
+      There's a real risk labs stop reporting GDPval, which pushes the forecast down.
+
+  - id: Q018
+    legacyId: P18
+    title: Will US Information-sector employment be lower in Dec 2027 than in Dec 2026?
+    category: labor
+    resolution:
+      criteria: >-
+        Using the BLS Employment Situation for December 2027 (released ~early Jan 2028), YES if seasonally adjusted
+        Information employment (CES series CES5000000001 / FRED USINFO) for Dec 2027 is lower than for Dec 2026, both as
+        published in that same release.
+      source: BLS Current Employment Statistics
+      date: "2028-01-15"
+    pGivenScenario: { steady: 0.65, acceleration: 0.85, turbulence: 0.80 }
+    adjustment: 0
+    indicators: [information-employment]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Nov 2026 was 2,739K (-109K YoY), but flat for three months.
+
+  - id: Q019
+    legacyId: P19
+    title: Will US Professional & Business Services employment be lower in Dec 2027 than in Dec 2026?
+    category: labor
+    resolution:
+      criteria: >-
+        Using the BLS Employment Situation for December 2027 (released ~early Jan 2028), YES if seasonally adjusted
+        Professional and Business Services employment (FRED USPBS) for Dec 2027 is lower than for Dec 2026, both as
+        published in that same release.
+      source: BLS Current Employment Statistics
+      date: "2028-01-15"
+    pGivenScenario: { steady: 0.22, acceleration: 0.55, turbulence: 0.72 }
+    adjustment: 0
+    indicators: [pbs-employment]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q020
+    legacyId: P20
+    title: Will the US unemployment rate be 5.0% or higher for any month of 2027?
+    category: labor
+    resolution:
+      criteria: >-
+        YES if the seasonally adjusted U-3 unemployment rate for any reference month January-December 2027 is 5.0% or
+        higher, as first published or as revised in any BLS Employment Situation release published by 2028-01-15.
+      source: BLS Employment Situation (FRED UNRATE)
+      date: "2028-01-15"
+    pGivenScenario: { steady: 0.09, acceleration: 0.25, turbulence: 0.50 }
+    adjustment: 0
+    indicators: [unemployment-rate]
+    markets:
+      - { platform: kalshi, ref: KXU3EOY-28JAN07-T5.0, url: "https://kalshi.com/markets/kxu3eoy", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Kalshi prices December-2027 U-3 above 5.0% at ~35% (thin), which suggests our ~22% may be too low. Nov 2026 was 4.0%.
+
+  # ═════════════════════════ New questions: early-resolving (by 2027-06-30) ═════════════════════════
+
+  - id: Q021
+    title: Will the US unemployment rate for March 2027 be 4.2% or higher?
+    category: labor
+    resolution:
+      criteria: YES if the seasonally adjusted U-3 rate for March 2027, as first published in the Employment Situation release (expected 2027-04-02), is 4.2% or higher.
+      source: BLS Employment Situation (FRED UNRATE)
+      date: "2027-04-10"
+    pGivenScenario: { steady: 0.25, acceleration: 0.32, turbulence: 0.45 }
+    adjustment: 0
+    indicators: [unemployment-rate]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q022
+    title: Will US Information-sector employment for May 2027 be 2,720K or lower?
+    category: labor
+    resolution:
+      criteria: YES if seasonally adjusted Information employment (FRED USINFO) for May 2027, as first published in the Employment Situation release (expected 2027-06-04), is at or below 2,720 thousand.
+      source: BLS Current Employment Statistics
+      date: "2027-06-10"
+    pGivenScenario: { steady: 0.32, acceleration: 0.78, turbulence: 0.72 }
+    adjustment: 0
+    indicators: [information-employment, information-job-openings-rate]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Nov 2026 was 2,739K. The Feb-2027 benchmark revision can shift the level, and that risk is part of the forecast.
+
+  - id: Q023
+    title: Will US computer systems design employment for April 2027 be 2,340K or lower?
+    category: labor
+    resolution:
+      criteria: YES if seasonally adjusted employment in computer systems design and related services (FRED CES6054150001) for April 2027, as first published in the Employment Situation release (expected 2027-05-07), is at or below 2,340.0 thousand.
+      source: BLS Current Employment Statistics
+      date: "2027-05-15"
+    pGivenScenario: { steady: 0.42, acceleration: 0.76, turbulence: 0.70 }
+    adjustment: 0
+    indicators: [computer-systems-design-employment]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Nov 2026 was 2,351.1K (-30K YoY).
+
+  - id: Q024
+    title: Will US Professional & Business Services employment for May 2027 be below its December 2026 level?
+    category: labor
+    resolution:
+      criteria: YES if, in the Employment Situation release for May 2027 (expected 2027-06-04), seasonally adjusted PBS employment (FRED USPBS) for May 2027 is lower than for December 2026, both as published in that release.
+      source: BLS Current Employment Statistics
+      date: "2027-06-10"
+    pGivenScenario: { steady: 0.15, acceleration: 0.50, turbulence: 0.65 }
+    adjustment: 0
+    indicators: [pbs-employment]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q025
+    title: Will Challenger report at least 45,000 AI-cited US job cuts in Q1 2027?
+    category: labor
+    resolution:
+      criteria: YES if the year-to-date count of announced job cuts attributed to artificial intelligence in Challenger, Gray & Christmas's March 2027 report (expected early April 2027) is at least 45,000. If no YTD figure is given, sum the January-March monthly AI-cited figures.
+      source: Challenger, Gray & Christmas monthly job cuts report
+      date: "2027-04-15"
+    pGivenScenario: { steady: 0.42, acceleration: 0.60, turbulence: 0.62 }
+    adjustment: 0
+    indicators: [challenger-ai-job-cuts-ytd]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: 2026 averaged ~13K AI-cited cuts per month (142,393 Jan-Nov), with very lumpy months (Oct 1,265, Nov 20,992).
+
+  - id: Q027
+    title: Will the NY Fed's recent-graduate unemployment rate for 2027:Q1 be 5.5% or higher?
+    category: labor
+    resolution:
+      criteria: YES if the recent-college-graduate unemployment rate for 2027:Q1, as first published by the NY Fed (expected May 2027), is 5.5% or higher. If 2027:Q1 isn't published by 2027-06-30, resolves on the latest quarter available then.
+      source: Federal Reserve Bank of New York, The Labor Market for Recent College Graduates
+      date: "2027-06-30"
+    pGivenScenario: { steady: 0.25, acceleration: 0.37, turbulence: 0.40 }
+    adjustment: 0
+    indicators: [nyfed-recent-grad-unemployment]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q028
+    title: Will the unemployment rate for college graduates (25+) reach 3.0% in any month from January to May 2027?
+    category: labor
+    resolution:
+      criteria: YES if the seasonally adjusted unemployment rate for people 25+ with a bachelor's degree or higher (FRED LNS14027662) is 3.0% or higher for any reference month January-May 2027, as published in Employment Situation releases through the May 2027 release (expected 2027-06-04).
+      source: BLS Current Population Survey
+      date: "2027-06-10"
+    pGivenScenario: { steady: 0.15, acceleration: 0.25, turbulence: 0.30 }
+    adjustment: 0
+    indicators: [bachelors-unemployment-rate]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Nov 2026 was 2.4%. It was 3.0% in Jan-Feb 2026.
+
+  - id: Q029
+    title: Will Indeed's software development postings index be at least 85 on 2027-06-15?
+    category: labor
+    resolution:
+      criteria: YES if the US Software Development "total postings" index in Indeed Hiring Lab's job_postings_by_sector_US.csv for date 2027-06-15 is at least 85.0, using the first file version that contains that date (checked by 2027-06-30).
+      source: Indeed Hiring Lab job_postings_tracker (GitHub)
+      date: "2027-06-30"
+    pGivenScenario: { steady: 0.55, acceleration: 0.30, turbulence: 0.08 }
+    adjustment: 0
+    indicators: [indeed-software-dev-postings]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: The index was 81.95 on 2026-12-04, up from 73.67 on 2026-06-01.
+
+  - id: Q030
+    title: Will the Nasdaq-100 close higher on 2027-03-31 than on 2026-12-31?
+    category: economy
+    resolution:
+      criteria: YES if the Nasdaq-100 (NDX) close on 2027-03-31 is above its close on 2026-12-31.
+      source: Nasdaq / FRED series NASDAQ100
+      date: "2027-03-31"
+    pGivenScenario: { steady: 0.58, acceleration: 0.62, turbulence: 0.35 }
+    adjustment: 0
+    indicators: [nasdaq-100]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q031
+    title: Will the US high-yield credit spread reach 4.50 percentage points by 2027-06-30?
+    category: economy
+    resolution:
+      criteria: YES if the ICE BofA US High Yield Index option-adjusted spread (FRED BAMLH0A0HYM2) is 4.50 or higher on any day from 2027-01-01 to 2027-06-30.
+      source: FRED (ICE BofA)
+      date: "2027-06-30"
+    pGivenScenario: { steady: 0.12, acceleration: 0.10, turbulence: 0.45 }
+    adjustment: 0
+    indicators: [hy-credit-spread]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: The 2026 range was 2.60-3.91. It was 3.55 on 2026-12-23.
+
+  - id: Q032
+    title: Will any of Microsoft, Alphabet, Amazon or Meta guide 2027 capex below its 2026 level on its Q4-2026 earnings call?
+    category: economy
+    resolution:
+      criteria: >-
+        YES if, in earnings releases or calls for the quarter ending Dec 2026 (held by 2027-02-20), any of the four
+        companies states that its 2027 capital expenditures (calendar or fiscal year, compared on the same basis) will
+        be lower than 2026. "Roughly flat" or unquantified "moderating growth" statements resolve NO unless the
+        guided figure is below 2026.
+      source: Earnings releases, call transcripts, 8-K filings
+      date: "2027-02-20"
+    pGivenScenario: { steady: 0.07, acceleration: 0.04, turbulence: 0.30 }
+    adjustment: 0
+    indicators: [hyperscaler-capex]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q033
+    title: Will combined Big-4 hyperscaler capex for calendar Q1 2027 be at least $230B?
+    category: economy
+    resolution:
+      criteria: YES if the sum of Microsoft's, Alphabet's, Amazon's and Meta's headline capital expenditures for the quarter ending March 2027 (Microsoft fiscal Q3 2027), as reported in their earnings releases (expected late April / early May 2027), is at least $230B.
+      source: Company earnings releases / 10-Q filings
+      date: "2027-05-15"
+    pGivenScenario: { steady: 0.47, acceleration: 0.62, turbulence: 0.30 }
+    adjustment: 0
+    indicators: [hyperscaler-capex]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Q3 2026 was ~$205B (Microsoft's share not verified from filings).
+
+  - id: Q034
+    title: Will US nonfarm business labor share for 2027:Q1 be below 93.0?
+    category: economy
+    resolution:
+      criteria: YES if the nonfarm business labor share index (2017=100; FRED PRS85006173) for 2027:Q1, as published in the revised Q1 Productivity and Costs release (expected early June 2027), is below 93.0. If only the preliminary release is out by 2027-06-25, use it.
+      source: BLS Productivity and Costs
+      date: "2027-06-25"
+    pGivenScenario: { steady: 0.45, acceleration: 0.60, turbulence: 0.27 }
+    adjustment: 0
+    indicators: [labor-share]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: 2026:Q1 95.518, Q2 94.126, Q3 93.279.
+
+  - id: Q035
+    title: Will US nonfarm labor productivity growth for 2027:Q1 be at least 2.5% year over year?
+    category: economy
+    resolution:
+      criteria: YES if output per hour, nonfarm business (FRED OPHNFB) for 2027:Q1 is at least 2.5% above 2026:Q1, both as published in the revised Q1 Productivity and Costs release (expected early June 2027; preliminary if the revised release isn't out by 2027-06-25).
+      source: BLS Productivity and Costs
+      date: "2027-06-25"
+    pGivenScenario: { steady: 0.42, acceleration: 0.55, turbulence: 0.33 }
+    adjustment: 0
+    indicators: [productivity-yoy]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: 2026:Q3 was +2.39% YoY.
+
+  - id: Q036
+    title: Will US electricity CPI be up at least 4.0% year over year in April 2027?
+    category: compute-energy
+    resolution:
+      criteria: YES if the seasonally adjusted CPI-U electricity index (FRED CUSR0000SEHF01) for April 2027, as first published (expected mid-May 2027), is at least 4.0% above its April 2026 value (306.977 as currently published; use the vintage in that release).
+      source: BLS Consumer Price Index
+      date: "2027-05-20"
+    pGivenScenario: { steady: 0.48, acceleration: 0.58, turbulence: 0.38 }
+    adjustment: 0
+    indicators: [electricity-cpi-yoy]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Nov 2026 was +3.74% YoY.
+
+  - id: Q037
+    title: Will China reimpose its suspended October-2025 rare-earth export controls before 2027-03-31?
+    category: policy
+    resolution:
+      criteria: >-
+        YES if, between 2027-01-01 and 2027-03-31, China's MOFCOM lets lapse or revokes its suspension of the expanded
+        rare-earth export controls announced in October 2025 (MOFCOM Announcements No. 61 and No. 62 of 2025) so that
+        those controls are in effect on any day in that window. NO if the suspension is extended or made permanent
+        throughout.
+      source: MOFCOM announcements, major press (Reuters, Bloomberg, SCMP)
+      date: "2027-03-31"
+    pGivenScenario: { steady: 0.15, acceleration: 0.30, turbulence: 0.20 }
+    adjustment: 0
+    indicators: []
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: The one-year suspension (to 2026-11-10) was extended in Nov 2026 by two months, to 2027-01-10, alongside a US-China truce extension. That extension is reported by a single source and not yet checked against MOFCOM.
+
+  - id: Q038
+    title: Will METR publish a 50% time horizon of at least 80 hours for any model by 2027-06-30?
+    category: capabilities
+    resolution:
+      criteria: YES if, between 2027-01-01 and 2027-06-30, METR publishes a 50% time-horizon headline point estimate of at least 80 human working hours for any model (public or not) on its then-current primary task suite.
+      source: METR publications
+      date: "2027-06-30"
+    pGivenScenario: { steady: 0.55, acceleration: 0.82, turbulence: 0.40 }
+    adjustment: 0
+    indicators: [metr-time-horizon]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Frontier was 40 h (Nov 2026), with a 3.6-month doubling. The main risk to YES is METR's publication timing.
+
+  - id: Q039
+    title: Will any model reach an Epoch Capabilities Index score of 185 or more by 2027-06-30?
+    category: capabilities
+    resolution:
+      criteria: YES if Epoch AI's ECI dataset (epoch.ai/data/eci_scores.csv, as of 2027-06-30) lists any model released on or before 2027-06-30 with an ECI point estimate of at least 185. Any access level counts.
+      source: Epoch AI, Epoch Capabilities Index
+      date: "2027-06-30"
+    pGivenScenario: { steady: 0.50, acceleration: 0.80, turbulence: 0.42 }
+    adjustment: 0
+    indicators: [eci-frontier]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: The frontier was 177.25 (GPT-Ada, 2026-12-21), +20 points over 2026. ECI refits can move all scores.
+
+  - id: Q041
+    title: Will the Census BTOS business AI-use rate reach 28.0% by 2027-06-30?
+    category: adoption
+    resolution:
+      criteria: YES if any national biweekly BTOS estimate published between 2027-01-01 and 2027-06-30 shows 28.0% or more of businesses answering "Yes" to using AI ("Super Intelligence"/AI) in any business function in the last two weeks (question ID 7 in National.xlsx).
+      source: US Census Bureau, Business Trends and Outlook Survey
+      date: "2027-06-30"
+    pGivenScenario: { steady: 0.50, acceleration: 0.68, turbulence: 0.38 }
+    adjustment: 0
+    indicators: [btos-ai-use-rate]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Latest is 24.7% (collected Nov 30-Dec 13 2026). It added ~7 points over 2026.
+
+  - id: Q043
+    title: Will San Francisco rents (Zillow ZORI) be up at least 8% year over year in May 2027?
+    category: housing
+    resolution:
+      criteria: YES if the Zillow Observed Rent Index (all homes, smoothed) for the San Francisco, CA metro for May 2027 is at least 8.0% above May 2026, using the ZORI file published by 2027-06-30.
+      source: Zillow Research ZORI data
+      date: "2027-06-30"
+    pGivenScenario: { steady: 0.58, acceleration: 0.78, turbulence: 0.36 }
+    adjustment: 0
+    indicators: [sf-rent-yoy]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Nov 2026 was +12.7% YoY ($3,436.5).
+
+  - id: Q044
+    title: Will San Francisco home prices (Case-Shiller) be up year over year in March 2027?
+    category: housing
+    resolution:
+      criteria: YES if the S&P CoreLogic Case-Shiller San Francisco home price index, seasonally adjusted (FRED SFXRSA), for March 2027 (published ~late May 2027) is above March 2026, both as published in that release.
+      source: S&P Dow Jones Indices / FRED
+      date: "2027-06-10"
+    pGivenScenario: { steady: 0.83, acceleration: 0.88, turbulence: 0.68 }
+    adjustment: 0
+    indicators: [sf-home-price-yoy]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Sep 2026 was +3.7% YoY.
+
+  - id: Q046
+    title: Will the FDA approve zasocitinib (Takeda, computationally designed) by 2027-04-30?
+    category: capabilities
+    resolution:
+      criteria: YES if the FDA approves Takeda's zasocitinib (TAK-279) for any indication between 2027-01-01 and 2027-04-30.
+      source: FDA / Takeda press releases
+      date: "2027-04-30"
+    pGivenScenario: { steady: 0.78, acceleration: 0.78, turbulence: 0.77 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: manifold, ref: EPElZACUpd, url: "https://manifold.markets/KevinRooseMG/will-the-fda-approve-an-aidiscovere", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: >-
+      This question is nearly scenario-independent. The NDA was accepted with priority review in Sep 2026, with a
+      PDUFA date in Q1 2027 (reportedly mid-March). The molecule was designed with Schrödinger's physics-based plus ML
+      platform at Nimbus. The Manifold market "FDA approves an AI-discovered drug in 2027" explicitly counts it.
+
+  # ═════════════════════════ New questions: resolving later in 2027 ═════════════════════════
+
+  - id: Q026
+    title: Will Challenger report more than 150,000 AI-cited US job cuts for 2027?
+    category: labor
+    resolution:
+      criteria: YES if the full-year 2027 count of announced job cuts attributed to artificial intelligence in Challenger, Gray & Christmas's December 2027 report (expected early Jan 2028) is above 150,000.
+      source: Challenger, Gray & Christmas
+      date: "2028-01-15"
+    pGivenScenario: { steady: 0.66, acceleration: 0.80, turbulence: 0.80 }
+    adjustment: 0
+    indicators: [challenger-ai-job-cuts-ytd]
+    markets:
+      - { platform: kalshi, ref: KXAICUTS-28JAN06-T150000, url: "https://kalshi.com/markets/kxaicuts", comparability: exact }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: 2026 Jan-Nov was 142,393. Full-year 2026 is likely ~150-165K.
+
+  - id: Q040
+    title: Will an open-weights model rank #1 on LMArena's text leaderboard at any point in 2027?
+    category: capabilities
+    resolution:
+      criteria: YES if at any point between 2027-01-01 and 2027-12-31 a model whose weights are openly downloadable holds the sole or tied #1 position by score on LMArena's overall Text leaderboard (default view), as shown on lmarena.ai or archived snapshots.
+      source: LMArena (lmarena.ai) leaderboard and archives
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.17, acceleration: 0.10, turbulence: 0.28 }
+    adjustment: 0
+    indicators: [eci-open-weight-gap]
+    markets:
+      - { platform: polymarket, ref: open-source-model-ranked-1-on-arena-by-december-31-2027, url: "https://polymarket.com/event/open-source-model-ranked-1-on-arena-by", comparability: close }
+      - { platform: kalshi, ref: KXCHINA1-27DEC31-CHINA, url: "https://kalshi.com/markets/kxchina1", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: The open-weights ECI gap is 16 points (Dec 2026), up from ~11 for most of 2026.
+
+  - id: Q042
+    title: Will OpenAI announce at least 1.6 billion ChatGPT weekly active users by the end of 2027?
+    category: adoption
+    resolution:
+      criteria: YES if, between 2027-01-01 and 2027-12-31, OpenAI (official blog, filings, or executives speaking officially) states that ChatGPT has at least 1.6 billion weekly active users.
+      source: OpenAI statements
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.48, acceleration: 0.65, turbulence: 0.32 }
+    adjustment: 0
+    indicators: [chatgpt-weekly-users]
+    markets:
+      - { platform: manifold, ref: Ip6t0PPUyc, url: "https://manifold.markets/Terminator2/will-openai-announce-2-billion-week", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: "More than 1.2B WAU as of Oct 2026."
+
+  - id: Q045
+    title: Will Pew's first 2027 reading show at least 55% of Americans more concerned than excited about AI?
+    category: society
+    resolution:
+      criteria: YES if the first Pew Research Center survey fielded in 2027 that asks whether US adults are more excited than concerned about the increased use of AI in daily life (published by 2027-12-31) shows 55% or more "more concerned than excited". NO if that figure is below 55%, or if Pew publishes no such reading in 2027.
+      source: Pew Research Center
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.32, acceleration: 0.50, turbulence: 0.55 }
+    adjustment: 0
+    indicators: [pew-ai-concern]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: "52% in Jun 2026, 50% in 2025, 37% in 2021. Pew has asked this at least once a year since 2021."
+
+  - id: Q047
+    title: Will the US approve Nvidia Blackwell-generation chip sales to China by the end of 2027?
+    category: policy
+    resolution:
+      criteria: YES if, between 2027-01-01 and 2027-12-31, the US government (BIS rule, license approvals publicly confirmed by Commerce or Nvidia, or presidential announcement implemented by BIS) permits the sale of any Nvidia Blackwell-architecture (or newer) data-center GPU, including cut-down variants such as a "B30A", to customers in China.
+      source: BIS / Commerce Department, Nvidia statements, major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.18, acceleration: 0.08, turbulence: 0.22 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: polymarket, ref: us-approves-nvidia-blackwell-sales-to-china-by-december-31-2027, url: "https://polymarket.com/event/us-approves-nvidia-blackwell-sales-to-china-by", comparability: exact }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: H200-class licences have been allowed case by case since Jan 2026 (25% revenue share). Blackwell remains blocked.
+
+  - id: Q048
+    title: Will a US federal law primarily regulating AI chatbots' interactions with minors be enacted in 2027?
+    category: policy
+    resolution:
+      criteria: YES if a federal statute whose title or primary purpose concerns AI chatbots or AI companions and minors (e.g., age verification, disclosure, or safety duties for chatbot providers) is signed into law between 2027-01-01 and 2027-12-31. A provision in a larger must-pass bill counts if it creates such obligations.
+      source: congress.gov, White House
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.22, acceleration: 0.30, turbulence: 0.35 }
+    adjustment: 0
+    indicators: []
+    markets:
+      - { platform: polymarket, ref: uptspt-enacts-ai-safety-bill-before-december-31-2027, url: "https://polymarket.com/event/us-enacts-ai-safety-bill-before-2027", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Child safety is the most bipartisan AI policy area. Polymarket prices "US enacts AI safety bill" in 2027 at 66% (broader and thin).
+
+  - id: Q049
+    title: Will a US court enter a verdict or judgment holding an AI developer liable for death or injury linked to a chatbot in 2027?
+    category: society
+    resolution:
+      criteria: YES if, between 2027-01-01 and 2027-12-31, a US federal or state court enters a jury verdict or final judgment (not a settlement or dismissal) finding an AI model developer or chatbot provider liable for a death, self-harm, or personal injury connected to its chatbot's outputs.
+      source: Court records, major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.18, acceleration: 0.20, turbulence: 0.28 }
+    adjustment: 0
+    indicators: []
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q050
+    title: Will the Nasdaq-100 close 2027 at or above 30,000?
+    category: economy
+    resolution:
+      criteria: YES if the Nasdaq-100 (NDX) closing value on the last trading day of 2027 is at least 30,000.
+      source: Nasdaq / FRED series NASDAQ100
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.50, acceleration: 0.65, turbulence: 0.12 }
+    adjustment: 0
+    indicators: [nasdaq-100]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: It closed at 28,003.51 on 2026-12-24. The all-time high is 31,224.69.
+
+  - id: Q051
+    title: Will Epoch AI record a training run of at least 3e27 FLOP by the end of 2027?
+    category: compute-energy
+    resolution:
+      criteria: YES if Epoch AI's AI models database (all_ai_models.csv), checked on 2027-12-31, lists any model published on or before 2027-12-31 with estimated training compute of at least 3.0e27 FLOP.
+      source: Epoch AI, Data on AI Models
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.45, acceleration: 0.65, turbulence: 0.30 }
+    adjustment: 0
+    indicators: [epoch-largest-training-run]
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: The record is 9.4e26 (GPT-6 Astra, Sep 2026). Epoch's estimates for closed models lag.
+
+  - id: Q052
+    title: Will Waymo announce at least 2 million paid rides per week by the end of 2027?
+    category: adoption
+    resolution:
+      criteria: YES if, between 2027-01-01 and 2027-12-31, Waymo or Alphabet officially states that Waymo provides at least 2,000,000 paid rides per week (weekly run-rate).
+      source: Waymo / Alphabet statements, earnings calls
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.55, acceleration: 0.65, turbulence: 0.40 }
+    adjustment: 0
+    indicators: []
+    markets: []
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: "Nearly 1 million rides/week with 7,000+ vehicles in 15 cities (Dec 2026), up from ~250K/week in early 2025."
+
+  - id: Q053
+    title: Will any US state enact a statewide moratorium on new data centers in 2027?
+    category: compute-energy
+    resolution:
+      criteria: YES if, between 2027-01-01 and 2027-12-31, a US state enacts by statute or governor's executive order a statewide moratorium or pause (of any length, at least 6 months) on approving, permitting or connecting new large data centers (generally or above a size threshold). Local or county moratoria, and pauses limited to tax incentives, do not count.
+      source: State legislature / governor records, major press
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.50, acceleration: 0.45, turbulence: 0.70 }
+    adjustment: 0
+    indicators: [electricity-cpi-yoy]
+    markets:
+      - { platform: polymarket, ref: will-indiana-enact-a-data-center-moratorium-by-december-31-2027, url: "https://polymarket.com/event/indiana-enacts-data-center-moratorium-by-20260929", comparability: loose }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+    notes: Single-state markets are already high (Indiana 18.5% on Polymarket; Georgia and Michigan ~40% on Kalshi), which implies high odds for "any state".
+
+  - id: Q054
+    title: Will the US have two consecutive quarters of negative real GDP growth between 2026:Q4 and 2027:Q4?
+    category: economy
+    resolution:
+      criteria: YES if, according to BEA estimates available on 2028-01-31, US real GDP growth (SAAR) is negative in two consecutive quarters within 2026:Q4-2027:Q4. Matches Kalshi's KXRECSSNBER-27 definition.
+      source: Bureau of Economic Analysis
+      date: "2028-01-31"
+    pGivenScenario: { steady: 0.12, acceleration: 0.10, turbulence: 0.65 }
+    adjustment: 0
+    indicators: [unemployment-rate, hy-credit-spread]
+    markets:
+      - { platform: kalshi, ref: KXRECSSNBER-27, url: "https://kalshi.com/markets/kxrecssnber", comparability: exact }
+      - { platform: polymarket, ref: us-recession-by-end-of-2027-20260807185409760, url: "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760", comparability: close }
+      - { platform: manifold, ref: 0tz5cpps6I, url: "https://manifold.markets/Jack1/us-recession-in-2027", comparability: close }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"
+
+  - id: Q055
+    title: Will OpenAI announce that it has achieved AGI by the end of 2027?
+    category: capabilities
+    resolution:
+      criteria: YES if, between 2027-01-01 and 2027-12-31, OpenAI officially declares (blog post, official statement, or its CEO speaking on OpenAI's behalf) that it has achieved artificial general intelligence, or the AGI determination under the Microsoft-OpenAI agreement is publicly announced as made. Hedged remarks ("we may have", "by some definitions") do not count.
+      source: OpenAI / Microsoft official statements
+      date: "2027-12-31"
+    pGivenScenario: { steady: 0.30, acceleration: 0.65, turbulence: 0.15 }
+    adjustment: 0
+    indicators: [eci-frontier]
+    markets:
+      - { platform: kalshi, ref: OAIAGI-27, url: "https://kalshi.com/markets/oaiagi", comparability: exact }
+      - { platform: polymarket, ref: openai-announces-it-has-achieved-agi-before-2028, url: "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2028", comparability: exact }
+    status: open
+    createdOn: "2026-12-27"
+    lockedOn: "2027-01-07"

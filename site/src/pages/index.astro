@@ -1,0 +1,145 @@
+---
+import Base from "../layouts/Base.astro";
+import Chart from "../components/Chart.astro";
+import EmptyState from "../components/EmptyState.astro";
+import ForecastTable from "../components/ForecastTable.astro";
+import IndicatorTile from "../components/IndicatorTile.astro";
+import Delta from "../components/Delta.astro";
+import { site, SIDS, currentScenarioProbs, allQuestionViews, allIndicatorViews, scenarioName, scenarioShort } from "../lib/data.ts";
+import { href } from "../lib/url.ts";
+import { pct, fmtDate, daysBetween, relDays } from "../lib/format.ts";
+import { excerpt } from "../lib/markdown.ts";
+
+const s = site();
+const cur = currentScenarioProbs();
+const prev = s.history.length > 1 ? s.history[s.history.length - 2] : null;
+const names = Object.fromEntries(s.scenarios.map(x => [x.id, x.name]));
+const chartData = {
+  rows: s.history.map(h => ({ date: h.date, kind: h.kind, note: h.note, ...h.probs })),
+  nowcast: s.nowcast && s.history.length && s.nowcast.date > s.history.at(-1)!.date ? { date: s.nowcast.date, ...s.nowcast.provisional } : null,
+  names,
+  short: Object.fromEntries(SIDS.map(id => [id, scenarioShort(id)])),
+};
+const views = allQuestionViews();
+const open = views.filter(v => !v.resolved);
+const movers = open.filter(v => v.d7 != null && Math.abs(v.d7) >= 0.001).sort((a, b) => Math.abs(b.d7!) - Math.abs(a.d7!)).slice(0, 5);
+const review = s.reviews[0];
+const brief = s.briefs[0];
+const inds = [...allIndicatorViews()].sort((a, b) => Number(!!b.latest) - Number(!!a.latest));
+const upcoming = s.calendar.filter(r => r.date >= s.asOf).slice(0, 6);
+const tableViews = [...open].sort((a, b) => a.q.resolution.date.localeCompare(b.q.resolution.date) || a.q.id.localeCompare(b.q.id)).slice(0, 8);
+const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
+---
+<Base section="">
+  <header class="page-head">
+    <span class="kicker">The 2027 Monitor · Data as of {fmtDate(s.asOf)}</span>
+    <h1>Which 2027 are we heading into?</h1>
+    <p class="dek">A living, scored forecast of AI's impact on 2027. Three scenarios, tracked indicators with predicted paths, and dated questions, updated every week and graded against reality and prediction markets.</p>
+  </header>
+
+  <section class="grid grid-main" aria-labelledby="scen-h">
+    <div style="min-width:0">
+      <div class="card" style="padding-bottom:12px">
+        <h2 id="scen-h" class="sr-only">Scenario probabilities</h2>
+        <div class="prob-row">
+          {SIDS.map(id => (
+            <a class="p" href={href(`scenarios/${id}/`)} style="color:inherit;text-decoration:none">
+              <span class={`n s-${id}`}><span class="sw" aria-hidden="true"></span>{scenarioName(id)}</span>
+              <span class="v">{pct(cur.probs[id])}</span>
+              {prev && <span class="d muted"><Delta d={cur.probs[id] - prev.probs[id]} /> pts on the week</span>}
+            </a>
+          ))}
+        </div>
+        <Chart type="scenario-history" data={chartData} bare minHeight={260}
+          ariaLabel="Line chart of scenario probabilities over time"
+          table={{ columns: ["Date", "Kind", ...SIDS.map(id => scenarioName(id))], numeric: [2, 3, 4],
+            rows: [...chartData.rows.map(r => [r.date, r.kind, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1)]),
+              ...(chartData.nowcast ? [[chartData.nowcast.date, "nowcast (provisional)", pct(chartData.nowcast.steady, 1), pct(chartData.nowcast.acceleration, 1), pct(chartData.nowcast.turbulence, 1)]] : [])] }}>
+          <ul slot="legend" class="legend">
+            {SIDS.map(id => <li class={`s-${id}`}><span class="sw-line"></span>{scenarioName(id)}</li>)}
+            {chartData.nowcast && <li><span class="sw-dash"></span>Provisional nowcast</li>}
+          </ul>
+        </Chart>
+        <p class="chart-note">{cur.kind === "prior" ? "Showing lock-date priors. " : `Official numbers from the weekly update of ${fmtDate(cur.date)}. `}{chartData.nowcast ? `Dashed segment: the daily nowcast for ${fmtDate(chartData.nowcast.date)}, provisional until the next weekly review.` : ""}</p>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <span class="kicker">Latest daily brief</span>
+        {brief ? (
+          <>
+            <h3><a href={href(`briefs/${brief.slug}/`)}>{brief.meta.headline}</a></h3>
+            <p class="muted" style="font-size:0.8rem;margin-bottom:6px">{fmtDate(brief.meta.date)}</p>
+            <p style="font-size:0.9rem">{excerpt(brief.body, 200)}</p>
+            <a href={href("briefs/")} style="font-size:0.85rem">All briefs →</a>
+          </>
+        ) : <p class="muted" style="font-size:0.9rem">Daily briefs begin with the first daily run.</p>}
+      </div>
+    </div>
+
+    <aside class="grid" style="align-content:start;gap:16px">
+      <div class="card">
+        <span class="kicker">What changed</span>
+        {review ? (
+          <>
+            <h3><a href={href(`reviews/${review.slug}/`)}>{review.meta.headline}</a></h3>
+            <p class="muted" style="font-size:0.85rem">Weekly review {review.meta.week}{review.meta.date ? `, ${fmtDate(review.meta.date)}` : ""}</p>
+          </>
+        ) : <p class="muted" style="font-size:0.9rem">No weekly review yet. The first one lands after the forecast lock on Jan 7, 2027.</p>}
+        {movers.length > 0 ? (
+          <>
+            <h4 style="font-size:0.8rem;color:var(--ink-2);margin:12px 0 6px;font-weight:600">Biggest 7-day moves</h4>
+            <ul style="list-style:none;padding:0;margin:0;font-size:0.88rem">
+              {movers.map(v => (
+                <li style="display:flex;gap:10px;justify-content:space-between;padding:5px 0;border-top:1px solid var(--grid)">
+                  <a href={href(`forecasts/${v.q.id}/`)} style="color:var(--ink);text-decoration:none;flex:1;min-width:0"><span class="q-id">{v.q.id}</span> {v.q.title.length > 70 ? v.q.title.slice(0, 68) + "…" : v.q.title}</a>
+                  <span style="white-space:nowrap;text-align:right"><strong class="num">{pct(v.p)}</strong><br /><Delta d={v.d7} /></span>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : <p class="muted" style="font-size:0.85rem;margin-top:8px">No forecast moves in the last 7 days.</p>}
+      </div>
+    </aside>
+  </section>
+
+  <section class="section" aria-labelledby="ind-h">
+    <div class="section-head">
+      <h2 id="ind-h">Indicators: which world is the data in?</h2>
+      <a href={href("indicators/")}>All indicators →</a>
+    </div>
+    {inds.length ? (
+      <div class="indicator-strip">
+        {inds.slice(0, 8).map(v => <IndicatorTile v={v} />)}
+      </div>
+    ) : <EmptyState title="Indicators are being defined" body="Each indicator will show its latest reading and which scenario's band it's closest to." />}
+  </section>
+
+  <section class="section grid grid-main" aria-label="Forecasts and calendar">
+    <div style="min-width:0">
+      <div class="section-head">
+        <h2>Forecasts resolving soonest</h2>
+        <a href={href("forecasts/")}>All {views.length || ""} questions →</a>
+      </div>
+      {tableViews.length ? <div class="card" style="padding:6px 10px"><ForecastTable views={tableViews} compact caption="Open forecasts resolving soonest" /></div>
+        : <EmptyState title="No forecast questions yet" body="Questions are drafted before the lock on Jan 7, 2027." />}
+    </div>
+    <div style="min-width:0">
+      <div class="section-head"><h2>Upcoming releases</h2></div>
+      {upcoming.length ? (
+        <ul class="feed card" style="padding:4px 18px">
+          {upcoming.map(r => (
+            <li style="padding:12px 0">
+              <div class="meta"><time datetime={r.date}><strong style="color:var(--ink)">{fmtDate(r.date, { year: false })}</strong></time><span>{relDays(daysBetween(s.asOf, r.date))}</span><span>· {r.source}</span></div>
+              <div style="font-size:0.92rem;font-weight:550;margin-top:2px"><a href={r.url} rel="noopener" style="color:var(--ink)">{r.name}</a></div>
+              {(r.indicators.length > 0 || r.questions.length > 0) && (
+                <div class="impacts" style="margin-top:6px">
+                  {r.indicators.map(id => <a class="impact" href={href(`indicators/${id}/`)}>{s.indicators.find(i => i.id === id)?.name ?? id}</a>)}
+                  {r.questions.map(id => <a class="impact" href={href(`forecasts/${id}/`)} title={qTitle.get(id)}>{id}</a>)}
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      ) : <EmptyState title="No upcoming releases listed" body="The data-release calendar lives in model/calendar.yaml." />}
+    </div>
+  </section>
+</Base>

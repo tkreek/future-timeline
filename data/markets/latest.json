@@ -1,0 +1,257 @@
+{
+  "fetchedAt": "2026-12-27T16:04:00.114Z",
+  "quotes": [
+    {
+      "questionId": "Q001",
+      "platform": "kalshi",
+      "ref": "KXMETRHORIZON-27DEC31-T320",
+      "url": "https://kalshi.com/markets/kxmetrhorizon",
+      "p": 0.435,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 16.12
+    },
+    {
+      "questionId": "Q001",
+      "platform": "manifold",
+      "ref": "2g5OlNc0ly#128+ hours",
+      "url": "https://manifold.markets/Benthamite/what-will-the-frontier-metr-time-ho-zsSz9zytSP",
+      "p": 0.705,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 573.18
+    },
+    {
+      "questionId": "Q002",
+      "platform": "manifold",
+      "ref": "8LclOupNOQ",
+      "url": "https://manifold.markets/ChristopherBerzins/will-amazon-microsoft-alphabet-meta",
+      "p": 0.9,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 255.04
+    },
+    {
+      "questionId": "Q003",
+      "platform": "manifold",
+      "ref": "5n5Rly9yCU",
+      "url": "https://manifold.markets/ManiPart/will-the-ai-bubble-pop-before-2028",
+      "p": 0.3406,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 6434.47
+    },
+    {
+      "questionId": "Q004",
+      "platform": "polymarket",
+      "ref": "will-openai-ipo-by-june-30-2027",
+      "url": "https://polymarket.com/event/openai-ipo-by",
+      "p": 0.555,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 101557.16
+    },
+    {
+      "questionId": "Q004",
+      "platform": "kalshi",
+      "ref": "KXIPOOPENAI-27JUN01",
+      "url": "https://kalshi.com/markets/kxipoopenai",
+      "p": 0.525,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 64874.98
+    },
+    {
+      "questionId": "Q006",
+      "platform": "manifold",
+      "ref": "Nsu60yAERt",
+      "url": "https://manifold.markets/AdamK/will-a-federal-moratorium-on-all-st",
+      "p": 0.31,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 646.56
+    },
+    {
+      "questionId": "Q007",
+      "platform": "manifold",
+      "ref": "9LpZ8ELU2c",
+      "url": "https://manifold.markets/Terminator2/will-a-frontier-ai-lab-confirm-that",
+      "p": 0.1,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 0
+    },
+    {
+      "questionId": "Q009",
+      "platform": "manifold",
+      "ref": "UsRnlu52sz",
+      "url": "https://manifold.markets/DanielMittelman/will-an-ai-solve-a-millennium-probl",
+      "p": 0.5821,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 79269.66
+    },
+    {
+      "questionId": "Q010",
+      "platform": "manifold",
+      "ref": "EPElZACUpd",
+      "url": "https://manifold.markets/KevinRooseMG/will-the-fda-approve-an-aidiscovere",
+      "p": 0.783,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 296.29
+    },
+    {
+      "questionId": "Q012",
+      "platform": "manifold",
+      "ref": "2qy2A6LtS0#30-39|40+",
+      "url": "https://manifold.markets/JoshYou/waymo-service-in-how-many-top50-us",
+      "p": 0.2579,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 3079.98
+    },
+    {
+      "questionId": "Q014",
+      "platform": "polymarket",
+      "ref": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-2027",
+      "url": "https://polymarket.com/event/largest-company-end-of-december-2027",
+      "p": 0.23,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 9706.19
+    },
+    {
+      "questionId": "Q014",
+      "platform": "manifold",
+      "ref": "5qnc0gsqcZ#NVIDIA",
+      "url": "https://manifold.markets/256/largest-company-end-of-2027",
+      "p": 0.21,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 8182.87
+    },
+    {
+      "questionId": "Q016",
+      "platform": "polymarket",
+      "ref": "us-x-china-ai-safety-agreement-by-december-31-2027",
+      "url": "https://polymarket.com/event/us-x-china-ai-safety-agreement-by",
+      "p": 0.325,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 17922.34
+    },
+    {
+      "questionId": "Q020",
+      "platform": "kalshi",
+      "ref": "KXU3EOY-28JAN07-T5.0",
+      "url": "https://kalshi.com/markets/kxu3eoy",
+      "p": 0.35,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 584.39
+    },
+    {
+      "questionId": "Q046",
+      "platform": "manifold",
+      "ref": "EPElZACUpd",
+      "url": "https://manifold.markets/KevinRooseMG/will-the-fda-approve-an-aidiscovere",
+      "p": 0.783,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 296.29
+    },
+    {
+      "questionId": "Q026",
+      "platform": "kalshi",
+      "ref": "KXAICUTS-28JAN06-T150000",
+      "url": "https://kalshi.com/markets/kxaicuts",
+      "p": 0.54,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 0
+    },
+    {
+      "questionId": "Q040",
+      "platform": "polymarket",
+      "ref": "open-source-model-ranked-1-on-arena-by-december-31-2027",
+      "url": "https://polymarket.com/event/open-source-model-ranked-1-on-arena-by",
+      "p": 0.195,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 107746.89
+    },
+    {
+      "questionId": "Q040",
+      "platform": "kalshi",
+      "ref": "KXCHINA1-27DEC31-CHINA",
+      "url": "https://kalshi.com/markets/kxchina1",
+      "p": 0.17,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 1310.91
+    },
+    {
+      "questionId": "Q042",
+      "platform": "manifold",
+      "ref": "Ip6t0PPUyc",
+      "url": "https://manifold.markets/Terminator2/will-openai-announce-2-billion-week",
+      "p": 0.55,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 0
+    },
+    {
+      "questionId": "Q047",
+      "platform": "polymarket",
+      "ref": "us-approves-nvidia-blackwell-sales-to-china-by-december-31-2027",
+      "url": "https://polymarket.com/event/us-approves-nvidia-blackwell-sales-to-china-by",
+      "p": 0.155,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 16337.73
+    },
+    {
+      "questionId": "Q048",
+      "platform": "polymarket",
+      "ref": "uptspt-enacts-ai-safety-bill-before-december-31-2027",
+      "url": "https://polymarket.com/event/us-enacts-ai-safety-bill-before-2027",
+      "p": 0.66,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 4933.12
+    },
+    {
+      "questionId": "Q053",
+      "platform": "polymarket",
+      "ref": "will-indiana-enact-a-data-center-moratorium-by-december-31-2027",
+      "url": "https://polymarket.com/event/indiana-enacts-data-center-moratorium-by-20260929",
+      "p": 0.185,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 5081119.29
+    },
+    {
+      "questionId": "Q054",
+      "platform": "kalshi",
+      "ref": "KXRECSSNBER-27",
+      "url": "https://kalshi.com/markets/kxrecssnber",
+      "p": 0.255,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 1391026.01
+    },
+    {
+      "questionId": "Q054",
+      "platform": "polymarket",
+      "ref": "us-recession-by-end-of-2027-20260807185409760",
+      "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+      "p": 0.295,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 77485.01
+    },
+    {
+      "questionId": "Q054",
+      "platform": "manifold",
+      "ref": "0tz5cpps6I",
+      "url": "https://manifold.markets/Jack1/us-recession-in-2027",
+      "p": 0.26,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 6847.94
+    },
+    {
+      "questionId": "Q055",
+      "platform": "kalshi",
+      "ref": "OAIAGI-27",
+      "url": "https://kalshi.com/markets/oaiagi",
+      "p": 0.3695,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 320255.7
+    },
+    {
+      "questionId": "Q055",
+      "platform": "polymarket",
+      "ref": "openai-announces-it-has-achieved-agi-before-2028",
+      "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2028",
+      "p": 0.405,
+      "fetchedAt": "2026-12-27T16:04:00.114Z",
+      "volume": 11267.17
+    }
+  ]
+}

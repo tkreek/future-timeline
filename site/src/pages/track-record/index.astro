@@ -1,0 +1,91 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chart from "../../components/Chart.astro";
+import ForecastTable from "../../components/ForecastTable.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { site, allQuestionViews } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { pct, fmtDate } from "../../lib/format.ts";
+
+const s = site();
+const tr = s.trackRecord;
+const has = !!tr && tr.resolvedCount > 0 && tr.perQuestion.length > 0;
+const soonest = allQuestionViews().filter(v => !v.resolved).sort((a, b) => a.q.resolution.date.localeCompare(b.q.resolution.date)).slice(0, 8);
+const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
+const bars = tr ? ([
+  ["Our model", tr.brier.model, "Time-averaged over each question's life"],
+  ["No-change baseline", tr.brier.noChangeBaseline, "Lock-date forecast held constant"],
+  ["Prediction markets", tr.brier.markets, "Matched markets, where comparable"],
+] as const).filter(b => b[1] != null) : [];
+const scaleMax = Math.max(0.25, ...bars.map(b => b[1] as number)) * 1.08;
+const coin = 0.25;
+const f3 = (x: number | null | undefined) => (x == null ? "–" : x.toFixed(3));
+---
+<Base title="Track record" section="track-record">
+  <header class="page-head">
+    <span class="kicker">Track record</span>
+    <h1>How good are these forecasts?</h1>
+    <p class="dek">Every forecast is timestamped and versioned in git. When a question resolves, we score it with the Brier score (squared error; 0 is perfect, 0.25 is a permanent coin flip) and compare against a no-change baseline and prediction markets.</p>
+  </header>
+  {has ? (
+    <>
+      <div class="stats" style="margin-bottom:24px">
+        <div class="stat"><div class="label">Resolved questions</div><div class="value">{tr!.resolvedCount}</div></div>
+        <div class="stat"><div class="label">Model Brier</div><div class="value">{f3(tr!.brier.model)}</div><div class="delta muted">lower is better</div></div>
+        <div class="stat"><div class="label">No-change baseline</div><div class="value">{f3(tr!.brier.noChangeBaseline)}</div></div>
+        <div class="stat"><div class="label">Markets</div><div class="value">{f3(tr!.brier.markets)}</div></div>
+      </div>
+      <div class="grid grid-2" style="align-items:start">
+        <figure class="chart">
+          <figcaption><h3>Brier score comparison</h3><p>Lower is better. Does weekly updating beat holding the lock-date forecast?</p></figcaption>
+          <div class="hbar-list" role="img" aria-label={`Brier scores: ${bars.map(b => `${b[0]} ${f3(b[1])}`).join(", ")}`} style="position:relative;margin-top:14px">
+            {bars.map(b => (
+              <>
+                <span style="font-size:0.88rem">{b[0]}</span>
+                <div class="hbar" tabindex="0" data-tip={`${b[0]};;${f3(b[1])}|Brier score;;${b[2]}|`} data-tip-color="var(--accent)">
+                  <span style={`width:${((b[1] as number) / scaleMax) * 100}%`}></span>
+                  <i aria-hidden="true" style={`position:absolute;top:-4px;bottom:-4px;left:${(coin / scaleMax) * 100}%;border-left:1.5px dashed var(--ink-2)`}></i>
+                </div>
+                <strong class="num" style="font-size:0.9rem">{f3(b[1])}</strong>
+              </>
+            ))}
+          </div>
+          <p class="chart-note">Dashed line: 0.25, the score of always saying 50%.</p>
+          <details class="table-view"><summary>Table view</summary><div class="table-wrap"><table><thead><tr><th>Forecaster</th><th class="n">Brier</th><th>Basis</th></tr></thead><tbody>{bars.map(b => <tr><td>{b[0]}</td><td class="n">{f3(b[1])}</td><td>{b[2]}</td></tr>)}</tbody></table></div></details>
+        </figure>
+        <Chart type="calibration" data={{ bins: tr!.calibration }} title="Calibration" subtitle="Of the questions we gave about X%, how many happened? Dots on the dashed diagonal mean well calibrated; dot size is the number of questions."
+          ariaLabel="Calibration plot of forecast probability against observed frequency" minHeight={300}
+          table={{ columns: ["Bin", "Avg forecast", "Observed", "n"], numeric: [1, 2, 3], rows: tr!.calibration.map(c => [c.bin, pct(c.predicted), c.observed == null ? "–" : pct(c.observed), c.n]) }} />
+      </div>
+      <section class="section">
+        <div class="section-head"><h2>Resolved questions</h2></div>
+        <div class="card" style="padding:6px 10px">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Question</th><th scope="col">Outcome</th><th scope="col" class="n">Final forecast</th><th scope="col" class="n">Time-avg Brier</th><th scope="col" class="n">Market</th></tr></thead>
+              <tbody>
+                {tr!.perQuestion.map(r => (
+                  <tr>
+                    <td class="q-title"><span class="q-id">{r.id}</span><br /><a href={href(`forecasts/${r.id}/`)}>{qTitle.get(r.id) ?? r.id}</a></td>
+                    <td><span class="status status-resolved_yes">{r.outcome ? "Yes" : "No"}</span></td>
+                    <td class="n">{pct(r.finalP)}</td>
+                    <td class="n">{f3(r.timeAvgBrier)}</td>
+                    <td class="n muted">{r.marketP != null ? pct(r.marketP) : "–"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="chart-note">Scored {fmtDate(tr!.generatedAt.slice(0, 10))}. Small samples are noisy: read calibration with caution until dozens of questions resolve.</p>
+      </section>
+    </>
+  ) : (
+    <EmptyState title="No resolved questions yet" body="Scores appear as soon as the first question resolves. About a third of questions resolve by mid-2027, so early calibration feedback comes fast." />
+  )}
+  <section class="section">
+    <div class="section-head"><h2>Next to resolve</h2><a href={href("forecasts/")}>All forecasts →</a></div>
+    {soonest.length ? <div class="card" style="padding:6px 10px"><ForecastTable views={soonest} caption="Open questions resolving soonest" /></div>
+      : <EmptyState title="No open questions" />}
+  </section>
+</Base>

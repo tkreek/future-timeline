@@ -1,0 +1,2512 @@
+{
+  "id": "indeed-software-dev-postings",
+  "updatedAt": "2026-12-27T04:50:25.514Z",
+  "points": [
+    {
+      "date": "2020-02-02",
+      "value": 99.84,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-02-09",
+      "value": 99.54,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-02-16",
+      "value": 99.69,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-02-23",
+      "value": 99.58,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-03-01",
+      "value": 100.09,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-03-08",
+      "value": 100.69,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-03-15",
+      "value": 100.18,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-03-22",
+      "value": 98.2,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-03-29",
+      "value": 91.1,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-04-05",
+      "value": 83.23,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-04-12",
+      "value": 78.19,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-04-19",
+      "value": 75.18,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-04-26",
+      "value": 72.61,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-05-03",
+      "value": 69.48,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-05-10",
+      "value": 67.75,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-05-17",
+      "value": 65.16,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-05-24",
+      "value": 65.37,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-05-31",
+      "value": 64.93,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-06-07",
+      "value": 65.19,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-06-14",
+      "value": 64.92,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-06-21",
+      "value": 65.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-06-28",
+      "value": 65.42,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-07-05",
+      "value": 65.52,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-07-12",
+      "value": 66.94,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-07-19",
+      "value": 67.93,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-07-26",
+      "value": 68.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-08-02",
+      "value": 69.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-08-09",
+      "value": 69.64,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-08-16",
+      "value": 70.07,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-08-23",
+      "value": 70.49,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-08-30",
+      "value": 70.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-09-06",
+      "value": 71.9,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-09-13",
+      "value": 72.78,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-09-20",
+      "value": 73.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-09-27",
+      "value": 74.04,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-10-04",
+      "value": 75.81,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-10-11",
+      "value": 76.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-10-18",
+      "value": 78.01,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-10-25",
+      "value": 79.72,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-11-01",
+      "value": 80.76,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-11-08",
+      "value": 81.68,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-11-15",
+      "value": 82.54,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-11-22",
+      "value": 85.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-11-29",
+      "value": 87.53,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-12-06",
+      "value": 89.05,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-12-13",
+      "value": 89.68,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-12-20",
+      "value": 90.6,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-12-27",
+      "value": 90.97,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-03",
+      "value": 91.1,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-10",
+      "value": 91.11,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-17",
+      "value": 94.25,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-24",
+      "value": 94.82,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-31",
+      "value": 97.61,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-02-07",
+      "value": 99.92,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-02-14",
+      "value": 102.6,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-02-21",
+      "value": 104.7,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-02-28",
+      "value": 107.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-03-07",
+      "value": 108.89,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-03-14",
+      "value": 111.55,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-03-21",
+      "value": 114.05,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-03-28",
+      "value": 116.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-04-04",
+      "value": 117.51,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-04-11",
+      "value": 118.77,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-04-18",
+      "value": 120.65,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-04-25",
+      "value": 123.46,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-05-02",
+      "value": 126.18,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-05-09",
+      "value": 129.49,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-05-16",
+      "value": 132.38,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-05-23",
+      "value": 133.91,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-05-30",
+      "value": 133.77,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-06-06",
+      "value": 135.45,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-06-13",
+      "value": 137.16,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-06-20",
+      "value": 138.66,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-06-27",
+      "value": 139.71,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-07-04",
+      "value": 142.15,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-07-11",
+      "value": 144.25,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-07-18",
+      "value": 145.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-07-25",
+      "value": 148.71,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-08-01",
+      "value": 151.03,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-08-08",
+      "value": 151.95,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-08-15",
+      "value": 156.16,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-08-22",
+      "value": 161.12,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-08-29",
+      "value": 169.15,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-09-05",
+      "value": 170.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-09-12",
+      "value": 172.69,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-09-19",
+      "value": 174.31,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-09-26",
+      "value": 176.88,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-03",
+      "value": 179.71,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-10",
+      "value": 182.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-17",
+      "value": 187.47,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-24",
+      "value": 190.65,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-31",
+      "value": 193.24,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-11-07",
+      "value": 195.86,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-11-14",
+      "value": 201.96,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-11-21",
+      "value": 206.93,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-11-28",
+      "value": 209.76,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-12-05",
+      "value": 211.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-12-12",
+      "value": 213.01,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-12-19",
+      "value": 217.5,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-12-26",
+      "value": 213.99,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-02",
+      "value": 212.42,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-09",
+      "value": 210.36,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-16",
+      "value": 216.12,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-23",
+      "value": 219.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-30",
+      "value": 224.02,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-02-06",
+      "value": 227.3,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-02-13",
+      "value": 228.47,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-02-20",
+      "value": 229.81,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-02-27",
+      "value": 233.5,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-03-06",
+      "value": 231.96,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-03-13",
+      "value": 232.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-03-20",
+      "value": 225.25,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-03-27",
+      "value": 224.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-04-03",
+      "value": 225.15,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-04-10",
+      "value": 224.33,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-04-17",
+      "value": 223.83,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-04-24",
+      "value": 226.24,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-05-01",
+      "value": 223.46,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-05-08",
+      "value": 226.54,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-05-15",
+      "value": 228.36,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-05-22",
+      "value": 226.93,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-05-29",
+      "value": 226.21,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-06-05",
+      "value": 221.65,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-06-12",
+      "value": 217.73,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-06-19",
+      "value": 216.62,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-06-26",
+      "value": 215.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-03",
+      "value": 210.07,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-10",
+      "value": 205.24,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-17",
+      "value": 201.58,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-24",
+      "value": 196.83,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-31",
+      "value": 194.26,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-08-07",
+      "value": 191.76,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-08-14",
+      "value": 188.43,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-08-21",
+      "value": 184.52,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-08-28",
+      "value": 181.93,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-09-04",
+      "value": 179.09,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-09-11",
+      "value": 175.44,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-09-18",
+      "value": 172.89,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-09-25",
+      "value": 169.68,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-02",
+      "value": 167.73,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-09",
+      "value": 163.13,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-16",
+      "value": 160.48,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-23",
+      "value": 157.26,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-30",
+      "value": 155.49,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-11-06",
+      "value": 151.27,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-11-13",
+      "value": 147.3,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-11-20",
+      "value": 144.58,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-11-27",
+      "value": 142.94,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-12-04",
+      "value": 140.92,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-12-11",
+      "value": 136.31,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-12-18",
+      "value": 134,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-12-25",
+      "value": 131.68,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-01",
+      "value": 130.27,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-08",
+      "value": 127.66,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-15",
+      "value": 127.12,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-22",
+      "value": 125.45,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-29",
+      "value": 122.29,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-02-05",
+      "value": 119.24,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-02-12",
+      "value": 115.58,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-02-19",
+      "value": 111.41,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-02-26",
+      "value": 108.26,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-03-05",
+      "value": 104.34,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-03-12",
+      "value": 102.91,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-03-19",
+      "value": 101.86,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-03-26",
+      "value": 101.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-02",
+      "value": 99.39,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-09",
+      "value": 98.32,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-16",
+      "value": 97.71,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-23",
+      "value": 97.33,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-30",
+      "value": 98.45,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-05-07",
+      "value": 98.84,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-05-14",
+      "value": 97.9,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-05-21",
+      "value": 96.7,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-05-28",
+      "value": 95.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-06-04",
+      "value": 93.06,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-06-11",
+      "value": 87.88,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-06-18",
+      "value": 84.15,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-06-25",
+      "value": 83.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-02",
+      "value": 82.5,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-09",
+      "value": 82.42,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-16",
+      "value": 84.48,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-23",
+      "value": 84.84,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-30",
+      "value": 82.47,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-08-06",
+      "value": 80.05,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-08-13",
+      "value": 79.24,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-08-20",
+      "value": 79.02,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-08-27",
+      "value": 78.74,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-09-03",
+      "value": 78.85,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-09-10",
+      "value": 78.46,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-09-17",
+      "value": 77.45,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-09-24",
+      "value": 75.44,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-01",
+      "value": 75.09,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-08",
+      "value": 75.19,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-15",
+      "value": 75.46,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-22",
+      "value": 75.27,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-29",
+      "value": 74.57,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-11-05",
+      "value": 73.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-11-12",
+      "value": 72.94,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-11-19",
+      "value": 72.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-11-26",
+      "value": 72.7,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-12-03",
+      "value": 72.33,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-12-10",
+      "value": 72.53,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-12-17",
+      "value": 72.44,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-12-24",
+      "value": 72.44,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-12-31",
+      "value": 72.62,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-01-07",
+      "value": 72.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-01-14",
+      "value": 71.65,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-01-21",
+      "value": 71.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-01-28",
+      "value": 71.21,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-02-04",
+      "value": 71.3,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-02-11",
+      "value": 71.11,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-02-18",
+      "value": 70.92,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-02-25",
+      "value": 71.18,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-03-03",
+      "value": 70.62,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-03-10",
+      "value": 70.78,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-03-17",
+      "value": 70.69,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-03-24",
+      "value": 70.96,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-03-31",
+      "value": 70.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-04-07",
+      "value": 70.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-04-14",
+      "value": 70.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-04-21",
+      "value": 70.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-04-28",
+      "value": 69.54,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-05-05",
+      "value": 68.86,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-05-12",
+      "value": 69.05,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-05-19",
+      "value": 68.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-05-26",
+      "value": 69.47,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-06-02",
+      "value": 70.07,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-06-09",
+      "value": 70.17,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-06-16",
+      "value": 69.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-06-23",
+      "value": 69.81,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-06-30",
+      "value": 70.06,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-07-07",
+      "value": 70.18,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-07-14",
+      "value": 70.82,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-07-21",
+      "value": 69.76,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-07-28",
+      "value": 69.7,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-08-04",
+      "value": 69.41,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-08-11",
+      "value": 68.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-08-18",
+      "value": 68.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-08-25",
+      "value": 67.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-09-01",
+      "value": 68.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-09-08",
+      "value": 68.9,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-09-15",
+      "value": 69.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-09-22",
+      "value": 70.03,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-09-29",
+      "value": 69.36,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-10-06",
+      "value": 69.16,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-10-13",
+      "value": 68.64,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-10-20",
+      "value": 68.36,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-10-27",
+      "value": 68.39,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-11-03",
+      "value": 68.5,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-11-10",
+      "value": 67.53,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-11-17",
+      "value": 66.77,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-11-24",
+      "value": 66.63,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-12-01",
+      "value": 67.45,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-12-08",
+      "value": 67.48,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-12-15",
+      "value": 67.29,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-12-22",
+      "value": 67.34,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-12-29",
+      "value": 67.5,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-01-05",
+      "value": 67.33,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-01-12",
+      "value": 67.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-01-19",
+      "value": 68.02,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-01-26",
+      "value": 67.27,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-02-02",
+      "value": 66.66,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-02-09",
+      "value": 65.71,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-02-16",
+      "value": 64.73,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-02-23",
+      "value": 63.54,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-03-02",
+      "value": 62.54,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-03-09",
+      "value": 62.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-03-16",
+      "value": 61.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-03-23",
+      "value": 62.38,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-03-30",
+      "value": 62.52,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-04-06",
+      "value": 63.58,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-04-13",
+      "value": 63.91,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-04-20",
+      "value": 63.44,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-04-27",
+      "value": 63.55,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-05-04",
+      "value": 63.2,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-05-11",
+      "value": 62.59,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-05-18",
+      "value": 61.18,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-05-25",
+      "value": 63.2,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-06-01",
+      "value": 64.08,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-06-08",
+      "value": 65.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-06-15",
+      "value": 65.35,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-06-22",
+      "value": 65.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-06-29",
+      "value": 65.64,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-07-06",
+      "value": 64.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-07-13",
+      "value": 65.1,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-07-20",
+      "value": 65.85,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-07-27",
+      "value": 66.1,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-08-03",
+      "value": 66.26,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-08-10",
+      "value": 66.03,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-08-17",
+      "value": 66.16,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-08-24",
+      "value": 66.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-08-31",
+      "value": 65.2,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-09-07",
+      "value": 64.88,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-09-14",
+      "value": 65.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-09-21",
+      "value": 64.65,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-09-28",
+      "value": 64.09,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-10-05",
+      "value": 64.34,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-10-12",
+      "value": 64.46,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-10-19",
+      "value": 65.23,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-10-26",
+      "value": 65.45,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-11-02",
+      "value": 65.83,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-11-09",
+      "value": 66.31,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-11-16",
+      "value": 66.23,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-11-23",
+      "value": 66.34,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-11-30",
+      "value": 66.6,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-12-07",
+      "value": 66.51,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-12-14",
+      "value": 66.91,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-12-21",
+      "value": 67.07,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-12-28",
+      "value": 67.33,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-01-04",
+      "value": 67.01,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-01-11",
+      "value": 67.52,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-01-18",
+      "value": 68.58,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-01-25",
+      "value": 69.11,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-02-01",
+      "value": 69.43,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-02-08",
+      "value": 69.91,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-02-15",
+      "value": 70.39,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-02-22",
+      "value": 70.8,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-03-01",
+      "value": 70.71,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-03-08",
+      "value": 70.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-03-15",
+      "value": 71.52,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-03-22",
+      "value": 72.21,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-03-29",
+      "value": 73.06,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-04-05",
+      "value": 72.54,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-04-12",
+      "value": 72.97,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-04-19",
+      "value": 73.56,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-04-26",
+      "value": 73.55,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-05-03",
+      "value": 73.92,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-05-10",
+      "value": 75.12,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-05-17",
+      "value": 74.11,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-05-24",
+      "value": 74.99,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-05-31",
+      "value": 73.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-06-07",
+      "value": 73.74,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-06-14",
+      "value": 72.84,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-06-21",
+      "value": 73.4,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-06-28",
+      "value": 73.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-07-05",
+      "value": 74.31,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-07-12",
+      "value": 75.33,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-07-19",
+      "value": 75.76,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-07-26",
+      "value": 75.96,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-08-02",
+      "value": 75.16,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-08-09",
+      "value": 74.04,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-08-16",
+      "value": 74.77,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-08-23",
+      "value": 75.1,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-08-30",
+      "value": 74.89,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-09-06",
+      "value": 76.93,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-09-13",
+      "value": 76.93,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-09-20",
+      "value": 78.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-09-27",
+      "value": 78.42,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-10-04",
+      "value": 78.67,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-10-11",
+      "value": 78.28,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-10-18",
+      "value": 79.87,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-10-25",
+      "value": 81.51,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-11-01",
+      "value": 81.97,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-11-08",
+      "value": 81.81,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-11-15",
+      "value": 81.79,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-11-22",
+      "value": 81.84,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-11-29",
+      "value": 82.48,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 81.95,
+      "source": "https://github.com/hiring-lab/job_postings_tracker",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    }
+  ]
+}

@@ -1,0 +1,1063 @@
+# Future Timeline indicators. Schema: core/src/schema.ts (Indicator). Conventions: model/README.md.
+# Every band is a 90% interval for the value the fetcher STORES (i.e. after `transform`).
+# Checkpoints are the same for every indicator and scenario: 2027-03-31, 2027-06-30, 2027-09-30, 2027-12-31.
+# Baselines were checked on 2026-12-27 (FRED CSV, Indeed Hiring Lab CSV, Zillow ZORI CSV, Census BTOS
+# National.xlsx, Epoch CSVs, METR, NY Fed, Challenger, Pew). Notes flag anything not verified from a primary source.
+indicators:
+
+  # ───────────────────────────── capabilities ─────────────────────────────
+  - id: metr-time-horizon
+    name: METR 50% time horizon (frontier)
+    description: Highest 50%-success task length (in human working hours) that METR has published for any model on its current headline task suite (TH1.1 + TH2 pooled as of Nov 2026).
+    category: capabilities
+    unit: hours
+    frequency: irregular
+    scale: log
+    transform: level
+    aiImpactDirection: up
+    weight: 0.8
+    source:
+      name: METR time-horizon updates
+      url: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+      method: manual
+      config: { lookup: "METR blog capability updates / metr.org/time-horizons; use METR's headline point estimate for the best model on its current suite. Date = publication date." }
+    baseline: { date: "2026-11-20", value: 40, note: "GPT-6 Astra, 40 h (95% CI 13-2645) on pooled TH1.1+TH2; Opus 5.5 39 h. METR reports a 3.6-month doubling time (95% CI 2.1-4.9) on the combined suite; task ceiling is ~200 h, so readings above that are extrapolations." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 35, mid: 75, high: 170 }
+        - { date: "2027-06-30", low: 50, mid: 120, high: 300 }
+        - { date: "2027-09-30", low: 75, mid: 190, high: 500 }
+        - { date: "2027-12-31", low: 100, mid: 300, high: 900 }
+      acceleration:
+        - { date: "2027-03-31", low: 45, mid: 110, high: 260 }
+        - { date: "2027-06-30", low: 85, mid: 230, high: 650 }
+        - { date: "2027-09-30", low: 160, mid: 500, high: 1600 }
+        - { date: "2027-12-31", low: 300, mid: 1000, high: 3500 }
+      turbulence:
+        - { date: "2027-03-31", low: 30, mid: 60, high: 130 }
+        - { date: "2027-06-30", low: 38, mid: 85, high: 200 }
+        - { date: "2027-09-30", low: 48, mid: 120, high: 300 }
+        - { date: "2027-12-31", low: 60, mid: 160, high: 420 }
+    rationale: Steady = METR's own ~3.6-4 month doubling continues from 40 h (about 300 h by end-2027). Acceleration = above-trend, ~2.5-month doubling, consistent with AI-assisted AI R&D. Turbulence = progress continues but doubling slows to ~6 months as labs cut spending. Bands are very wide because a single METR estimate has a CI spanning a factor of 3-60, METR publishes irregularly, and the task suite saturates around 200 h.
+    relatedQuestions: [Q001, Q038]
+
+  - id: eci-frontier
+    name: Epoch Capabilities Index, frontier
+    description: Highest Epoch Capabilities Index (ECI) score of any model (any access level) in Epoch's eci_scores.csv.
+    category: capabilities
+    unit: ECI points
+    frequency: irregular
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.6
+    source:
+      name: Epoch AI, ECI model scores
+      url: https://epoch.ai/benchmarks/eci
+      method: manual
+      config: { lookup: "https://epoch.ai/data/eci_scores.csv, max of column eci. Date = model release date of the leader. Note: Epoch refits the index, so re-read the leader rather than carrying old values." }
+    baseline: { date: "2026-12-21", value: 177.25, note: "GPT-Ada (OpenAI, limited access). Best broadly available: Claude Opus 5.6 174.7. Frontier was 157.2 on 2025-12-27, so +20 points in 2026 (+13.6 in H2)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 176, mid: 181, high: 186.5 }
+        - { date: "2027-06-30", low: 178, mid: 185, high: 192 }
+        - { date: "2027-09-30", low: 181, mid: 189.5, high: 197.5 }
+        - { date: "2027-12-31", low: 184, mid: 194, high: 203 }
+      acceleration:
+        - { date: "2027-03-31", low: 177, mid: 184, high: 192 }
+        - { date: "2027-06-30", low: 181, mid: 191, high: 201 }
+        - { date: "2027-09-30", low: 185, mid: 198, high: 210 }
+        - { date: "2027-12-31", low: 190, mid: 205, high: 220 }
+      turbulence:
+        - { date: "2027-03-31", low: 176, mid: 180, high: 185 }
+        - { date: "2027-06-30", low: 177, mid: 183, high: 189.5 }
+        - { date: "2027-09-30", low: 179, mid: 186, high: 194 }
+        - { date: "2027-12-31", low: 180, mid: 189.5, high: 199 }
+    rationale: Epoch measures a ~14 point/yr frontier pace since reasoning models; 2026 ran at ~20. Steady assumes ~17/yr, acceleration ~28/yr, turbulence ~12/yr. Lower bounds sit slightly below today's value to allow for index refits.
+    relatedQuestions: [Q009, Q039, Q055]
+
+  - id: eci-open-weight-gap
+    name: Open-weight gap to frontier (ECI points)
+    description: Frontier ECI minus the best open-weights model's ECI in Epoch's eci_scores.csv.
+    category: capabilities
+    unit: ECI points
+    frequency: irregular
+    scale: linear
+    transform: level
+    aiImpactDirection: ambiguous
+    weight: 0.3
+    source:
+      name: Epoch AI, ECI model scores
+      url: https://epoch.ai/benchmarks/eci
+      method: manual
+      config: { lookup: "eci_scores.csv: max(eci) minus max(eci where 'Accessibility group' == 'Open weights')." }
+    baseline: { date: "2026-12-21", value: 16.2, note: "177.25 (GPT-Ada) minus 161.08 (Kimi K3.1 Pro). Gap was 11.3 in Dec 2025 and 10.6-11.8 for most of 2026; it widened in Dec 2026 after a burst of closed releases." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 9, mid: 14, high: 19 }
+        - { date: "2027-06-30", low: 8, mid: 13, high: 18 }
+        - { date: "2027-09-30", low: 8, mid: 13, high: 18 }
+        - { date: "2027-12-31", low: 8, mid: 13, high: 19 }
+      acceleration:
+        - { date: "2027-03-31", low: 10, mid: 16, high: 21 }
+        - { date: "2027-06-30", low: 11, mid: 17, high: 23 }
+        - { date: "2027-09-30", low: 12, mid: 18, high: 25 }
+        - { date: "2027-12-31", low: 12, mid: 19, high: 27 }
+      turbulence:
+        - { date: "2027-03-31", low: 8, mid: 13, high: 18 }
+        - { date: "2027-06-30", low: 7, mid: 12, high: 17 }
+        - { date: "2027-09-30", low: 6, mid: 11, high: 16 }
+        - { date: "2027-12-31", low: 5, mid: 10, high: 16 }
+    rationale: In steady compounding the gap reverts toward its 2026 norm (~11-14). In acceleration the top labs' compounding R&D advantage widens it. In turbulence, frontier spending slows while cheap open models keep improving, so it narrows.
+    relatedQuestions: [Q040]
+
+  - id: gdpval-best
+    name: GDPval best win+tie rate vs. experts
+    description: Highest published GDPval (gold set) share of tasks where a model's deliverable is judged as good as or better than an industry expert's.
+    category: capabilities
+    unit: "%"
+    frequency: irregular
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.2
+    source:
+      name: OpenAI GDPval / lab model cards
+      url: https://aireleasetracker.com/benchmark/gdpval-winrate
+      method: manual
+      config: { lookup: "Lab release posts / model cards reporting GDPval wins+ties; trackers such as aireleasetracker.com. Date = model release date." }
+    baseline: { date: "2026-04-23", value: 84.9, note: "GPT-5.5 per secondary trackers (self-reported by OpenAI); not checked against OpenAI's primary post. No newer GDPval win-rate found for H2-2026 models; labs may stop reporting it (Artificial Analysis runs an Elo variant, GDPval-AA)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 84.9, mid: 87, high: 91 }
+        - { date: "2027-06-30", low: 84.9, mid: 88, high: 93 }
+        - { date: "2027-09-30", low: 84.9, mid: 89, high: 94 }
+        - { date: "2027-12-31", low: 84.9, mid: 90, high: 95.5 }
+      acceleration:
+        - { date: "2027-03-31", low: 84.9, mid: 88, high: 93 }
+        - { date: "2027-06-30", low: 85.5, mid: 90.5, high: 95 }
+        - { date: "2027-09-30", low: 87, mid: 92.5, high: 97 }
+        - { date: "2027-12-31", low: 88, mid: 94, high: 98 }
+      turbulence:
+        - { date: "2027-03-31", low: 84.9, mid: 86.5, high: 90.5 }
+        - { date: "2027-06-30", low: 84.9, mid: 87.5, high: 92 }
+        - { date: "2027-09-30", low: 84.9, mid: 88.5, high: 93 }
+        - { date: "2027-12-31", low: 84.9, mid: 89, high: 94 }
+    rationale: A running maximum near its ceiling (grader disagreement caps the practical maximum below 100%). Low weight because reporting is sparse and self-reported.
+    relatedQuestions: [Q017]
+
+  # ───────────────────────────── compute & energy ─────────────────────────────
+  - id: epoch-largest-training-run
+    name: Largest known training run (FLOP)
+    description: Largest training-compute estimate for any model in Epoch AI's AI models database.
+    category: compute-energy
+    unit: FLOP
+    frequency: irregular
+    scale: log
+    transform: level
+    aiImpactDirection: up
+    weight: 0.4
+    source:
+      name: Epoch AI, Data on AI Models
+      url: https://epoch.ai/data/ai-models
+      method: manual
+      config: { lookup: "https://epoch.ai/data/all_ai_models.csv, max of 'Training compute (FLOP)'. Date = model publication date." }
+    baseline: { date: "2026-09-03", value: 9.4e+26, note: "GPT-6 Astra (Epoch confidence 'Likely'). Next largest: Grok 4 at 5e26. Epoch lacks estimates for many closed frontier models, so this lags reality." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 9.4e+26, mid: 1.2e+27, high: 2.5e+27 }
+        - { date: "2027-06-30", low: 9.4e+26, mid: 1.6e+27, high: 4.0e+27 }
+        - { date: "2027-09-30", low: 1.0e+27, mid: 2.2e+27, high: 6.0e+27 }
+        - { date: "2027-12-31", low: 1.2e+27, mid: 3.0e+27, high: 8.0e+27 }
+      acceleration:
+        - { date: "2027-03-31", low: 9.4e+26, mid: 1.5e+27, high: 3.5e+27 }
+        - { date: "2027-06-30", low: 1.0e+27, mid: 2.2e+27, high: 6.0e+27 }
+        - { date: "2027-09-30", low: 1.3e+27, mid: 3.3e+27, high: 1.0e+28 }
+        - { date: "2027-12-31", low: 1.8e+27, mid: 5.0e+27, high: 1.5e+28 }
+      turbulence:
+        - { date: "2027-03-31", low: 9.4e+26, mid: 1.1e+27, high: 2.0e+27 }
+        - { date: "2027-06-30", low: 9.4e+26, mid: 1.3e+27, high: 3.0e+27 }
+        - { date: "2027-09-30", low: 9.4e+26, mid: 1.7e+27, high: 4.5e+27 }
+        - { date: "2027-12-31", low: 9.4e+26, mid: 2.2e+27, high: 6.0e+27 }
+    rationale: Frontier training compute has grown ~4-5x/yr. 2027 clusters (GW-scale campuses) are mostly locked in, so the scenarios differ less here than in software capability. Acceleration assumes labs push the largest clusters harder. Turbulence assumes delays. Running maximum, so lows sit at the current record.
+    relatedQuestions: [Q051]
+
+  - id: electricity-cpi-yoy
+    name: Electricity CPI, YoY
+    description: CPI-U electricity index (seasonally adjusted), percent change from a year earlier.
+    category: compute-energy
+    unit: "% YoY"
+    frequency: monthly
+    scale: linear
+    transform: yoy_pct
+    aiImpactDirection: up
+    weight: 0.3
+    source:
+      name: BLS CPI via FRED (CUSR0000SEHF01)
+      url: https://fred.stlouisfed.org/series/CUSR0000SEHF01
+      method: fred
+      config: { seriesId: CUSR0000SEHF01 }
+    baseline: { date: "2026-11-01", value: 3.74, note: "311.324 (Nov 2026) vs 300.112 (Nov 2025). Headline CPI is +3.7% YoY, so electricity is not outpacing overall inflation." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 1.5, mid: 4.0, high: 6.5 }
+        - { date: "2027-06-30", low: 1.3, mid: 4.0, high: 6.7 }
+        - { date: "2027-09-30", low: 1.2, mid: 4.0, high: 6.8 }
+        - { date: "2027-12-31", low: 1.0, mid: 4.0, high: 7.0 }
+      acceleration:
+        - { date: "2027-03-31", low: 1.8, mid: 4.3, high: 6.8 }
+        - { date: "2027-06-30", low: 1.9, mid: 4.6, high: 7.3 }
+        - { date: "2027-09-30", low: 2.0, mid: 4.9, high: 7.8 }
+        - { date: "2027-12-31", low: 2.2, mid: 5.2, high: 8.2 }
+      turbulence:
+        - { date: "2027-03-31", low: 1.2, mid: 3.7, high: 6.2 }
+        - { date: "2027-06-30", low: 0.6, mid: 3.4, high: 6.2 }
+        - { date: "2027-09-30", low: 0.1, mid: 3.1, high: 6.1 }
+        - { date: "2027-12-31", low: -0.4, mid: 2.8, high: 6.0 }
+    rationale: Data-center load growth pushes up capacity prices (PJM and others) with a lag. Acceleration means more load and higher prices. Turbulence means capex cuts and a softer economy cool demand. Noise from fuel prices and weather dominates, so the bands overlap heavily and the weight is low.
+    relatedQuestions: [Q036, Q053]
+
+  # ───────────────────────────── labor ─────────────────────────────
+  - id: unemployment-rate
+    name: Unemployment rate (U-3)
+    description: Civilian unemployment rate, seasonally adjusted.
+    category: labor
+    unit: "%"
+    frequency: monthly
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.5
+    source:
+      name: BLS Employment Situation via FRED (UNRATE)
+      url: https://fred.stlouisfed.org/series/UNRATE
+      method: fred
+      config: { seriesId: UNRATE }
+    baseline: { date: "2026-11-01", value: 4.0, note: "Down from 4.5% in Nov 2025. Oct 2025 is missing (shutdown)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 3.7, mid: 4.0, high: 4.4 }
+        - { date: "2027-06-30", low: 3.7, mid: 4.05, high: 4.55 }
+        - { date: "2027-09-30", low: 3.7, mid: 4.1, high: 4.75 }
+        - { date: "2027-12-31", low: 3.7, mid: 4.2, high: 5.0 }
+      acceleration:
+        - { date: "2027-03-31", low: 3.7, mid: 4.05, high: 4.5 }
+        - { date: "2027-06-30", low: 3.8, mid: 4.2, high: 4.8 }
+        - { date: "2027-09-30", low: 3.8, mid: 4.35, high: 5.15 }
+        - { date: "2027-12-31", low: 3.9, mid: 4.5, high: 5.5 }
+      turbulence:
+        - { date: "2027-03-31", low: 3.8, mid: 4.15, high: 4.65 }
+        - { date: "2027-06-30", low: 3.9, mid: 4.35, high: 5.05 }
+        - { date: "2027-09-30", low: 4.0, mid: 4.6, high: 5.5 }
+        - { date: "2027-12-31", low: 4.1, mid: 4.9, high: 6.0 }
+    rationale: Steady keeps a low-hire, low-fire market with a slight upward drift. Acceleration adds displacement through attrition and then cuts. Turbulence adds a financing shock and an AI-capex unwind (recession-like). Kalshi prices Dec-2027 U-3 above 5.0% at ~35%, well above this mixture, which is a known disagreement.
+    relatedQuestions: [Q020, Q021, Q054]
+
+  - id: information-employment
+    name: Information-sector employment
+    description: All employees, Information sector (NAICS 51), seasonally adjusted, thousands.
+    category: labor
+    unit: thousands of jobs
+    frequency: monthly
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.6
+    source:
+      name: BLS CES via FRED (USINFO)
+      url: https://fred.stlouisfed.org/series/USINFO
+      method: fred
+      config: { seriesId: USINFO }
+    baseline: { date: "2026-11-01", value: 2739, note: "-109K YoY (2,848 in Nov 2025), but flat for the last 3 months (2,736 / 2,738 / 2,739)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 2705, mid: 2732, high: 2758 }
+        - { date: "2027-06-30", low: 2697, mid: 2728, high: 2760 }
+        - { date: "2027-09-30", low: 2688, mid: 2725, high: 2762 }
+        - { date: "2027-12-31", low: 2678, mid: 2722, high: 2766 }
+      acceleration:
+        - { date: "2027-03-31", low: 2690, mid: 2715, high: 2742 }
+        - { date: "2027-06-30", low: 2665, mid: 2697, high: 2730 }
+        - { date: "2027-09-30", low: 2640, mid: 2680, high: 2720 }
+        - { date: "2027-12-31", low: 2615, mid: 2662, high: 2710 }
+      turbulence:
+        - { date: "2027-03-31", low: 2692, mid: 2718, high: 2745 }
+        - { date: "2027-06-30", low: 2668, mid: 2702, high: 2736 }
+        - { date: "2027-09-30", low: 2645, mid: 2685, high: 2725 }
+        - { date: "2027-12-31", low: 2620, mid: 2668, high: 2716 }
+    rationale: Level, not YoY, because 2026's big early-year declines would make YoY shrink mechanically. Steady = slow attrition (~-1.5K/mo). Acceleration = attrition plus non-backfill (~-6K/mo). Turbulence = tech layoffs after a capex/financing shock (~-6K/mo with more variance). Bands include room for the Feb-2027 benchmark revision (often ±20K for this sector).
+    relatedQuestions: [Q018, Q022]
+
+  - id: pbs-employment
+    name: Professional & business services employment
+    description: All employees, Professional and Business Services, seasonally adjusted, thousands.
+    category: labor
+    unit: thousands of jobs
+    frequency: monthly
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.5
+    source:
+      name: BLS CES via FRED (USPBS)
+      url: https://fred.stlouisfed.org/series/USPBS
+      method: fred
+      config: { seriesId: USPBS }
+    baseline: { date: "2026-11-01", value: 22588, note: "+197K YoY (22,391 in Nov 2025), helped by temp help and consulting." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 22540, mid: 22625, high: 22710 }
+        - { date: "2027-06-30", low: 22540, mid: 22655, high: 22770 }
+        - { date: "2027-09-30", low: 22540, mid: 22685, high: 22830 }
+        - { date: "2027-12-31", low: 22540, mid: 22715, high: 22890 }
+      acceleration:
+        - { date: "2027-03-31", low: 22500, mid: 22590, high: 22680 }
+        - { date: "2027-06-30", low: 22440, mid: 22570, high: 22700 }
+        - { date: "2027-09-30", low: 22380, mid: 22545, high: 22710 }
+        - { date: "2027-12-31", low: 22320, mid: 22520, high: 22720 }
+      turbulence:
+        - { date: "2027-03-31", low: 22480, mid: 22580, high: 22680 }
+        - { date: "2027-06-30", low: 22380, mid: 22530, high: 22680 }
+        - { date: "2027-09-30", low: 22280, mid: 22470, high: 22660 }
+        - { date: "2027-12-31", low: 22180, mid: 22410, high: 22640 }
+    rationale: Steady continues ~+10K/mo (firms buy flexible capacity). Acceleration stalls hiring as agents absorb junior analyst, admin and support work. Turbulence adds a cyclical hit to temp help and consulting.
+    relatedQuestions: [Q019, Q024]
+
+  - id: computer-systems-design-employment
+    name: Computer systems design employment
+    description: All employees, computer systems design and related services (NAICS 5415), seasonally adjusted, thousands.
+    category: labor
+    unit: thousands of jobs
+    frequency: monthly
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.6
+    source:
+      name: BLS CES via FRED (CES6054150001)
+      url: https://fred.stlouisfed.org/series/CES6054150001
+      method: fred
+      config: { seriesId: CES6054150001 }
+    baseline: { date: "2026-11-01", value: 2351.1, note: "-30.4K YoY (2,381.5 in Nov 2025)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 2326, mid: 2344, high: 2362 }
+        - { date: "2027-06-30", low: 2316, mid: 2339, high: 2362 }
+        - { date: "2027-09-30", low: 2306, mid: 2333, high: 2360 }
+        - { date: "2027-12-31", low: 2296, mid: 2327, high: 2358 }
+      acceleration:
+        - { date: "2027-03-31", low: 2317, mid: 2336, high: 2355 }
+        - { date: "2027-06-30", low: 2296, mid: 2321, high: 2346 }
+        - { date: "2027-09-30", low: 2275, mid: 2306, high: 2337 }
+        - { date: "2027-12-31", low: 2255, mid: 2291, high: 2327 }
+      turbulence:
+        - { date: "2027-03-31", low: 2318, mid: 2337, high: 2356 }
+        - { date: "2027-06-30", low: 2298, mid: 2323, high: 2348 }
+        - { date: "2027-09-30", low: 2279, mid: 2310, high: 2341 }
+        - { date: "2027-12-31", low: 2260, mid: 2296, high: 2332 }
+    rationale: The most AI-exposed large CES industry (IT services and contract programming). Steady continues 2026's ~-2.5K/mo. Acceleration roughly doubles the pace as agentic coding replaces contractor headcount. Turbulence has similar declines driven by client budget cuts.
+    relatedQuestions: [Q023]
+
+  - id: information-job-openings-rate
+    name: Information job openings rate (NSA)
+    description: JOLTS job openings rate, Information sector, not seasonally adjusted.
+    category: labor
+    unit: "%"
+    frequency: monthly
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.2
+    source:
+      name: BLS JOLTS via FRED (JTU5100JOR)
+      url: https://fred.stlouisfed.org/series/JTU5100JOR
+      method: fred
+      config: { seriesId: JTU5100JOR }
+    baseline: { date: "2026-10-01", value: 3.0, note: "Only an NSA series is on FRED for Information (no JTS5100* IDs exist). The 2026 range was 2.1-3.5, so the series is noisy." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 2.0, mid: 3.1, high: 4.2 }
+        - { date: "2027-06-30", low: 2.0, mid: 3.1, high: 4.2 }
+        - { date: "2027-09-30", low: 2.0, mid: 3.1, high: 4.2 }
+        - { date: "2027-12-31", low: 2.0, mid: 3.1, high: 4.2 }
+      acceleration:
+        - { date: "2027-03-31", low: 1.8, mid: 2.9, high: 4.0 }
+        - { date: "2027-06-30", low: 1.7, mid: 2.8, high: 3.9 }
+        - { date: "2027-09-30", low: 1.6, mid: 2.7, high: 3.8 }
+        - { date: "2027-12-31", low: 1.5, mid: 2.6, high: 3.7 }
+      turbulence:
+        - { date: "2027-03-31", low: 1.8, mid: 2.9, high: 4.0 }
+        - { date: "2027-06-30", low: 1.6, mid: 2.7, high: 3.8 }
+        - { date: "2027-09-30", low: 1.4, mid: 2.5, high: 3.6 }
+        - { date: "2027-12-31", low: 1.3, mid: 2.4, high: 3.5 }
+    rationale: Openings are the leading edge of "no backfill". Small sample and no seasonal adjustment make month-to-month noise roughly ±0.6 points, so the bands are wide and the weight is minimal.
+    relatedQuestions: [Q022]
+
+  - id: pbs-quits-rate
+    name: Professional & business services quits rate
+    description: JOLTS quits rate, Professional and Business Services, seasonally adjusted.
+    category: labor
+    unit: "%"
+    frequency: monthly
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.3
+    source:
+      name: BLS JOLTS via FRED (JTS540099QUR)
+      url: https://fred.stlouisfed.org/series/JTS540099QUR
+      method: fred
+      config: { seriesId: JTS540099QUR }
+    baseline: { date: "2026-10-01", value: 2.2, note: "2026 range 1.8-2.2, about a point below the 2019 average (the 'frozen lake')." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 1.75, mid: 2.1, high: 2.45 }
+        - { date: "2027-06-30", low: 1.75, mid: 2.1, high: 2.45 }
+        - { date: "2027-09-30", low: 1.75, mid: 2.1, high: 2.5 }
+        - { date: "2027-12-31", low: 1.75, mid: 2.1, high: 2.5 }
+      acceleration:
+        - { date: "2027-03-31", low: 1.7, mid: 2.05, high: 2.4 }
+        - { date: "2027-06-30", low: 1.65, mid: 2.0, high: 2.4 }
+        - { date: "2027-09-30", low: 1.6, mid: 2.0, high: 2.4 }
+        - { date: "2027-12-31", low: 1.55, mid: 1.95, high: 2.35 }
+      turbulence:
+        - { date: "2027-03-31", low: 1.7, mid: 2.05, high: 2.4 }
+        - { date: "2027-06-30", low: 1.6, mid: 1.95, high: 2.35 }
+        - { date: "2027-09-30", low: 1.5, mid: 1.85, high: 2.25 }
+        - { date: "2027-12-31", low: 1.45, mid: 1.8, high: 2.2 }
+    rationale: Low quits mean workers are afraid to move. AI pressure (acceleration) and a downturn (turbulence) both push quits lower, but only modestly. Weak discrimination, so the weight is low.
+    relatedQuestions: []
+
+  - id: bachelors-unemployment-rate
+    name: Unemployment rate, bachelor's degree and higher (25+)
+    description: Unemployment rate for people 25 and over with a bachelor's degree or higher, seasonally adjusted. A white-collar labor proxy.
+    category: labor
+    unit: "%"
+    frequency: monthly
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.4
+    source:
+      name: BLS CPS via FRED (LNS14027662)
+      url: https://fred.stlouisfed.org/series/LNS14027662
+      method: fred
+      config: { seriesId: LNS14027662 }
+    baseline: { date: "2026-11-01", value: 2.4, note: "2026 range 2.4-3.0 (3.0 in Jan-Feb 2026)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 2.2, mid: 2.55, high: 2.95 }
+        - { date: "2027-06-30", low: 2.2, mid: 2.6, high: 3.0 }
+        - { date: "2027-09-30", low: 2.2, mid: 2.6, high: 3.05 }
+        - { date: "2027-12-31", low: 2.2, mid: 2.65, high: 3.1 }
+      acceleration:
+        - { date: "2027-03-31", low: 2.25, mid: 2.6, high: 3.0 }
+        - { date: "2027-06-30", low: 2.3, mid: 2.75, high: 3.2 }
+        - { date: "2027-09-30", low: 2.4, mid: 2.9, high: 3.4 }
+        - { date: "2027-12-31", low: 2.45, mid: 3.0, high: 3.6 }
+      turbulence:
+        - { date: "2027-03-31", low: 2.25, mid: 2.65, high: 3.05 }
+        - { date: "2027-06-30", low: 2.35, mid: 2.8, high: 3.3 }
+        - { date: "2027-09-30", low: 2.45, mid: 3.0, high: 3.6 }
+        - { date: "2027-12-31", low: 2.55, mid: 3.2, high: 3.9 }
+    rationale: College-educated unemployment would rise more in acceleration than headline U-3 (exposure is concentrated in white-collar work), and also in turbulence. Steady stays near the 2026 average (~2.7). The November 2026 low of 2.4 is partly noise.
+    relatedQuestions: [Q028]
+
+  - id: indeed-software-dev-postings
+    name: Indeed software development postings index
+    description: Indeed job postings index for Software Development (Feb 1, 2020 = 100), US.
+    category: labor
+    unit: index (Feb 2020 = 100)
+    frequency: daily
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.5
+    source:
+      name: Indeed Hiring Lab job_postings_tracker (job_postings_by_sector_US.csv)
+      url: https://github.com/hiring-lab/job_postings_tracker
+      method: indeed
+      config: { category: "Software Development" }
+    baseline: { date: "2026-12-04", value: 81.95, note: "Total postings. +23% YoY (66.52 on 2025-12-04), still 18% below Feb 2020. Recovery is 69% senior roles." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 77, mid: 84, high: 91 }
+        - { date: "2027-06-30", low: 77, mid: 86, high: 95 }
+        - { date: "2027-09-30", low: 77, mid: 87, high: 97 }
+        - { date: "2027-12-31", low: 76, mid: 88, high: 100 }
+      acceleration:
+        - { date: "2027-03-31", low: 75, mid: 82, high: 89 }
+        - { date: "2027-06-30", low: 72, mid: 81, high: 90 }
+        - { date: "2027-09-30", low: 69, mid: 79, high: 89 }
+        - { date: "2027-12-31", low: 66, mid: 77, high: 88 }
+      turbulence:
+        - { date: "2027-03-31", low: 73, mid: 80, high: 87 }
+        - { date: "2027-06-30", low: 67, mid: 76, high: 85 }
+        - { date: "2027-09-30", low: 62, mid: 72, high: 82 }
+        - { date: "2027-12-31", low: 58, mid: 69, high: 80 }
+    rationale: Steady extends the 2026 senior-heavy recovery at a slower pace. In acceleration, coding agents cap demand and the recovery stalls and reverses. In turbulence, tech budgets get cut and postings fall back toward their 2025 lows (~65).
+    relatedQuestions: [Q029]
+
+  - id: indeed-total-postings
+    name: Indeed total job postings index
+    description: Indeed US job postings index, all postings, seasonally adjusted (Feb 1, 2020 = 100).
+    category: labor
+    unit: index (Feb 2020 = 100)
+    frequency: daily
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.3
+    source:
+      name: Indeed Hiring Lab job_postings_tracker (aggregate_job_postings_US.csv)
+      url: https://github.com/hiring-lab/job_postings_tracker
+      method: indeed
+      config: { category: total }
+    baseline: { date: "2026-12-04", value: 107.13, note: "'total postings' SA. +4.9% YoY (102.11 on 2025-12-04)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 101, mid: 107, high: 113 }
+        - { date: "2027-06-30", low: 100, mid: 107, high: 114 }
+        - { date: "2027-09-30", low: 99, mid: 107, high: 115 }
+        - { date: "2027-12-31", low: 98, mid: 107, high: 116 }
+      acceleration:
+        - { date: "2027-03-31", low: 100, mid: 106, high: 112 }
+        - { date: "2027-06-30", low: 98, mid: 105, high: 112 }
+        - { date: "2027-09-30", low: 96, mid: 104, high: 112 }
+        - { date: "2027-12-31", low: 94, mid: 103, high: 112 }
+      turbulence:
+        - { date: "2027-03-31", low: 99, mid: 105, high: 111 }
+        - { date: "2027-06-30", low: 95, mid: 102, high: 109 }
+        - { date: "2027-09-30", low: 91, mid: 99, high: 107 }
+        - { date: "2027-12-31", low: 88, mid: 97, high: 106 }
+    rationale: Aggregate demand control. It mainly separates turbulence (cyclical drop) from the other two. Acceleration's effect on total postings is small in 2027.
+    relatedQuestions: []
+
+  - id: challenger-ai-job-cuts-ytd
+    name: Challenger AI-cited job cuts, year to date
+    description: Cumulative US announced job cuts for which employers cited AI, calendar year to date (resets each January).
+    category: labor
+    unit: jobs (YTD)
+    frequency: monthly
+    scale: log
+    transform: level
+    aiImpactDirection: up
+    weight: 0.5
+    source:
+      name: Challenger, Gray & Christmas monthly job cuts report
+      url: https://www.challengergray.com/blog/category/job-cuts/
+      method: manual
+      config: { lookup: "Monthly Challenger report (first Thursday of the month): the 'Artificial Intelligence' reason, year-to-date. Date = last day of the reference month." }
+    baseline: { date: "2026-11-30", value: 142393, note: "Jan-Nov 2026, +160% YoY (54,694 Jan-Nov 2025), ~21% of all cuts. November alone was 20,992 and October 1,265, so monthly values are lumpy. The full-year 2026 figure comes in the early-Jan 2027 report." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 20000, mid: 40000, high: 75000 }
+        - { date: "2027-06-30", low: 45000, mid: 85000, high: 150000 }
+        - { date: "2027-09-30", low: 75000, mid: 135000, high: 230000 }
+        - { date: "2027-12-31", low: 105000, mid: 185000, high: 310000 }
+      acceleration:
+        - { date: "2027-03-31", low: 28000, mid: 55000, high: 105000 }
+        - { date: "2027-06-30", low: 70000, mid: 130000, high: 230000 }
+        - { date: "2027-09-30", low: 120000, mid: 215000, high: 370000 }
+        - { date: "2027-12-31", low: 175000, mid: 310000, high: 540000 }
+      turbulence:
+        - { date: "2027-03-31", low: 30000, mid: 58000, high: 115000 }
+        - { date: "2027-06-30", low: 75000, mid: 140000, high: 255000 }
+        - { date: "2027-09-30", low: 125000, mid: 225000, high: 395000 }
+        - { date: "2027-12-31", low: 180000, mid: 325000, high: 580000 }
+    rationale: 2026 ran ~13K/month. Steady grows that ~15-20% as "AI" becomes a normalized reason. Acceleration roughly doubles it (real substitution). Turbulence doubles it too, because cost-cutting gets labelled as AI, so this indicator separates steady from the other two but not acceleration from turbulence.
+    relatedQuestions: [Q005, Q025, Q026]
+
+  - id: nyfed-recent-grad-unemployment
+    name: Recent college graduate unemployment rate
+    description: Unemployment rate for recent college graduates (ages 22-27, bachelor's or higher), NY Fed.
+    category: labor
+    unit: "%"
+    frequency: quarterly
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.5
+    source:
+      name: Federal Reserve Bank of New York, The Labor Market for Recent College Graduates
+      url: https://www.newyorkfed.org/research/college-labor-market
+      method: manual
+      config: { lookup: "NY Fed page, updated Feb/May/Aug/Nov. Record the latest quarter's value. Date = last day of the reference quarter." }
+    baseline: { date: "2026-09-30", value: 5.2, note: "2026:Q3. Lowest in over a year (peak ~5.9 in late 2025). Underemployment 42.5% and rising." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 4.5, mid: 5.2, high: 5.9 }
+        - { date: "2027-06-30", low: 4.4, mid: 5.15, high: 5.95 }
+        - { date: "2027-09-30", low: 4.3, mid: 5.1, high: 6.0 }
+        - { date: "2027-12-31", low: 4.3, mid: 5.15, high: 6.1 }
+      acceleration:
+        - { date: "2027-03-31", low: 4.6, mid: 5.35, high: 6.1 }
+        - { date: "2027-06-30", low: 4.6, mid: 5.4, high: 6.3 }
+        - { date: "2027-09-30", low: 4.6, mid: 5.45, high: 6.5 }
+        - { date: "2027-12-31", low: 4.7, mid: 5.6, high: 6.8 }
+      turbulence:
+        - { date: "2027-03-31", low: 4.6, mid: 5.4, high: 6.2 }
+        - { date: "2027-06-30", low: 4.6, mid: 5.45, high: 6.4 }
+        - { date: "2027-09-30", low: 4.6, mid: 5.5, high: 6.6 }
+        - { date: "2027-12-31", low: 4.7, mid: 5.7, high: 7.0 }
+    rationale: Entry-level work is where AI substitution shows first. Steady holds roughly flat as the firm overall labor market offsets the entry-level freeze. Acceleration and turbulence both push it up. The series is volatile quarter to quarter (±0.4), so the bands are wide.
+    relatedQuestions: [Q011, Q027]
+
+  # ───────────────────────────── economy ─────────────────────────────
+  - id: labor-share
+    name: Nonfarm business labor share
+    description: Labor share, nonfarm business sector, index 2017 = 100 (quarterly). Observations are dated at quarter start, so the 2027-03-31 band applies to 2027:Q1.
+    category: economy
+    unit: index (2017 = 100)
+    frequency: quarterly
+    scale: linear
+    transform: level
+    aiImpactDirection: down
+    weight: 0.5
+    source:
+      name: BLS Productivity and Costs via FRED (PRS85006173)
+      url: https://fred.stlouisfed.org/series/PRS85006173
+      method: fred
+      config: { seriesId: PRS85006173 }
+    baseline: { date: "2026-07-01", value: 93.279, note: "2026:Q3. Fell from 95.518 (Q1) and 94.126 (Q2), a steep decline. Subject to revision." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 92.0, mid: 93.1, high: 94.3 }
+        - { date: "2027-06-30", low: 91.7, mid: 92.9, high: 94.2 }
+        - { date: "2027-09-30", low: 91.5, mid: 92.8, high: 94.1 }
+        - { date: "2027-12-31", low: 91.3, mid: 92.7, high: 94.1 }
+      acceleration:
+        - { date: "2027-03-31", low: 91.6, mid: 92.8, high: 94.0 }
+        - { date: "2027-06-30", low: 91.0, mid: 92.4, high: 93.8 }
+        - { date: "2027-09-30", low: 90.5, mid: 92.0, high: 93.5 }
+        - { date: "2027-12-31", low: 90.0, mid: 91.6, high: 93.2 }
+      turbulence:
+        - { date: "2027-03-31", low: 92.2, mid: 93.4, high: 94.6 }
+        - { date: "2027-06-30", low: 92.3, mid: 93.7, high: 95.1 }
+        - { date: "2027-09-30", low: 92.4, mid: 94.0, high: 95.6 }
+        - { date: "2027-12-31", low: 92.5, mid: 94.2, high: 96.0 }
+    rationale: AI-driven output growth without matching wage growth lowers labor share (acceleration most). In a downturn, profits fall faster than compensation, so labor share rises cyclically (turbulence). This makes it one of the few indicators that separates acceleration from turbulence.
+    relatedQuestions: [Q034]
+
+  - id: productivity-yoy
+    name: Nonfarm business labor productivity, YoY
+    description: Output per hour, nonfarm business sector, percent change from a year earlier. Observations dated at quarter start.
+    category: economy
+    unit: "% YoY"
+    frequency: quarterly
+    scale: linear
+    transform: yoy_pct
+    aiImpactDirection: up
+    weight: 0.4
+    source:
+      name: BLS Productivity and Costs via FRED (OPHNFB)
+      url: https://fred.stlouisfed.org/series/OPHNFB
+      method: fred
+      config: { seriesId: OPHNFB }
+    baseline: { date: "2026-07-01", value: 2.39, note: "2026:Q3 122.317 vs 2025:Q3 119.464." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 1.0, mid: 2.3, high: 3.6 }
+        - { date: "2027-06-30", low: 1.0, mid: 2.4, high: 3.8 }
+        - { date: "2027-09-30", low: 0.9, mid: 2.4, high: 3.9 }
+        - { date: "2027-12-31", low: 0.9, mid: 2.5, high: 4.1 }
+      acceleration:
+        - { date: "2027-03-31", low: 1.3, mid: 2.6, high: 3.9 }
+        - { date: "2027-06-30", low: 1.4, mid: 2.9, high: 4.4 }
+        - { date: "2027-09-30", low: 1.6, mid: 3.2, high: 4.8 }
+        - { date: "2027-12-31", low: 1.8, mid: 3.5, high: 5.2 }
+      turbulence:
+        - { date: "2027-03-31", low: 0.7, mid: 2.1, high: 3.5 }
+        - { date: "2027-06-30", low: 0.3, mid: 1.9, high: 3.5 }
+        - { date: "2027-09-30", low: -0.1, mid: 1.7, high: 3.5 }
+        - { date: "2027-12-31", low: -0.4, mid: 1.6, high: 3.6 }
+    rationale: AI gains should show up in measured productivity eventually. Acceleration pulls that forward. Turbulence lowers output first; productivity can briefly rise in recessions as hours fall, so its band is wide on the upside.
+    relatedQuestions: [Q035]
+
+  - id: nasdaq-100
+    name: Nasdaq-100 index
+    description: Nasdaq-100 daily close.
+    category: economy
+    unit: index points
+    frequency: daily
+    scale: log
+    transform: level
+    aiImpactDirection: ambiguous
+    weight: 0.7
+    source:
+      name: Nasdaq via FRED (NASDAQ100)
+      url: https://fred.stlouisfed.org/series/NASDAQ100
+      method: fred
+      config: { seriesId: NASDAQ100 }
+    baseline: { date: "2026-12-24", value: 28003.51, note: "All-time high close 31,224.69 on 2026-10-06; fell 19.8% to 25,028.98 on 2026-11-20; now 10.3% below the peak. 2025 close: 25,249.85." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 24000, mid: 28700, high: 33000 }
+        - { date: "2027-06-30", low: 23500, mid: 29400, high: 35500 }
+        - { date: "2027-09-30", low: 23000, mid: 30100, high: 37500 }
+        - { date: "2027-12-31", low: 23000, mid: 30800, high: 40000 }
+      acceleration:
+        - { date: "2027-03-31", low: 24500, mid: 29300, high: 34500 }
+        - { date: "2027-06-30", low: 25000, mid: 31000, high: 38000 }
+        - { date: "2027-09-30", low: 25500, mid: 32500, high: 41000 }
+        - { date: "2027-12-31", low: 26000, mid: 34000, high: 44000 }
+      turbulence:
+        - { date: "2027-03-31", low: 21000, mid: 26000, high: 31000 }
+        - { date: "2027-06-30", low: 18500, mid: 24000, high: 30000 }
+        - { date: "2027-09-30", low: 17000, mid: 22500, high: 29500 }
+        - { date: "2027-12-31", low: 16500, mid: 22000, high: 29000 }
+    rationale: Turbulence is defined by an AI-equity correction (30%+ from peak for AI names). Steady assumes ~10%/yr. Acceleration assumes ~20%/yr with high volatility. Realized volatility is high (a 20% drawdown in six weeks this autumn), so the bands are wide.
+    relatedQuestions: [Q003, Q004, Q014, Q030, Q050]
+
+  - id: hy-credit-spread
+    name: US high-yield credit spread
+    description: ICE BofA US High Yield Index option-adjusted spread.
+    category: economy
+    unit: percentage points
+    frequency: daily
+    scale: linear
+    transform: level
+    aiImpactDirection: ambiguous
+    weight: 0.6
+    source:
+      name: ICE BofA via FRED (BAMLH0A0HYM2)
+      url: https://fred.stlouisfed.org/series/BAMLH0A0HYM2
+      method: fred
+      config: { seriesId: BAMLH0A0HYM2 }
+    baseline: { date: "2026-12-23", value: 3.55, note: "2026 range 2.60-3.91 (peak in mid-Dec)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 2.8, mid: 3.5, high: 4.4 }
+        - { date: "2027-06-30", low: 2.8, mid: 3.55, high: 4.6 }
+        - { date: "2027-09-30", low: 2.8, mid: 3.6, high: 4.7 }
+        - { date: "2027-12-31", low: 2.8, mid: 3.6, high: 4.8 }
+      acceleration:
+        - { date: "2027-03-31", low: 2.7, mid: 3.4, high: 4.3 }
+        - { date: "2027-06-30", low: 2.7, mid: 3.45, high: 4.5 }
+        - { date: "2027-09-30", low: 2.7, mid: 3.5, high: 4.6 }
+        - { date: "2027-12-31", low: 2.7, mid: 3.5, high: 4.7 }
+      turbulence:
+        - { date: "2027-03-31", low: 3.0, mid: 4.0, high: 5.5 }
+        - { date: "2027-06-30", low: 3.2, mid: 4.5, high: 6.5 }
+        - { date: "2027-09-30", low: 3.4, mid: 5.0, high: 7.5 }
+        - { date: "2027-12-31", low: 3.4, mid: 5.0, high: 7.5 }
+    rationale: Data-center and neocloud debt is now a material part of HY and private credit. A financing correction (turbulence) widens spreads. Steady and acceleration look alike here, so this indicator mainly prices turbulence.
+    relatedQuestions: [Q003, Q031, Q054]
+
+  - id: hyperscaler-capex
+    name: Big-4 hyperscaler quarterly capex
+    description: Combined quarterly capital expenditures of Microsoft, Alphabet, Amazon and Meta (calendar quarters, including finance leases where the company's headline capex figure does).
+    category: economy
+    unit: $B per quarter
+    frequency: quarterly
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.8
+    source:
+      name: Company earnings releases / 10-Q (SEC EDGAR)
+      url: https://www.sec.gov/edgar/search/
+      method: manual
+      config: { lookup: "Sum each company's headline capital expenditures for the calendar quarter (Microsoft: fiscal quarter ending Mar/Jun/Sep/Dec). Date = last day of the quarter." }
+    baseline: { date: "2026-09-30", value: 205, note: "Q3 2026: Amazon $77.3B + Alphabet $51.4B + Meta $34.9B = $163.6B (secondary reporting); Microsoft ~$38-45B inferred, NOT verified from filings. 2026 guidance ~$720-740B combined. Alphabet says 2027 capex will rise 'significantly'." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 205, mid: 228, high: 252 }
+        - { date: "2027-06-30", low: 212, mid: 240, high: 268 }
+        - { date: "2027-09-30", low: 220, mid: 252, high: 285 }
+        - { date: "2027-12-31", low: 225, mid: 262, high: 300 }
+      acceleration:
+        - { date: "2027-03-31", low: 210, mid: 235, high: 262 }
+        - { date: "2027-06-30", low: 222, mid: 252, high: 285 }
+        - { date: "2027-09-30", low: 235, mid: 270, high: 310 }
+        - { date: "2027-12-31", low: 245, mid: 288, high: 335 }
+      turbulence:
+        - { date: "2027-03-31", low: 195, mid: 222, high: 248 }
+        - { date: "2027-06-30", low: 185, mid: 222, high: 258 }
+        - { date: "2027-09-30", low: 175, mid: 218, high: 262 }
+        - { date: "2027-12-31", low: 165, mid: 212, high: 262 }
+    rationale: Steady = 2027 total ~$980B (consistent with Moody's ~$1T for a broader group). Acceleration = compute becomes strategic and spending keeps ratcheting up. Turbulence = capex is cut or delayed from mid-2027 as revenue disappoints. The most direct test of the financing story.
+    relatedQuestions: [Q002, Q014, Q032, Q033]
+
+  - id: ai-lab-revenue-run-rate
+    name: OpenAI + Anthropic annualized revenue run-rate
+    description: Sum of the latest reported annualized revenue run-rates for OpenAI and Anthropic.
+    category: economy
+    unit: $B annualized
+    frequency: irregular
+    scale: log
+    transform: level
+    aiImpactDirection: up
+    weight: 0.7
+    source:
+      name: Company disclosures (Anthropic 10-Q/8-K since its Nov-2026 IPO), press reports, Epoch AI tracking
+      url: https://epoch.ai/data-insights/anthropic-openai-revenue
+      method: manual
+      config: { lookup: "Anthropic: SEC filings and earnings calls (ticker ANT). OpenAI: company statements or credible reports (The Information, Axios, CNBC). Date = as-of date of the older of the two figures." }
+    baseline: { date: "2026-10-31", value: 130, note: "Anthropic ~$81B run-rate (Oct 31, 2026). OpenAI ~$50B 'net' to ~$70B gross (Sep 2026; definitions differ). Epoch estimates $120-131B combined for Sep/Oct 2026. Approximate." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 135, mid: 165, high: 200 }
+        - { date: "2027-06-30", low: 150, mid: 195, high: 250 }
+        - { date: "2027-09-30", low: 170, mid: 230, high: 310 }
+        - { date: "2027-12-31", low: 190, mid: 270, high: 380 }
+      acceleration:
+        - { date: "2027-03-31", low: 140, mid: 180, high: 230 }
+        - { date: "2027-06-30", low: 170, mid: 230, high: 320 }
+        - { date: "2027-09-30", low: 200, mid: 290, high: 420 }
+        - { date: "2027-12-31", low: 240, mid: 360, high: 560 }
+      turbulence:
+        - { date: "2027-03-31", low: 125, mid: 155, high: 190 }
+        - { date: "2027-06-30", low: 130, mid: 170, high: 220 }
+        - { date: "2027-09-30", low: 130, mid: 180, high: 245 }
+        - { date: "2027-12-31", low: 130, mid: 190, high: 270 }
+    rationale: The revenue side of the capex question. Steady ≈ 2x/yr growth, acceleration ≈ 3x, turbulence ≈ 1.5x (revenue shortfall relative to capex is the trigger). Log scale.
+    relatedQuestions: [Q004]
+
+  # ───────────────────────────── adoption ─────────────────────────────
+  - id: btos-ai-use-rate
+    name: Census BTOS business AI use rate
+    description: Share of US employer businesses that used AI in any business function in the last two weeks (BTOS question 7, national estimate). Census relabelled AI as "Super Intelligence (formerly AI)" in late 2026.
+    category: adoption
+    unit: "% of firms"
+    frequency: weekly
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.5
+    source:
+      name: US Census Bureau, Business Trends and Outlook Survey
+      url: https://www.census.gov/hfp/btos/data
+      method: manual
+      config: { lookup: "https://www.census.gov/hfp/btos/downloads/National.xlsx, sheet 1, question ID 7, answer 'Yes', latest column (biweekly cycle). Date = collection end date." }
+    baseline: { date: "2026-12-13", value: 24.7, note: "Cycle 202625 (collected Nov 30-Dec 13 2026, published Dec 17). ~17.3% at the start of the broadened-question series (Dec 2025). The 'Do not know' share jumped from ~10% to ~14% in Oct 2026." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 24.0, mid: 26.3, high: 28.6 }
+        - { date: "2027-06-30", low: 25.3, mid: 28.0, high: 30.7 }
+        - { date: "2027-09-30", low: 26.6, mid: 29.7, high: 32.8 }
+        - { date: "2027-12-31", low: 27.8, mid: 31.4, high: 35.0 }
+      acceleration:
+        - { date: "2027-03-31", low: 24.3, mid: 26.8, high: 29.3 }
+        - { date: "2027-06-30", low: 26.0, mid: 29.0, high: 32.0 }
+        - { date: "2027-09-30", low: 27.6, mid: 31.3, high: 35.0 }
+        - { date: "2027-12-31", low: 29.0, mid: 33.5, high: 38.0 }
+      turbulence:
+        - { date: "2027-03-31", low: 23.6, mid: 25.9, high: 28.2 }
+        - { date: "2027-06-30", low: 24.3, mid: 27.0, high: 29.7 }
+        - { date: "2027-09-30", low: 25.0, mid: 28.1, high: 31.2 }
+        - { date: "2027-12-31", low: 25.6, mid: 29.2, high: 32.8 }
+    rationale: 2026 added ~7 points. Steady continues that pace, acceleration speeds it up (agents make adoption easier for small firms), and turbulence slows it ("AI fatigue", budget cuts). Biweekly sampling noise is about ±0.7.
+    relatedQuestions: [Q015, Q041]
+
+  - id: chatgpt-weekly-users
+    name: ChatGPT weekly active users
+    description: OpenAI-reported ChatGPT weekly active users, billions.
+    category: adoption
+    unit: billions of weekly users
+    frequency: irregular
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.3
+    source:
+      name: OpenAI announcements
+      url: https://openai.com/news/
+      method: manual
+      config: { lookup: "OpenAI official statements (blog, DevDay, exec remarks, filings). Date = the as-of date stated." }
+    baseline: { date: "2026-10-31", value: 1.2, note: "'More than 1.2 billion' WAU as of Oct 2026 (OpenAI Public Benefit Impact Report, reported Dec 22 2026). 1B was announced Aug 2026." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 1.2, mid: 1.3, high: 1.45 }
+        - { date: "2027-06-30", low: 1.22, mid: 1.4, high: 1.6 }
+        - { date: "2027-09-30", low: 1.25, mid: 1.5, high: 1.75 }
+        - { date: "2027-12-31", low: 1.3, mid: 1.6, high: 1.9 }
+      acceleration:
+        - { date: "2027-03-31", low: 1.2, mid: 1.33, high: 1.5 }
+        - { date: "2027-06-30", low: 1.25, mid: 1.45, high: 1.7 }
+        - { date: "2027-09-30", low: 1.3, mid: 1.58, high: 1.9 }
+        - { date: "2027-12-31", low: 1.38, mid: 1.72, high: 2.1 }
+      turbulence:
+        - { date: "2027-03-31", low: 1.15, mid: 1.27, high: 1.4 }
+        - { date: "2027-06-30", low: 1.18, mid: 1.33, high: 1.5 }
+        - { date: "2027-09-30", low: 1.2, mid: 1.4, high: 1.62 }
+        - { date: "2027-12-31", low: 1.22, mid: 1.46, high: 1.75 }
+    rationale: Consumer reach grew ~50% in the year to Oct 2026, slowing as it saturates and Gemini and Meta AI compete. The scenarios differ mostly in pace. Low weight because the series is self-reported and sporadic.
+    relatedQuestions: [Q015, Q042]
+
+  # ───────────────────────────── society & policy ─────────────────────────────
+  - id: pew-ai-concern
+    name: Americans more concerned than excited about AI (Pew)
+    description: Share of US adults who say they are more concerned than excited about the increased use of AI in daily life (Pew American Trends Panel).
+    category: society
+    unit: "% of adults"
+    frequency: irregular
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.3
+    source:
+      name: Pew Research Center
+      url: https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/
+      method: manual
+      config: { lookup: "Pew reports and toplines on AI attitudes. Date = last day of fieldwork." }
+    baseline: { date: "2026-06-28", value: 52, note: "Jun 22-28 2026: 52% more concerned, 9% more excited, 37% both. Was 37% in 2021 and 50% in 2025." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 48, mid: 53, high: 58 }
+        - { date: "2027-06-30", low: 48, mid: 53, high: 58 }
+        - { date: "2027-09-30", low: 48, mid: 53.5, high: 59 }
+        - { date: "2027-12-31", low: 48, mid: 54, high: 60 }
+      acceleration:
+        - { date: "2027-03-31", low: 49, mid: 54, high: 59 }
+        - { date: "2027-06-30", low: 49, mid: 54.5, high: 60 }
+        - { date: "2027-09-30", low: 50, mid: 55.5, high: 61 }
+        - { date: "2027-12-31", low: 50, mid: 56, high: 62 }
+      turbulence:
+        - { date: "2027-03-31", low: 49, mid: 54, high: 59 }
+        - { date: "2027-06-30", low: 50, mid: 55, high: 60.5 }
+        - { date: "2027-09-30", low: 50, mid: 56, high: 62 }
+        - { date: "2027-12-31", low: 51, mid: 57, high: 63 }
+    rationale: Concern has risen steadily (about 2-3 pts/yr). Incidents, AI-blamed layoffs (turbulence) and visible job threats (acceleration) both speed that up. Survey error is about ±2, plus wording drift.
+    relatedQuestions: [Q045]
+
+  - id: state-ai-bills-enacted
+    name: State AI bills enacted, year to date (NCSL)
+    description: Number of AI-related bills enacted by US state legislatures in the current calendar year, per NCSL's AI legislation tracker (resets each January).
+    category: policy
+    unit: bills enacted (YTD)
+    frequency: irregular
+    scale: linear
+    transform: level
+    aiImpactDirection: up
+    weight: 0.2
+    source:
+      name: National Conference of State Legislatures, AI legislation database
+      url: https://www.ncsl.org/news/details/as-congress-deliberates-states-lead-the-way-on-ai-regulation
+      method: manual
+      config: { lookup: "NCSL artificial intelligence legislation database / NCSL summaries. Date = as-of date of the NCSL count." }
+    baseline: { date: "2026-10-01", value: 280, note: "2026 as of early Oct (1,539 introduced). 2025 full year: 227 enacted. Narrower trackers count far fewer (FPF: 47 with private-sector impact)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 15, mid: 45, high: 100 }
+        - { date: "2027-06-30", low: 140, mid: 220, high: 320 }
+        - { date: "2027-09-30", low: 190, mid: 290, high: 400 }
+        - { date: "2027-12-31", low: 200, mid: 310, high: 430 }
+      acceleration:
+        - { date: "2027-03-31", low: 15, mid: 50, high: 110 }
+        - { date: "2027-06-30", low: 150, mid: 240, high: 350 }
+        - { date: "2027-09-30", low: 210, mid: 320, high: 450 }
+        - { date: "2027-12-31", low: 220, mid: 340, high: 480 }
+      turbulence:
+        - { date: "2027-03-31", low: 20, mid: 55, high: 120 }
+        - { date: "2027-06-30", low: 160, mid: 260, high: 380 }
+        - { date: "2027-09-30", low: 220, mid: 340, high: 480 }
+        - { date: "2027-12-31", low: 235, mid: 365, high: 520 }
+    rationale: State activity keeps rising (227 → 280+). Turbulence (backlash) adds the most. With Democrats controlling Congress from Jan 2027, federal preemption is less likely, so states stay active in every scenario. Most bills are enacted by June, when sessions end. Low weight because counts are sporadic and depend on definitions.
+    relatedQuestions: [Q006]
+
+  # ───────────────────────────── housing ─────────────────────────────
+  - id: sf-rent-yoy
+    name: San Francisco metro rent (ZORI), YoY
+    description: Zillow Observed Rent Index, San Francisco metro, all homes, smoothed, percent change from a year earlier.
+    category: housing
+    unit: "% YoY"
+    frequency: monthly
+    scale: linear
+    transform: yoy_pct
+    aiImpactDirection: ambiguous
+    weight: 0.3
+    source:
+      name: Zillow Research ZORI (Metro_zori_uc_sfrcondomfr_sm_month.csv)
+      url: https://www.zillow.com/research/data/
+      method: zillow
+      config: { regionName: "San Francisco, CA" }
+    baseline: { date: "2026-11-01", value: 12.7, note: "$3,436.5 (Nov 2026) vs $3,049.2 (Nov 2025). US ZORI is +3.1% YoY. AI-boom hiring and IPO wealth (Anthropic listed Nov 19)." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 6.0, mid: 10.0, high: 14.0 }
+        - { date: "2027-06-30", low: 4.0, mid: 8.5, high: 13.0 }
+        - { date: "2027-09-30", low: 2.5, mid: 7.0, high: 11.5 }
+        - { date: "2027-12-31", low: 2.0, mid: 6.5, high: 11.0 }
+      acceleration:
+        - { date: "2027-03-31", low: 7.5, mid: 11.5, high: 15.5 }
+        - { date: "2027-06-30", low: 6.5, mid: 11.0, high: 16.0 }
+        - { date: "2027-09-30", low: 5.5, mid: 10.5, high: 16.0 }
+        - { date: "2027-12-31", low: 5.0, mid: 10.0, high: 16.0 }
+      turbulence:
+        - { date: "2027-03-31", low: 5.0, mid: 9.0, high: 13.0 }
+        - { date: "2027-06-30", low: 1.0, mid: 5.5, high: 10.0 }
+        - { date: "2027-09-30", low: -2.5, mid: 2.5, high: 7.5 }
+        - { date: "2027-12-31", low: -4.0, mid: 1.0, high: 6.0 }
+    rationale: SF rents track AI-sector hiring and equity wealth (see deep-dives/housing.md). Steady decelerates as the base rises. Acceleration keeps it hot. Turbulence (equity drawdown, hiring freeze) cools it sharply.
+    relatedQuestions: [Q043]
+
+  - id: sf-home-price-yoy
+    name: San Francisco home prices (Case-Shiller), YoY
+    description: S&P CoreLogic Case-Shiller San Francisco home price index (SA), percent change from a year earlier.
+    category: housing
+    unit: "% YoY"
+    frequency: monthly
+    scale: linear
+    transform: yoy_pct
+    aiImpactDirection: ambiguous
+    weight: 0.2
+    source:
+      name: S&P CoreLogic Case-Shiller via FRED (SFXRSA)
+      url: https://fred.stlouisfed.org/series/SFXRSA
+      method: fred
+      config: { seriesId: SFXRSA }
+    baseline: { date: "2026-09-01", value: 3.71, note: "367.949 (Sep 2026) vs 354.786 (Sep 2025). Two-month publication lag." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: -1.5, mid: 3.5, high: 8.5 }
+        - { date: "2027-06-30", low: -2.0, mid: 3.5, high: 9.0 }
+        - { date: "2027-09-30", low: -2.5, mid: 3.5, high: 9.5 }
+        - { date: "2027-12-31", low: -3.0, mid: 3.5, high: 10.0 }
+      acceleration:
+        - { date: "2027-03-31", low: -0.5, mid: 4.5, high: 9.5 }
+        - { date: "2027-06-30", low: 0.0, mid: 5.5, high: 11.0 }
+        - { date: "2027-09-30", low: 0.5, mid: 6.5, high: 12.5 }
+        - { date: "2027-12-31", low: 1.0, mid: 7.0, high: 13.0 }
+      turbulence:
+        - { date: "2027-03-31", low: -3.5, mid: 2.0, high: 7.5 }
+        - { date: "2027-06-30", low: -5.0, mid: 1.0, high: 7.0 }
+        - { date: "2027-09-30", low: -6.5, mid: 0.0, high: 6.5 }
+        - { date: "2027-12-31", low: -7.0, mid: 0.0, high: 6.0 }
+    rationale: Prices respond to AI equity wealth more slowly than rents, held back by 7%+ mortgage rates. Same direction as rents by scenario, with wider bands.
+    relatedQuestions: [Q044]
+
+  - id: mortgage-rate-30y
+    name: 30-year fixed mortgage rate
+    description: Freddie Mac Primary Mortgage Market Survey, 30-year fixed average.
+    category: housing
+    unit: "%"
+    frequency: weekly
+    scale: linear
+    transform: level
+    aiImpactDirection: ambiguous
+    weight: 0.2
+    source:
+      name: Freddie Mac PMMS via FRED (MORTGAGE30US)
+      url: https://fred.stlouisfed.org/series/MORTGAGE30US
+      method: fred
+      config: { seriesId: MORTGAGE30US }
+    baseline: { date: "2026-12-24", value: 7.21, note: "Up from 6.19% a year earlier. 2026 range 5.98-7.40. CPI inflation is 3.7% YoY." }
+    expectations:
+      steady:
+        - { date: "2027-03-31", low: 6.4, mid: 7.1, high: 7.8 }
+        - { date: "2027-06-30", low: 6.3, mid: 7.1, high: 7.9 }
+        - { date: "2027-09-30", low: 6.2, mid: 7.0, high: 7.9 }
+        - { date: "2027-12-31", low: 6.1, mid: 7.0, high: 7.9 }
+      acceleration:
+        - { date: "2027-03-31", low: 6.5, mid: 7.2, high: 7.9 }
+        - { date: "2027-06-30", low: 6.5, mid: 7.3, high: 8.1 }
+        - { date: "2027-09-30", low: 6.4, mid: 7.3, high: 8.2 }
+        - { date: "2027-12-31", low: 6.4, mid: 7.3, high: 8.2 }
+      turbulence:
+        - { date: "2027-03-31", low: 6.0, mid: 6.9, high: 7.8 }
+        - { date: "2027-06-30", low: 5.7, mid: 6.7, high: 7.7 }
+        - { date: "2027-09-30", low: 5.4, mid: 6.5, high: 7.6 }
+        - { date: "2027-12-31", low: 5.3, mid: 6.4, high: 7.5 }
+    rationale: Macro context for housing. An investment boom (acceleration) keeps real rates high. A correction (turbulence) brings flight to safety and Fed cuts. Mostly driven by inflation, so the weight is low.
+    relatedQuestions: []

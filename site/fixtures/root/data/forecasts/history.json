@@ -1,0 +1,2400 @@
+[
+  {
+    "date": "2027-01-03",
+    "questionId": "Q001",
+    "p": 0.459,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q002",
+    "p": 0.843,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q003",
+    "p": 0.291,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q004",
+    "p": 0.333,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q005",
+    "p": 0.146,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q006",
+    "p": 0.555,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q007",
+    "p": 0.747,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q008",
+    "p": 0.23,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q009",
+    "p": 0.31,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q010",
+    "p": 0.532,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q011",
+    "p": 0.438,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q012",
+    "p": 0.621,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-03",
+    "questionId": "Q013",
+    "p": 0.54,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q001",
+    "p": 0.459,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q002",
+    "p": 0.843,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q003",
+    "p": 0.291,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q004",
+    "p": 0.333,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q005",
+    "p": 0.146,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q006",
+    "p": 0.555,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q007",
+    "p": 0.747,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q008",
+    "p": 0.23,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-0e82ed982e46"
+    ]
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q009",
+    "p": 0.31,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q010",
+    "p": 0.532,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q011",
+    "p": 0.438,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q012",
+    "p": 0.621,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-10",
+    "questionId": "Q013",
+    "p": 0.54,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q001",
+    "p": 0.465,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q002",
+    "p": 0.844,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q003",
+    "p": 0.291,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q004",
+    "p": 0.334,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q005",
+    "p": 0.147,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q006",
+    "p": 0.557,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q007",
+    "p": 0.749,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q008",
+    "p": 0.231,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q009",
+    "p": 0.31,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q010",
+    "p": 0.534,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q011",
+    "p": 0.44,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q012",
+    "p": 0.619,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q013",
+    "p": 0.543,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-17",
+    "questionId": "Q014",
+    "p": 0.542,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast from lock-date scenario priors.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q001",
+    "p": 0.468,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q002",
+    "p": 0.848,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-3e6de0ed43a1"
+    ]
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q003",
+    "p": 0.286,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q004",
+    "p": 0.336,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q005",
+    "p": 0.148,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q006",
+    "p": 0.559,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q007",
+    "p": 0.749,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q008",
+    "p": 0.229,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q009",
+    "p": 0.309,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q010",
+    "p": 0.536,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q011",
+    "p": 0.441,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q012",
+    "p": 0.618,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q013",
+    "p": 0.542,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-24",
+    "questionId": "Q014",
+    "p": 0.541,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q001",
+    "p": 0.475,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-7578f9d8b5fa"
+    ]
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q002",
+    "p": 0.85,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q003",
+    "p": 0.286,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q004",
+    "p": 0.338,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q005",
+    "p": 0.15,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q006",
+    "p": 0.561,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q007",
+    "p": 0.751,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q008",
+    "p": 0.229,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q009",
+    "p": 0.309,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q010",
+    "p": 0.539,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q011",
+    "p": 0.443,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q012",
+    "p": 0.616,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q013",
+    "p": 0.546,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-01-31",
+    "questionId": "Q014",
+    "p": 0.544,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-05",
+    "questionId": "Q009",
+    "p": 0,
+    "kind": "resolution",
+    "scenarioProbs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "adjustment": 0,
+    "reason": "January U-3 printed at 4.6%.",
+    "evidence": [
+      "ev-545c20332407"
+    ]
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q001",
+    "p": 0.479,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q002",
+    "p": 0.851,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-bbe11accb9d4"
+    ]
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q003",
+    "p": 0.285,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q004",
+    "p": 0.339,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q005",
+    "p": 0.151,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q006",
+    "p": 0.562,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q007",
+    "p": 0.752,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q008",
+    "p": 0.229,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-545c20332407"
+    ]
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q010",
+    "p": 0.54,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q011",
+    "p": 0.444,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q012",
+    "p": 0.615,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q013",
+    "p": 0.547,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-07",
+    "questionId": "Q014",
+    "p": 0.545,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q001",
+    "p": 0.478,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q002",
+    "p": 0.853,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q003",
+    "p": 0.282,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q004",
+    "p": 0.41,
+    "kind": "adjustment",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0.3,
+    "reason": "Reports of bank mandates for a 2027 listing.",
+    "evidence": [
+      "ev-a11848497332"
+    ]
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q005",
+    "p": 0.15,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q006",
+    "p": 0.562,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q007",
+    "p": 0.751,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q008",
+    "p": 0.227,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q010",
+    "p": 0.54,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q011",
+    "p": 0.444,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q012",
+    "p": 0.615,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q013",
+    "p": 0.545,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-14",
+    "questionId": "Q014",
+    "p": 0.543,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q001",
+    "p": 0.488,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q002",
+    "p": 0.855,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q003",
+    "p": 0.281,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q004",
+    "p": 0.413,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0.3,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q005",
+    "p": 0.153,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q006",
+    "p": 0.566,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q007",
+    "p": 0.754,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q008",
+    "p": 0.228,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q010",
+    "p": 0.545,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q011",
+    "p": 0.447,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q012",
+    "p": 0.612,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q013",
+    "p": 0.549,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-4cbf6c3ace89"
+    ]
+  },
+  {
+    "date": "2027-02-21",
+    "questionId": "Q014",
+    "p": 0.546,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q001",
+    "p": 0.493,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q002",
+    "p": 0.857,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q003",
+    "p": 0.28,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q004",
+    "p": 0.414,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0.3,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q005",
+    "p": 0.155,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-ca895eb4e304"
+    ]
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q006",
+    "p": 0.567,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q007",
+    "p": 0.755,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q008",
+    "p": 0.228,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q010",
+    "p": 0.547,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q011",
+    "p": 0.448,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q012",
+    "p": 0.611,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q013",
+    "p": 0.552,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-02-28",
+    "questionId": "Q014",
+    "p": 0.548,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q001",
+    "p": 0.495,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q002",
+    "p": 0.859,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q003",
+    "p": 0.277,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q004",
+    "p": 0.416,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0.3,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q005",
+    "p": 0.155,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q006",
+    "p": 0.568,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q007",
+    "p": 0.755,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q008",
+    "p": 0.227,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q010",
+    "p": 0.548,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-d4a209f386ad"
+    ]
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q011",
+    "p": 0.449,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q012",
+    "p": 0.61,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q013",
+    "p": 0.551,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-07",
+    "questionId": "Q014",
+    "p": 0.547,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-11",
+    "questionId": "Q011",
+    "p": 0,
+    "kind": "resolution",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "February electricity CPI rose 5.7% YoY.",
+    "evidence": [
+      "ev-bf203f6e15c4"
+    ]
+  },
+  {
+    "date": "2027-03-12",
+    "questionId": "Q010",
+    "p": 1,
+    "kind": "resolution",
+    "scenarioProbs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "adjustment": 0,
+    "reason": "A new release took #1 on 2027-03-02 and held it through 2027-03-12.",
+    "evidence": [
+      "ev-d4a209f386ad"
+    ]
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q001",
+    "p": 0.54,
+    "kind": "adjustment",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0.15,
+    "reason": "Two consecutive measurements above the Steady band.",
+    "evidence": [
+      "ev-1f5320171a93"
+    ]
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q002",
+    "p": 0.861,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q003",
+    "p": 0.276,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q004",
+    "p": 0.418,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0.3,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q005",
+    "p": 0.157,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q006",
+    "p": 0.571,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q007",
+    "p": 0.757,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q008",
+    "p": 0.227,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q012",
+    "p": 0.608,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q013",
+    "p": 0.554,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-14",
+    "questionId": "Q014",
+    "p": 0.55,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q001",
+    "p": 0.544,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0.15,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q002",
+    "p": 0.862,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q003",
+    "p": 0.275,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-2fbfeb7c6da1"
+    ]
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q004",
+    "p": 0.419,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0.3,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q005",
+    "p": 0.158,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q006",
+    "p": 0.572,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q007",
+    "p": 0.759,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q008",
+    "p": 0.227,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q012",
+    "p": 0.606,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-0cd5bbca01f6"
+    ]
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q013",
+    "p": 0.556,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-21",
+    "questionId": "Q014",
+    "p": 0.551,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q001",
+    "p": 0.547,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0.15,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q002",
+    "p": 0.865,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q003",
+    "p": 0.272,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q004",
+    "p": 0.421,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0.3,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q005",
+    "p": 0.159,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q006",
+    "p": 0.574,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": [
+      "ev-9771bfdaf030"
+    ]
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q007",
+    "p": 0.759,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q008",
+    "p": 0.225,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q012",
+    "p": 0.605,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q013",
+    "p": 0.556,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  },
+  {
+    "date": "2027-03-28",
+    "questionId": "Q014",
+    "p": 0.551,
+    "kind": "weekly",
+    "scenarioProbs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "adjustment": 0,
+    "reason": "Weekly scenario update.",
+    "evidence": []
+  }
+]

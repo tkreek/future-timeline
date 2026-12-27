@@ -1,0 +1,175 @@
+date,jobcountry,indeed_job_postings_index,variable,display_name
+2020-02-01,US,100,total postings,Legal
+2020-02-01,US,100,new postings,Legal
+2020-02-02,US,99.97,total postings,Legal
+2020-02-02,US,101.77,new postings,Legal
+2020-02-03,US,99.98,total postings,Legal
+2020-02-03,US,103.14,new postings,Legal
+2020-02-04,US,100,total postings,Legal
+2020-02-04,US,104.04,new postings,Legal
+2020-02-05,US,99.89,total postings,Legal
+2020-02-05,US,104.25,new postings,Legal
+2020-02-06,US,99.8,total postings,Legal
+2020-02-06,US,104.48,new postings,Legal
+2020-02-07,US,99.71,total postings,Legal
+2020-02-07,US,104.42,new postings,Legal
+2020-02-08,US,99.67,total postings,Legal
+2020-02-08,US,104.4,new postings,Legal
+2020-02-09,US,99.62,total postings,Legal
+2020-02-09,US,104.26,new postings,Legal
+2020-02-10,US,99.6,total postings,Legal
+2020-02-10,US,104.44,new postings,Legal
+2020-02-11,US,99.49,total postings,Legal
+2020-02-11,US,104.29,new postings,Legal
+2020-02-12,US,99.48,total postings,Legal
+2020-02-12,US,104.92,new postings,Legal
+2020-02-13,US,99.52,total postings,Legal
+2020-02-13,US,105.62,new postings,Legal
+2020-02-14,US,99.55,total postings,Legal
+2020-02-14,US,106.11,new postings,Legal
+2020-02-15,US,99.5,total postings,Legal
+2020-02-15,US,106.4,new postings,Legal
+2020-02-16,US,99.57,total postings,Legal
+2020-02-16,US,106.68,new postings,Legal
+2020-02-17,US,99.57,total postings,Legal
+2020-02-17,US,107.02,new postings,Legal
+2020-02-18,US,99.52,total postings,Legal
+2020-02-18,US,107.43,new postings,Legal
+2020-02-19,US,99.47,total postings,Legal
+2020-02-19,US,107.17,new postings,Legal
+2020-02-20,US,99.46,total postings,Legal
+2020-02-20,US,106.75,new postings,Legal
+2020-02-21,US,99.46,total postings,Legal
+2020-02-21,US,106.88,new postings,Legal
+2020-02-22,US,99.26,total postings,Legal
+2020-02-22,US,107.05,new postings,Legal
+2020-02-23,US,99.17,total postings,Legal
+2020-02-23,US,106.94,new postings,Legal
+2020-02-24,US,99.06,total postings,Legal
+2020-02-24,US,106.69,new postings,Legal
+2020-02-25,US,99.09,total postings,Legal
+2020-02-25,US,107.58,new postings,Legal
+2020-02-26,US,99.2,total postings,Legal
+2020-02-26,US,108.85,new postings,Legal
+2020-02-27,US,99.18,total postings,Legal
+2020-02-27,US,109.83,new postings,Legal
+2020-02-28,US,99.13,total postings,Legal
+2020-02-28,US,109.48,new postings,Legal
+2020-02-29,US,99.3,total postings,Legal
+2020-02-29,US,109.15,new postings,Legal
+2020-02-01,US,100,total postings,"IT Infrastructure, Operations & Support"
+2020-02-01,US,100,new postings,"IT Infrastructure, Operations & Support"
+2020-02-02,US,99.91,total postings,"IT Infrastructure, Operations & Support"
+2020-02-02,US,100.36,new postings,"IT Infrastructure, Operations & Support"
+2020-02-03,US,99.84,total postings,"IT Infrastructure, Operations & Support"
+2020-02-03,US,100.78,new postings,"IT Infrastructure, Operations & Support"
+2020-02-04,US,99.58,total postings,"IT Infrastructure, Operations & Support"
+2020-02-04,US,100.02,new postings,"IT Infrastructure, Operations & Support"
+2020-02-05,US,99.49,total postings,"IT Infrastructure, Operations & Support"
+2020-02-05,US,99.66,new postings,"IT Infrastructure, Operations & Support"
+2020-02-06,US,99.47,total postings,"IT Infrastructure, Operations & Support"
+2020-02-06,US,99.5,new postings,"IT Infrastructure, Operations & Support"
+2020-02-07,US,99.48,total postings,"IT Infrastructure, Operations & Support"
+2020-02-07,US,99.27,new postings,"IT Infrastructure, Operations & Support"
+2020-02-08,US,99.41,total postings,"IT Infrastructure, Operations & Support"
+2020-02-08,US,98.98,new postings,"IT Infrastructure, Operations & Support"
+2020-02-09,US,99.34,total postings,"IT Infrastructure, Operations & Support"
+2020-02-09,US,98.62,new postings,"IT Infrastructure, Operations & Support"
+2020-02-10,US,99.31,total postings,"IT Infrastructure, Operations & Support"
+2020-02-10,US,98.34,new postings,"IT Infrastructure, Operations & Support"
+2020-02-11,US,99.3,total postings,"IT Infrastructure, Operations & Support"
+2020-02-11,US,98.74,new postings,"IT Infrastructure, Operations & Support"
+2020-02-12,US,99.21,total postings,"IT Infrastructure, Operations & Support"
+2020-02-12,US,99.15,new postings,"IT Infrastructure, Operations & Support"
+2020-02-13,US,99.18,total postings,"IT Infrastructure, Operations & Support"
+2020-02-13,US,99.27,new postings,"IT Infrastructure, Operations & Support"
+2020-02-14,US,99.13,total postings,"IT Infrastructure, Operations & Support"
+2020-02-14,US,99.42,new postings,"IT Infrastructure, Operations & Support"
+2020-02-15,US,99.13,total postings,"IT Infrastructure, Operations & Support"
+2020-02-15,US,99.79,new postings,"IT Infrastructure, Operations & Support"
+2020-02-16,US,99.23,total postings,"IT Infrastructure, Operations & Support"
+2020-02-16,US,100.26,new postings,"IT Infrastructure, Operations & Support"
+2020-02-17,US,99.24,total postings,"IT Infrastructure, Operations & Support"
+2020-02-17,US,100.91,new postings,"IT Infrastructure, Operations & Support"
+2020-02-18,US,99.27,total postings,"IT Infrastructure, Operations & Support"
+2020-02-18,US,100.63,new postings,"IT Infrastructure, Operations & Support"
+2020-02-19,US,99.27,total postings,"IT Infrastructure, Operations & Support"
+2020-02-19,US,100.18,new postings,"IT Infrastructure, Operations & Support"
+2020-02-20,US,99.23,total postings,"IT Infrastructure, Operations & Support"
+2020-02-20,US,100.31,new postings,"IT Infrastructure, Operations & Support"
+2020-02-21,US,99.24,total postings,"IT Infrastructure, Operations & Support"
+2020-02-21,US,100.81,new postings,"IT Infrastructure, Operations & Support"
+2020-02-22,US,98.9,total postings,"IT Infrastructure, Operations & Support"
+2020-02-22,US,100.87,new postings,"IT Infrastructure, Operations & Support"
+2020-02-23,US,98.64,total postings,"IT Infrastructure, Operations & Support"
+2020-02-23,US,100.52,new postings,"IT Infrastructure, Operations & Support"
+2020-02-24,US,98.36,total postings,"IT Infrastructure, Operations & Support"
+2020-02-24,US,99.65,new postings,"IT Infrastructure, Operations & Support"
+2020-02-25,US,98.15,total postings,"IT Infrastructure, Operations & Support"
+2020-02-25,US,100.21,new postings,"IT Infrastructure, Operations & Support"
+2020-02-26,US,97.94,total postings,"IT Infrastructure, Operations & Support"
+2020-02-26,US,100.47,new postings,"IT Infrastructure, Operations & Support"
+2020-02-27,US,97.74,total postings,"IT Infrastructure, Operations & Support"
+2020-02-27,US,100.3,new postings,"IT Infrastructure, Operations & Support"
+2020-02-28,US,97.51,total postings,"IT Infrastructure, Operations & Support"
+2020-02-28,US,99.81,new postings,"IT Infrastructure, Operations & Support"
+2020-02-29,US,97.66,total postings,"IT Infrastructure, Operations & Support"
+2020-02-29,US,100.42,new postings,"IT Infrastructure, Operations & Support"
+2020-02-01,US,100,total postings,Software Development
+2020-02-01,US,100,new postings,Software Development
+2020-02-02,US,99.84,total postings,Software Development
+2020-02-02,US,100.5,new postings,Software Development
+2020-02-03,US,99.73,total postings,Software Development
+2020-02-03,US,101.1,new postings,Software Development
+2020-02-04,US,99.55,total postings,Software Development
+2020-02-04,US,100.93,new postings,Software Development
+2020-02-05,US,99.46,total postings,Software Development
+2020-02-05,US,101.17,new postings,Software Development
+2020-02-06,US,99.46,total postings,Software Development
+2020-02-06,US,101.72,new postings,Software Development
+2020-02-07,US,99.44,total postings,Software Development
+2020-02-07,US,102.53,new postings,Software Development
+2020-02-08,US,99.51,total postings,Software Development
+2020-02-08,US,103.23,new postings,Software Development
+2020-02-09,US,99.54,total postings,Software Development
+2020-02-09,US,103.42,new postings,Software Development
+2020-02-10,US,99.61,total postings,Software Development
+2020-02-10,US,103.91,new postings,Software Development
+2020-02-11,US,99.65,total postings,Software Development
+2020-02-11,US,104.2,new postings,Software Development
+2020-02-12,US,99.65,total postings,Software Development
+2020-02-12,US,104.78,new postings,Software Development
+2020-02-13,US,99.61,total postings,Software Development
+2020-02-13,US,104.94,new postings,Software Development
+2020-02-14,US,99.62,total postings,Software Development
+2020-02-14,US,104.66,new postings,Software Development
+2020-02-15,US,99.6,total postings,Software Development
+2020-02-15,US,104.52,new postings,Software Development
+2020-02-16,US,99.69,total postings,Software Development
+2020-02-16,US,105.24,new postings,Software Development
+2020-02-17,US,99.71,total postings,Software Development
+2020-02-17,US,105.78,new postings,Software Development
+2020-02-18,US,99.68,total postings,Software Development
+2020-02-18,US,105.87,new postings,Software Development
+2020-02-19,US,99.68,total postings,Software Development
+2020-02-19,US,105.56,new postings,Software Development
+2020-02-20,US,99.73,total postings,Software Development
+2020-02-20,US,105.41,new postings,Software Development
+2020-02-21,US,99.74,total postings,Software Development
+2020-02-21,US,105.94,new postings,Software Development
+2020-02-22,US,99.59,total postings,Software Development
+2020-02-22,US,106.07,new postings,Software Development
+2020-02-23,US,99.58,total postings,Software Development
+2020-02-23,US,105.82,new postings,Software Development
+2020-02-24,US,99.54,total postings,Software Development
+2020-02-24,US,105.49,new postings,Software Development
+2020-02-25,US,99.63,total postings,Software Development
+2020-02-25,US,106.57,new postings,Software Development
+2020-02-26,US,99.65,total postings,Software Development
+2020-02-26,US,107.29,new postings,Software Development
+2020-02-27,US,99.65,total postings,Software Development
+2020-02-27,US,108.07,new postings,Software Development
+2020-02-28,US,99.71,total postings,Software Development
+2020-02-28,US,108.37,new postings,Software Development
+2020-02-29,US,99.97,total postings,Software Development
+2020-02-29,US,109.34,new postings,Software Development

@@ -1,0 +1,48 @@
+{
+  "id": "metr-horizon-50",
+  "updatedAt": "2027-04-01T06:00:00Z",
+  "points": [
+    {
+      "date": "2026-03-15",
+      "value": 4.2,
+      "source": "https://metr.org/",
+      "method": "manual",
+      "recordedAt": "2026-03-17T06:00:00Z"
+    },
+    {
+      "date": "2026-06-10",
+      "value": 6.4,
+      "source": "https://metr.org/",
+      "method": "manual",
+      "recordedAt": "2026-06-12T06:00:00Z"
+    },
+    {
+      "date": "2026-09-05",
+      "value": 9.1,
+      "source": "https://metr.org/",
+      "method": "manual",
+      "recordedAt": "2026-09-07T06:00:00Z"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 14,
+      "source": "https://metr.org/",
+      "method": "manual",
+      "recordedAt": "2026-12-03T06:00:00Z"
+    },
+    {
+      "date": "2027-01-28",
+      "value": 19.5,
+      "source": "https://metr.org/",
+      "method": "manual",
+      "recordedAt": "2027-01-30T06:00:00Z"
+    },
+    {
+      "date": "2027-03-12",
+      "value": 29,
+      "source": "https://metr.org/",
+      "method": "manual",
+      "recordedAt": "2027-03-14T06:00:00Z"
+    }
+  ]
+}

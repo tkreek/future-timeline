@@ -1,0 +1,55 @@
+{
+  "id": "recent-grad-unemployment",
+  "updatedAt": "2027-04-01T06:00:00Z",
+  "points": [
+    {
+      "date": "2025-07-01",
+      "value": 5.3,
+      "source": "https://www.newyorkfed.org/research/college-labor-market",
+      "method": "fetch",
+      "recordedAt": "2025-09-14T06:00:00Z"
+    },
+    {
+      "date": "2025-10-01",
+      "value": 5.5,
+      "source": "https://www.newyorkfed.org/research/college-labor-market",
+      "method": "fetch",
+      "recordedAt": "2025-12-15T06:00:00Z"
+    },
+    {
+      "date": "2026-01-01",
+      "value": 5.6,
+      "source": "https://www.newyorkfed.org/research/college-labor-market",
+      "method": "fetch",
+      "recordedAt": "2026-03-17T06:00:00Z"
+    },
+    {
+      "date": "2026-04-01",
+      "value": 5.7,
+      "source": "https://www.newyorkfed.org/research/college-labor-market",
+      "method": "fetch",
+      "recordedAt": "2026-06-15T06:00:00Z"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 5.8,
+      "source": "https://www.newyorkfed.org/research/college-labor-market",
+      "method": "fetch",
+      "recordedAt": "2026-09-14T06:00:00Z"
+    },
+    {
+      "date": "2026-10-01",
+      "value": 5.8,
+      "source": "https://www.newyorkfed.org/research/college-labor-market",
+      "method": "fetch",
+      "recordedAt": "2026-12-15T06:00:00Z"
+    },
+    {
+      "date": "2027-01-01",
+      "value": 6,
+      "source": "https://www.newyorkfed.org/research/college-labor-market",
+      "method": "fetch",
+      "recordedAt": "2027-03-17T06:00:00Z"
+    }
+  ]
+}

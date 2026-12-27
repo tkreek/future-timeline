@@ -1,0 +1,27 @@
+---
+import Base from "../../layouts/Base.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { site } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { fmtDate } from "../../lib/format.ts";
+import { excerpt } from "../../lib/markdown.ts";
+const s = site();
+---
+<Base title="Daily briefs" section="briefs">
+  <header class="page-head">
+    <span class="kicker">Daily briefs</span>
+    <h1>What happened today, and what it means for the model</h1>
+    <p class="dek">Written by the daily run after it triages the news, records observations, and computes a provisional nowcast. Official numbers change only at the <a href={href("reviews/")}>weekly review</a>.</p>
+  </header>
+  {s.briefs.length ? (
+    <ul class="feed card" style="padding:4px 22px">
+      {s.briefs.map(b => (
+        <li>
+          <div class="meta"><time datetime={b.meta.date}>{fmtDate(b.meta.date)}</time>{b.meta.evidence.length > 0 && <span>· {b.meta.evidence.length} evidence items</span>}</div>
+          <h3><a href={href(`briefs/${b.slug}/`)}>{b.meta.headline}</a></h3>
+          <p class="muted">{excerpt(b.body, 220)}</p>
+        </li>
+      ))}
+    </ul>
+  ) : <EmptyState title="No briefs yet" body="The first daily brief is written by the first scheduled daily run." />}
+</Base>

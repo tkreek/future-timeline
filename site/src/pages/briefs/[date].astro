@@ -1,0 +1,41 @@
+---
+import Base from "../../layouts/Base.astro";
+import ProbSplit from "../../components/ProbSplit.astro";
+import EvidenceList from "../../components/EvidenceList.astro";
+import { site, type DocMeta, type BriefMeta } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { fmtDate } from "../../lib/format.ts";
+import { renderMarkdown } from "../../lib/markdown.ts";
+
+export function getStaticPaths() {
+  const all = site().briefs;
+  return all.map((b, i) => ({ params: { date: b.slug }, props: { b, newer: all[i - 1] ?? null, older: all[i + 1] ?? null } }));
+}
+const { b, newer, older } = Astro.props as { b: DocMeta<BriefMeta>; newer: DocMeta<BriefMeta> | null; older: DocMeta<BriefMeta> | null };
+const { html } = renderMarkdown(b.body, { fromRel: `data/briefs/daily/${b.slug}.md` });
+const ev = site().evidence.filter(e => b.meta.evidence.includes(e.id));
+---
+<Base title={`Brief ${fmtDate(b.meta.date)}: ${b.meta.headline}`} section="briefs">
+  <nav aria-label="Breadcrumb" class="muted" style="font-size:0.85rem;margin-bottom:10px"><a href={href("briefs/")}>Daily briefs</a> / {b.slug}</nav>
+  <header class="page-head">
+    <span class="kicker">Daily brief · {fmtDate(b.meta.date)}</span>
+    <h1>{b.meta.headline}</h1>
+  </header>
+  <div class="doc-layout">
+    <article class="prose"><Fragment set:html={html} /></article>
+    <aside style="display:grid;gap:16px;align-content:start">
+      {b.meta.scenarioNowcast && <div class="card"><h2 style="font-size:0.95rem">Scenario nowcast</h2><ProbSplit probs={b.meta.scenarioNowcast} label="Nowcast" /><p class="chart-note">Provisional, as of this brief.</p></div>}
+      <nav class="card" aria-label="Other briefs" style="font-size:0.9rem;display:grid;gap:6px">
+        {newer && <a href={href(`briefs/${newer.slug}/`)}>← Newer: {fmtDate(newer.meta.date)}</a>}
+        {older && <a href={href(`briefs/${older.slug}/`)}>Older: {fmtDate(older.meta.date)} →</a>}
+        <a href={href("briefs/")}>All briefs</a>
+      </nav>
+    </aside>
+  </div>
+  {ev.length > 0 && (
+    <section class="section">
+      <div class="section-head"><h2>Evidence cited</h2></div>
+      <div class="card" style="padding:8px 20px"><EvidenceList items={ev} /></div>
+    </section>
+  )}
+</Base>

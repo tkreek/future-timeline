@@ -1,0 +1,32 @@
+---
+/** A rendered repo markdown document with a table of contents. */
+import Base from "../layouts/Base.astro";
+import { renderMarkdown, slugify } from "../lib/markdown.ts";
+import { href } from "../lib/url.ts";
+import type { RepoDoc } from "../lib/data.ts";
+interface Props { doc: RepoDoc; kicker: string; crumbs: [string, string][] }
+const { doc, kicker, crumbs } = Astro.props;
+const { title, html } = renderMarkdown(doc.body, { fromRel: doc.rel });
+const plain = (t: string) => t.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*|__|`|\*/g, "").trim();
+let fence = false;
+const toc = doc.body.split("\n").filter(l => { if (/^```/.test(l)) fence = !fence; return !fence && /^##\s/.test(l); })
+  .map(l => plain(l.replace(/^##\s+/, ""))).map(t => ({ text: t, id: slugify(t) }));
+const display = (title ?? doc.title).replace(/^(Deep Dive|Research|Best Guess|Scenario):\s*/i, "");
+const label = (title ?? doc.title).match(/^(Deep Dive|Research|Best Guess|Scenario):/i)?.[1];
+---
+<Base title={display} section="deep-dives" description={doc.dek}>
+  <nav aria-label="Breadcrumb" class="muted" style="font-size:0.85rem;margin-bottom:10px">{crumbs.map(([u, t]) => <><a href={href(u)}>{t}</a> / </>)}{display.length > 50 ? display.slice(0, 48) + "…" : display}</nav>
+  <header class="page-head" style="max-width:760px">
+    <span class="kicker">{label ? `${kicker} · ${label}` : kicker}</span>
+    <h1>{display}</h1>
+  </header>
+  <div class="doc-layout">
+    <article class="prose"><Fragment set:html={html} /></article>
+    {toc.length > 2 && (
+      <nav class="toc" aria-label="On this page">
+        <div class="kicker">On this page</div>
+        <ol>{toc.map(t => <li><a href={`#${t.id}`}>{t.text}</a></li>)}</ol>
+      </nav>
+    )}
+  </div>
+</Base>

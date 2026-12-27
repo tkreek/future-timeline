@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Lab Research</title>
+  <link href="https://lab.example.org/" rel="alternate"/>
+  <updated>2026-12-26T12:00:00Z</updated>
+  <entry>
+    <title type="html">Scaling &lt;em&gt;agents&lt;/em&gt; to week-long tasks</title>
+    <link rel="replies" href="https://lab.example.org/research/agents#comments"/>
+    <link rel="alternate" type="text/html" href="/research/agents"/>
+    <id>tag:lab.example.org,2026:agents</id>
+    <published>2026-12-26T10:30:00Z</published>
+    <updated>2026-12-26T11:00:00Z</updated>
+    <summary type="html">&lt;p&gt;Time horizon doubled again.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Only updated date</title>
+    <link href="https://lab.example.org/research/updated-only"/>
+    <id>https://lab.example.org/research/updated-only</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <content type="text">Plain content body.</content>
+  </entry>
+</feed>

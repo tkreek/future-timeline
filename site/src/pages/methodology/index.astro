@@ -1,0 +1,39 @@
+---
+import Base from "../../layouts/Base.astro";
+import { readRepoFile } from "../../lib/data.ts";
+import { renderMarkdown, sections, slugify } from "../../lib/markdown.ts";
+import { href } from "../../lib/url.ts";
+
+const plan = readRepoFile("docs/PLAN.md") ?? "";
+const wanted = [/^2\.\s/, /^5\.\s/, /^6\.\s/];
+const secs = sections(plan).filter(s => wanted.some(r => r.test(s.heading))).map(s => {
+  const heading = s.heading.replace(/^\d+\.\s*/, "");
+  return { heading, id: slugify(heading), html: renderMarkdown(s.body, { fromRel: "docs/PLAN.md", keepTitle: true }).html };
+});
+const repo = process.env.REPO_URL;
+---
+<Base title="Methodology & credits" section="methodology">
+  <header class="page-head">
+    <span class="kicker">Methodology &amp; credits</span>
+    <h1>How the model works</h1>
+    <p class="dek">An explicit model (scenarios, indicators, questions) updated weekly with written reasoning, and scored against reality. Here is the machinery, the sources, and the work we borrow.</p>
+  </header>
+  <div class="doc-layout">
+    <article class="prose">
+      <h2 id="reading">How to read this site</h2>
+      <ul>
+        <li><strong>Official vs. provisional.</strong> Scenario probabilities and forecasts change officially once a week, at the <a href={href("reviews/")}>weekly review</a>. The daily run computes a <em>nowcast</em>, drawn dashed, which previews where the numbers are heading but isn't scored.</li>
+        <li><strong>Scenario bands.</strong> Each <a href={href("indicators/")}>indicator</a> has a 90% interval per scenario, interpolated from a baseline through dated checkpoints. A reading's distance from a band's centre is measured in σ, where σ = (high − low) / 3.29.</li>
+        <li><strong>Breakdown by scenario.</strong> Every <a href={href("forecasts/")}>question</a> carries P(yes | scenario) for each scenario. Its forecast is the probability-weighted mix, plus a capped judgmental adjustment in log-odds with a written rationale.</li>
+        <li><strong>Evidence.</strong> The <a href={href("evidence/")}>evidence log</a> records what we read and which targets it bears on. Evidence informs the weekly review; it never moves numbers directly.</li>
+        <li><strong>Scoring.</strong> The <a href={href("track-record/")}>track record</a> grades resolved questions with Brier scores, against a no-change baseline and prediction markets.</li>
+      </ul>
+      {secs.length ? secs.map(s => (<><h2 id={s.id}>{s.heading}</h2><Fragment set:html={s.html} /></>)) : <p class="muted">The full methodology lives in docs/PLAN.md.</p>}
+      {repo && <p>Everything here is open: <a href={repo} rel="noopener">source, data and full history on GitHub</a>.</p>}
+    </article>
+    <nav class="toc" aria-label="On this page">
+      <div class="kicker">On this page</div>
+      <ol><li><a href="#reading">How to read this site</a></li>{secs.map(s => <li><a href={`#${s.id}`}>{s.heading}</a></li>)}</ol>
+    </nav>
+  </div>
+</Base>

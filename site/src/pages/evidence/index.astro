@@ -1,0 +1,81 @@
+---
+import Base from "../../layouts/Base.astro";
+import EvidenceList from "../../components/EvidenceList.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { site, scenarioName } from "../../lib/data.ts";
+import { categoryLabel, CATEGORY_ORDER, fmtDate } from "../../lib/format.ts";
+
+const s = site();
+const items = s.evidence;
+const cats = CATEGORY_ORDER.filter(c => items.some(e => e.categories.includes(c as never)));
+const targets = [...new Set(items.flatMap(e => e.impacts.map(i => i.target)))].sort();
+const indName = new Map(s.indicators.map(i => [i.id, i.name]));
+const qTitle = new Map(s.questions.map(q => [q.id, q.title]));
+const tLabel = (t: string) => {
+  const [k, id] = t.split(":");
+  if (k === "question") return `${id}: ${(qTitle.get(id) ?? "").slice(0, 60)}`;
+  if (k === "indicator") return `Indicator: ${indName.get(id) ?? id}`;
+  return `Scenario: ${scenarioName(id)}`;
+};
+const groups = [["scenario", "Scenarios"], ["indicator", "Indicators"], ["question", "Questions"]] as const;
+---
+<Base title="Evidence log" section="evidence">
+  <header class="page-head">
+    <span class="kicker">Evidence log</span>
+    <h1>What we've read, and what it moved</h1>
+    <p class="dek">Every item the daily run judged relevant: date, source, a short summary, and impact tags saying which questions, indicators or scenarios it bears on, in which direction, and how strongly. Evidence informs the weekly review; it never moves a forecast on its own.</p>
+  </header>
+  {items.length ? (
+    <>
+      <div class="filters" role="search" aria-label="Filter evidence">
+        <label class="sr-only" for="ev-q">Search evidence</label>
+        <input class="input" type="search" id="ev-q" placeholder="Search titles, summaries, sources" />
+        <label class="sr-only" for="ev-cat">Category</label>
+        <select class="input" id="ev-cat">
+          <option value="">All categories</option>
+          {cats.map(c => <option value={c}>{categoryLabel(c)}</option>)}
+        </select>
+        <label class="sr-only" for="ev-target">Impact target</label>
+        <select class="input" id="ev-target" style="max-width:320px">
+          <option value="">Any target</option>
+          {groups.map(([k, label]) => {
+            const ts = targets.filter(t => t.startsWith(k + ":"));
+            return ts.length ? <optgroup label={label}>{ts.map(t => <option value={t}>{tLabel(t)}</option>)}</optgroup> : null;
+          })}
+        </select>
+        <span class="count" aria-live="polite" id="ev-count"></span>
+      </div>
+      <div class="card" style="padding:8px 20px" id="ev-feed">
+        <EvidenceList items={items} filterable />
+        <p id="ev-none" class="muted" hidden style="padding:20px 0;text-align:center">No evidence matches these filters.</p>
+      </div>
+      <p class="chart-note">{items.length} items from {fmtDate(items.at(-1)!.date)} to {fmtDate(items[0].date)}. ▲ raises, ▼ lowers the target; more arrows mean stronger evidence.</p>
+    </>
+  ) : <EmptyState title="No evidence yet" body="The daily run starts logging evidence (data/evidence/*.jsonl) once the pipeline is live." />}
+</Base>
+<script>
+  const q = document.getElementById("ev-q") as HTMLInputElement | null;
+  const cat = document.getElementById("ev-cat") as HTMLSelectElement | null;
+  const tgt = document.getElementById("ev-target") as HTMLSelectElement | null;
+  const count = document.getElementById("ev-count");
+  const none = document.getElementById("ev-none");
+  const items = [...document.querySelectorAll<HTMLLIElement>("#ev-feed .feed > li")];
+  // Allow deep links like /evidence/?target=question:Q001
+  const params = new URLSearchParams(location.search);
+  if (tgt && params.get("target")) tgt.value = params.get("target")!;
+  if (cat && params.get("category")) cat.value = params.get("category")!;
+  if (q && params.get("q")) q.value = params.get("q")!;
+  function apply() {
+    const text = (q?.value ?? "").trim().toLowerCase();
+    const c = cat?.value ?? "", t = tgt?.value ?? "";
+    let n = 0;
+    for (const li of items) {
+      const ok = (!c || (li.dataset.cats ?? "").split(" ").includes(c)) && (!t || (li.dataset.targets ?? "").split(" ").includes(t)) && (!text || (li.dataset.text ?? "").includes(text));
+      li.hidden = !ok; if (ok) n++;
+    }
+    if (count) count.textContent = `${n} of ${items.length} items`;
+    if (none) none.hidden = n > 0;
+  }
+  q?.addEventListener("input", apply); cat?.addEventListener("change", apply); tgt?.addEventListener("change", apply);
+  apply();
+</script>

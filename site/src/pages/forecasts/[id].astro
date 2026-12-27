@@ -1,0 +1,144 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chart from "../../components/Chart.astro";
+import ContribBar from "../../components/ContribBar.astro";
+import EvidenceList from "../../components/EvidenceList.astro";
+import IndicatorTile from "../../components/IndicatorTile.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import Delta from "../../components/Delta.astro";
+import { site, questionView, evidenceFor, currentScenarioProbs, indicatorView, type Question } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { pct, fmtDate, categoryLabel, STATUS_LABEL, PLATFORM_LABEL, daysBetween } from "../../lib/format.ts";
+
+export function getStaticPaths() {
+  return site().questions.map(q => ({ params: { id: q.id }, props: { q } }));
+}
+const { q } = Astro.props as { q: Question };
+const s = site();
+const v = questionView(q);
+const ev = evidenceFor(`question:${q.id}`);
+const cur = currentScenarioProbs();
+const lastHist = v.hist.filter(h => h.kind !== "resolution").at(-1);
+const probs = (s.forecastHistory.filter(f => f.questionId === q.id).at(-1)?.scenarioProbs) ?? cur.probs;
+const probsDate = lastHist?.date ?? cur.date;
+
+// market history, averaged per day across matched platforms
+const mh = s.marketHistory.filter(m => m.questionId === q.id);
+const byDay = new Map<string, number[]>();
+for (const m of [...mh, ...v.quotes]) { const d = m.fetchedAt.slice(0, 10); byDay.set(d, [...(byDay.get(d) ?? []), m.p]); }
+const market = [...byDay].map(([date, ps]) => ({ date, p: ps.reduce((a, b) => a + b, 0) / ps.length })).sort((a, b) => a.date.localeCompare(b.date));
+const platforms = [...new Set([...mh, ...v.quotes].map(m => m.platform))];
+const marketLabel = platforms.length === 1 ? PLATFORM_LABEL[platforms[0]] ?? platforms[0] : "Markets (avg.)";
+
+const chartData = {
+  points: v.hist.map(h => ({ date: h.date, p: h.p, kind: h.kind, reason: h.reason })),
+  market, marketLabel,
+  evidence: ev.map(e => {
+    const im = e.impacts.find(i => i.target === `question:${q.id}`)!;
+    return { date: e.date, title: e.title, direction: im.direction, strength: im.strength };
+  }),
+  resolutionDate: q.resolution.date, asOf: s.asOf, status: q.status, provisional: v.provisional,
+};
+const inds = q.indicators.map(id => s.indicators.find(i => i.id === id)).filter((x): x is NonNullable<typeof x> => !!x).map(indicatorView);
+const daysLeft = daysBetween(s.asOf, q.resolution.date);
+const changes = v.hist.filter(h => h.kind !== "weekly");
+---
+<Base title={`${q.id}: ${q.title}`} section="forecasts" description={q.title}>
+  <nav aria-label="Breadcrumb" class="muted" style="font-size:0.85rem;margin-bottom:10px"><a href={href("forecasts/")}>Forecasts</a> / {q.id}</nav>
+  <header class="page-head" style="max-width:900px">
+    <span class="kicker">{q.id} · {categoryLabel(q.category)}{q.legacyId ? ` · was ${q.legacyId}` : ""}</span>
+    <h1 style="font-size:clamp(1.5rem,1.1rem + 1.6vw,2.2rem)">{q.title}</h1>
+  </header>
+
+  <section class="grid grid-main" aria-label="Current forecast">
+    <div style="min-width:0">
+      <div class="card">
+        <div style="display:flex;gap:32px;flex-wrap:wrap;align-items:flex-end;margin-bottom:12px">
+          <div>
+            <div class="muted" style="font-size:0.85rem">{q.status === "open" ? "Chance of yes" : STATUS_LABEL[q.status]}</div>
+            <div class="hero-figure">{q.status === "open" ? pct(v.p) : q.status === "resolved_yes" ? "Yes" : q.status === "resolved_no" ? "No" : "–"}</div>
+          </div>
+          {q.status === "open" && (
+            <dl class="kv" style="font-size:0.88rem">
+              <dt>7 days</dt><dd><Delta d={v.d7} /> pts</dd>
+              <dt>30 days</dt><dd><Delta d={v.d30} /> pts</dd>
+              {v.marketP != null && <><dt>Markets</dt><dd class="num">{pct(v.marketP)}</dd></>}
+              {v.provisional != null && Math.abs(v.provisional - (v.p ?? 0)) >= 0.001 && <><dt>Nowcast</dt><dd class="num">{pct(v.provisional)} <span class="muted">(provisional)</span></dd></>}
+            </dl>
+          )}
+          {q.status !== "open" && lastHist && <p class="muted" style="margin:0">Final forecast before resolution: <strong>{pct(lastHist.p)}</strong></p>}
+        </div>
+        <Chart type="question-history" data={chartData} bare minHeight={260}
+          ariaLabel={`Step chart of the forecast probability for ${q.id} over time`}
+          table={{ columns: ["Date", "P(yes)", "Kind", "Reason"], numeric: [1], rows: v.hist.map(h => [h.date, pct(h.p, 1), h.kind, h.reason]) }}>
+          <ul slot="legend" class="legend">
+            <li><span class="sw-line" style="background:var(--ink)"></span>Our forecast</li>
+            {market.length > 0 && <li><span class="sw-line" style="background:var(--ink-3)"></span>{marketLabel}</li>}
+            {ev.length > 0 && <li><span aria-hidden="true" style="margin-right:6px">▲▼</span>Evidence (raises / lowers)</li>}
+            {q.status === "open" && <li><span class="sw-dash"></span>Today and resolution date</li>}
+          </ul>
+        </Chart>
+      </div>
+    </div>
+    <aside class="card" style="align-self:start">
+      <h2 style="font-size:1.05rem">Resolution</h2>
+      <p style="font-size:0.92rem">{q.resolution.criteria}</p>
+      <dl class="kv">
+        <dt>Source</dt><dd>{q.resolution.source}</dd>
+        <dt>Resolves by</dt><dd>{fmtDate(q.resolution.date)}{q.status === "open" && daysLeft >= 0 ? <span class="muted"> ({daysLeft} days)</span> : null}</dd>
+        <dt>Status</dt><dd><span class={`status status-${q.status}`}>{STATUS_LABEL[q.status]}</span>{q.resolvedOn ? <span class="muted"> on {fmtDate(q.resolvedOn)}</span> : null}</dd>
+        <dt>Created</dt><dd>{fmtDate(q.createdOn)}</dd>
+        {q.lockedOn && <><dt>Locked</dt><dd>{fmtDate(q.lockedOn)}</dd></>}
+      </dl>
+      {q.resolutionNote && <p style="font-size:0.88rem;margin-top:12px"><strong>Resolution note.</strong> {q.resolutionNote}</p>}
+      {q.notes && <p class="muted" style="font-size:0.85rem;margin-top:12px">{q.notes}</p>}
+    </aside>
+  </section>
+
+  <section class="section grid grid-2" aria-label="Breakdown and markets">
+    <div class="card">
+      <h2 style="font-size:1.1rem">Why this number: breakdown by scenario</h2>
+      <p class="muted" style="font-size:0.88rem">Each segment is P(scenario) × P(yes | scenario). Together they make the scenario-mix probability.</p>
+      <ContribBar q={q} probs={probs} probsDate={probsDate} />
+    </div>
+    <div class="card">
+      <h2 style="font-size:1.1rem">Market comparison</h2>
+      {v.quotes.length ? (
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Platform</th><th scope="col" class="n">Price</th><th scope="col">Match</th><th scope="col" class="n">Volume</th></tr></thead>
+            <tbody>
+              {v.quotes.map(m => {
+                const ref = q.markets.find(x => x.platform === m.platform && x.ref === m.ref);
+                return <tr><td><a href={m.url} rel="noopener">{PLATFORM_LABEL[m.platform]}</a></td><td class="n"><strong>{pct(m.p)}</strong></td><td class="muted">{ref?.comparability ?? "–"}</td><td class="n muted">{m.volume != null ? Math.round(m.volume).toLocaleString("en-US") : "–"}</td></tr>;
+              })}
+            </tbody>
+          </table>
+        </div>
+      ) : q.markets.length ? <p class="muted">Matched markets: {q.markets.map(m => PLATFORM_LABEL[m.platform]).join(", ")}. No prices fetched yet.</p>
+        : <p class="muted" style="font-size:0.9rem">No comparable prediction market. This question is scored against the no-change baseline only.</p>}
+      {v.quotes.length > 0 && <p class="chart-note">Fetched {fmtDate(s.markets.fetchedAt.slice(0, 10))}. "Match" is how closely the market's resolution criteria track ours.</p>}
+      {changes.length > 0 && (
+        <>
+          <h3 style="font-size:0.95rem;margin-top:20px">Forecast log</h3>
+          <ul class="feed">
+            {changes.map(h => <li style="padding:8px 0"><div class="meta"><time datetime={h.date}>{fmtDate(h.date)}</time><span>{h.kind}</span><strong style="color:var(--ink)" class="num">{pct(h.p, 1)}</strong></div><p style="font-size:0.88rem;margin:2px 0 0">{h.reason}</p></li>)}
+          </ul>
+        </>
+      )}
+    </div>
+  </section>
+
+  {inds.length > 0 && (
+    <section class="section">
+      <div class="section-head"><h2>Linked indicators</h2></div>
+      <div class="indicator-strip">{inds.map(iv => <IndicatorTile v={iv} fan />)}</div>
+    </section>
+  )}
+
+  <section class="section">
+    <div class="section-head"><h2>Evidence</h2><a href={href("evidence/")}>Full evidence log →</a></div>
+    {ev.length ? <div class="card" style="padding:8px 20px"><EvidenceList items={ev} highlight={`question:${q.id}`} /></div>
+      : <EmptyState title="No evidence tagged yet" body="Evidence items from the daily run that bear on this question will be listed here." />}
+  </section>
+</Base>

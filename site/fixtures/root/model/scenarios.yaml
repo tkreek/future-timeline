@@ -1,0 +1,19 @@
+scenarios:
+  - id: steady
+    name: Steady Compounding
+    summary: Rapid but continuous progress. Agents spread through knowledge work and
+      the economy absorbs it unevenly.
+    prior: 0.55
+    narrativePath: scenarios/steady-compounding.md
+  - id: acceleration
+    name: Acceleration
+    summary: AI meaningfully speeds up AI research. Capabilities jump above trend
+      and governments treat frontier AI as strategic.
+    prior: 0.2
+    narrativePath: scenarios/acceleration.md
+  - id: turbulence
+    name: Turbulence
+    summary: Revenue falls short of capex, triggering a financing correction.
+      Incidents and AI-blamed layoffs feed a backlash.
+    prior: 0.25
+    narrativePath: scenarios/turbulence.md

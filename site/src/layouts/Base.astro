@@ -1,0 +1,67 @@
+---
+import "../styles/global.css";
+import { href } from "../lib/url.ts";
+import { site, USING_FIXTURES } from "../lib/data.ts";
+import { fmtDate } from "../lib/format.ts";
+
+interface Props { title?: string; description?: string; section?: string }
+const { title, description = "A living, scored forecast of AI's impact on 2027: scenarios, indicators, and dated questions, updated weekly.", section } = Astro.props;
+const fullTitle = title ? `${title} · The 2027 Monitor` : "The 2027 Monitor · Future Timeline";
+const nav = [
+  ["forecasts", "Forecasts"], ["indicators", "Indicators"], ["scenarios", "Scenarios"], ["evidence", "Evidence"],
+  ["briefs", "Briefs"], ["deep-dives", "Deep dives"], ["track-record", "Track record"], ["methodology", "Methodology"],
+];
+const s = site();
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={href("favicon.svg")} type="image/svg+xml" />
+    <script is:inline>
+      try { const t = localStorage.getItem("ft-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    {USING_FIXTURES && <div class="fixture-banner" role="note">Preview build with <strong>fixture data</strong>. Numbers are fake.</div>}
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={href()} aria-label="The 2027 Monitor, home">
+          <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          The 2027 Monitor
+        </a>
+        <nav class="nav" aria-label="Main">
+          {nav.map(([p, label]) => <a href={href(`${p}/`)} aria-current={section === p ? "page" : undefined}>{label}</a>)}
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" data-theme-toggle>Theme</button>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <strong>Future Timeline</strong>: a living, scored forecast of AI's impact on 2027.<br />
+          Data as of {fmtDate(s.asOf)}. Forecasts are versioned in git and scored with Brier scores.
+        </div>
+        <div>
+          <a href={href("methodology/")}>Methodology &amp; credits</a> · <a href={href("track-record/")}>Track record</a> · <a href={href("reviews/")}>Weekly reviews</a>
+        </div>
+      </div>
+    </footer>
+    <div id="global-tip" class="tooltip" role="tooltip"></div>
+    <script>
+      import "../charts/global.ts";
+    </script>
+  </body>
+</html>

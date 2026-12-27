@@ -1,0 +1,48 @@
+---
+import type { Evidence } from "../lib/data.ts";
+import { scenarioName, site } from "../lib/data.ts";
+import { href } from "../lib/url.ts";
+import { fmtDate, categoryLabel } from "../lib/format.ts";
+interface Props { items: Evidence[]; filterable?: boolean; highlight?: string }
+const { items, filterable = false, highlight } = Astro.props;
+const indName = new Map(site().indicators.map(i => [i.id, i.name]));
+function targetLink(t: string) {
+  const [kind, id] = t.split(":");
+  if (kind === "question") return { url: href(`forecasts/${id}/`), label: id };
+  if (kind === "indicator") return { url: href(`indicators/${id}/`), label: indName.get(id) ?? id };
+  return { url: href(`scenarios/${id}/`), label: scenarioName(id) };
+}
+const strength = ["", "weak", "moderate", "strong"];
+---
+<ul class="feed">
+  {items.map(e => (
+    <li data-cats={e.categories.join(" ")} data-targets={e.impacts.map(i => i.target).join(" ")}
+        data-text={filterable ? `${e.title} ${e.summary} ${e.source}`.toLowerCase() : undefined}>
+      <div class="meta">
+        <time datetime={e.date}>{fmtDate(e.date)}</time>
+        <span>{e.source}</span>
+        {e.categories.map(c => <span>· {categoryLabel(c)}</span>)}
+      </div>
+      <h3><a href={e.url} rel="noopener">{e.title}</a></h3>
+      <p>{e.summary}</p>
+      {e.impacts.length > 0 && (
+        <div class="impacts" aria-label="Impact tags">
+          {e.impacts.map(im => {
+            const t = targetLink(im.target);
+            const dir = im.direction > 0 ? "▲" : "▼";
+            const tip = `${t.label};;${im.direction > 0 ? "Raises" : "Lowers"}|${strength[im.strength]} evidence;;${im.rationale}|`;
+            return (
+              <a class="impact" href={t.url} data-tip={tip} style={highlight === im.target ? "border-color:var(--ink)" : undefined}
+                 aria-label={`${im.direction > 0 ? "Raises" : "Lowers"} ${t.label}, ${strength[im.strength]}: ${im.rationale}`}>
+                <span class="arrow" aria-hidden="true">{dir}{im.strength > 1 ? dir.repeat(im.strength - 1) : ""}</span>{t.label}
+              </a>
+            );
+          })}
+        </div>
+      )}
+      {e.observation && (
+        <p class="muted" style="font-size:0.8rem;margin-top:6px">Observation recorded: <a href={href(`indicators/${e.observation.indicatorId}/`)}>{indName.get(e.observation.indicatorId) ?? e.observation.indicatorId}</a> = {e.observation.value} ({fmtDate(e.observation.date)})</p>
+      )}
+    </li>
+  ))}
+</ul>

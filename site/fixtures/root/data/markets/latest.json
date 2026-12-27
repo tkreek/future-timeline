@@ -1,0 +1,68 @@
+{
+  "fetchedAt": "2027-04-01T09:00:00Z",
+  "quotes": [
+    {
+      "questionId": "Q001",
+      "platform": "manifold",
+      "ref": "metr-40h-2027",
+      "url": "https://manifold.example.com/metr-40h-2027",
+      "p": 0.457,
+      "fetchedAt": "2027-04-01T09:00:00Z",
+      "volume": 31487
+    },
+    {
+      "questionId": "Q003",
+      "platform": "polymarket",
+      "ref": "nasdaq-bear-2027",
+      "url": "https://polymarket.example.com/nasdaq-bear-2027",
+      "p": 0.259,
+      "fetchedAt": "2027-04-01T09:00:00Z",
+      "volume": 50797
+    },
+    {
+      "questionId": "Q004",
+      "platform": "polymarket",
+      "ref": "openai-anthropic-ipo-2027",
+      "url": "https://polymarket.example.com/openai-anthropic-ipo-2027",
+      "p": 0.462,
+      "fetchedAt": "2027-04-01T09:00:00Z",
+      "volume": 108545
+    },
+    {
+      "questionId": "Q004",
+      "platform": "kalshi",
+      "ref": "KXAIIPO-27",
+      "url": "https://kalshi.example.com/KXAIIPO-27",
+      "p": 0.392,
+      "fetchedAt": "2027-04-01T09:00:00Z",
+      "volume": 31509
+    },
+    {
+      "questionId": "Q005",
+      "platform": "kalshi",
+      "ref": "KXAIPREEMPT-27",
+      "url": "https://kalshi.example.com/KXAIPREEMPT-27",
+      "p": 0.083,
+      "fetchedAt": "2027-04-01T09:00:00Z",
+      "volume": 52784
+    },
+    {
+      "questionId": "Q008",
+      "platform": "kalshi",
+      "ref": "KXU3-27-5",
+      "url": "https://kalshi.example.com/KXU3-27-5",
+      "p": 0.144,
+      "fetchedAt": "2027-04-01T09:00:00Z",
+      "volume": 102174
+    },
+    {
+      "questionId": "Q012",
+      "platform": "metaculus",
+      "ref": "31234",
+      "url": "https://metaculus.example.com/31234",
+      "p": 0.444,
+      "fetchedAt": "2027-04-01T09:00:00Z",
+      "volume": 58211
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+---
+/** Server-rendered sparkline (no JS). Hover/focus shows first and last values via [data-tip]. */
+interface Props {
+  points: { date: string; value: number }[]; width?: number; height?: number; step?: boolean;
+  domain?: [number, number]; label: string; format?: (v: number) => string; baseline?: number;
+}
+const { points, width = 120, height = 28, step = false, domain, label, format = (v: number) => String(v), baseline } = Astro.props;
+const pad = 3;
+let path = "", end: [number, number] | null = null, baseY: number | null = null;
+if (points.length) {
+  const ts = points.map(p => Date.parse(p.date));
+  const t0 = Math.min(...ts), t1 = Math.max(...ts);
+  const vs = points.map(p => p.value);
+  const [lo, hi] = domain ?? [Math.min(...vs), Math.max(...vs)];
+  const span = hi - lo || Math.abs(hi) || 1;
+  const X = (t: number) => pad + (t1 === t0 ? (width - 2 * pad) : ((t - t0) / (t1 - t0)) * (width - 2 * pad));
+  const Y = (v: number) => height - pad - ((v - (hi === lo ? lo - span / 2 : lo)) / (hi === lo ? span : span)) * (height - 2 * pad);
+  path = points.map((p, i) => {
+    const x = X(ts[i]).toFixed(1), y = Y(p.value).toFixed(1);
+    if (i === 0) return `M${x},${y}`;
+    return step ? `H${x}V${y}` : `L${x},${y}`;
+  }).join("");
+  if (points.length === 1) path += `H${(width - pad).toFixed(1)}`;
+  end = [points.length === 1 ? width - pad : X(ts[ts.length - 1]), Y(vs[vs.length - 1])];
+  if (baseline != null && baseline >= lo && baseline <= hi) baseY = Y(baseline);
+}
+const first = points[0], last = points.at(-1);
+const tip = first && last ? `${label};;${format(last.value)}|${last.date}${points.length > 1 ? `;;${format(first.value)}|${first.date}` : ""}` : undefined;
+---
+<svg class="spark" width={width} height={height} viewBox={`0 0 ${width} ${height}`} role="img"
+  aria-label={last ? `${label}: ${format(last.value)} as of ${last.date}` : `${label}: no data`} data-tip={tip} tabindex={tip ? 0 : undefined}>
+  {baseY != null && <line class="sp-base" x1={pad} x2={width - pad} y1={baseY} y2={baseY} />}
+  {path ? <path class="sp-line" d={path} /> : <text class="sp-empty" x={pad} y={height / 2 + 3}>no data</text>}
+  {end && <circle class="sp-end" cx={end[0]} cy={end[1]} r="2.75" />}
+</svg>

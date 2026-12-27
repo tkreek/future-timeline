@@ -1,0 +1,71 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chart from "../../components/Chart.astro";
+import Delta from "../../components/Delta.astro";
+import { site, SIDS, currentScenarioProbs, allIndicatorViews, scenarioName, scenarioShort } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { pct, fmtDate, fmtValue } from "../../lib/format.ts";
+import { readmeNote } from "../../lib/scenario-doc.ts";
+
+const s = site();
+const cur = currentScenarioProbs();
+const prior = Object.fromEntries(s.scenarios.map(x => [x.id, x.prior]));
+const names = Object.fromEntries(s.scenarios.map(x => [x.id, x.name]));
+const chartData = {
+  rows: s.history.map(h => ({ date: h.date, kind: h.kind, note: h.note, ...h.probs })),
+  nowcast: s.nowcast && s.history.length && s.nowcast.date > s.history.at(-1)!.date ? { date: s.nowcast.date, ...s.nowcast.provisional } : null,
+  names, short: Object.fromEntries(SIDS.map(id => [id, scenarioShort(id)])),
+};
+const inds = allIndicatorViews();
+const note = readmeNote();
+---
+<Base title="Scenarios" section="scenarios">
+  <header class="page-head">
+    <span class="kicker">Scenarios</span>
+    <h1>Three stories for 2027</h1>
+    <p class="dek">Each scenario is internally consistent: a lens, not a prediction. Their probabilities update every week from indicator readings, using a tempered Bayesian rule with a 3% floor and a 10-point weekly cap.</p>
+  </header>
+  <div class="grid grid-3">
+    {s.scenarios.map(sc => (
+      <a class={`card card-link s-${sc.id}`} href={href(`scenarios/${sc.id}/`)} style="border-top:3px solid var(--sc)">
+        <h3>{sc.name}</h3>
+        <div style="display:flex;align-items:baseline;gap:12px">
+          <span style="font-size:2.4rem;font-weight:700;letter-spacing:-0.02em">{pct(cur.probs[sc.id])}</span>
+          <span class="muted" style="font-size:0.85rem"><Delta d={cur.probs[sc.id] - prior[sc.id]} /> pts since lock (prior {pct(prior[sc.id])})</span>
+        </div>
+        <p style="font-size:0.92rem;margin-top:8px">{sc.summary}</p>
+      </a>
+    ))}
+  </div>
+
+  <section class="section">
+    <Chart type="scenario-history" data={chartData} title="Probability over time" subtitle="Official weekly numbers; the dashed tail is the provisional daily nowcast." ariaLabel="Line chart of scenario probabilities over time"
+      table={{ columns: ["Date", "Kind", ...SIDS.map(id => scenarioName(id)), "Note"], numeric: [2, 3, 4], rows: chartData.rows.map(r => [r.date, r.kind, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1), r.note]) }}>
+      <ul slot="legend" class="legend">{SIDS.map(id => <li class={`s-${id}`}><span class="sw-line"></span>{scenarioName(id)}</li>)}{chartData.nowcast && <li><span class="sw-dash"></span>Provisional nowcast</li>}</ul>
+    </Chart>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Signpost board</h2><a href={href("indicators/")}>All indicators →</a></div>
+    <p class="muted" style="max-width:760px">Which scenario's predicted path each indicator's latest reading sits closest to.</p>
+    {inds.some(v => v.closest) ? (
+      <div class="grid grid-3">
+        {SIDS.map(id => {
+          const list = inds.filter(v => v.closest === id);
+          return (
+            <div class={`card s-${id}`}>
+              <h3><span class="sw" aria-hidden="true"></span>Pointing to {scenarioName(id)} <span class="muted" style="font-weight:400">({list.length})</span></h3>
+              {list.length ? (
+                <ul style="list-style:none;padding:0;margin:0;font-size:0.9rem">
+                  {list.map(v => <li style="padding:6px 0;border-top:1px solid var(--grid);display:flex;justify-content:space-between;gap:10px"><a href={href(`indicators/${v.ind.id}/`)}>{v.ind.name}</a><span class="num muted" style="white-space:nowrap">{v.latest ? fmtValue(v.latest.value, v.ind.unit) : ""}</span></li>)}
+                </ul>
+              ) : <p class="muted" style="font-size:0.88rem">No indicators currently closest.</p>}
+            </div>
+          );
+        })}
+      </div>
+    ) : <div class="empty"><strong>No indicator readings yet</strong><p>Signposts light up as observations arrive.</p></div>}
+  </section>
+  {note && <section class="section prose"><h2>How the scenarios relate</h2><Fragment set:html={note} /></section>}
+  <p class="chart-note" style="margin-top:24px">Last official update: {fmtDate(cur.date)}.</p>
+</Base>

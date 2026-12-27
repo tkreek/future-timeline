@@ -1,0 +1,9 @@
+---
+import { pts } from "../lib/format.ts";
+interface Props { d: number | null | undefined; unit?: string; threshold?: number }
+const { d, unit = "", threshold = 0.0005 } = Astro.props;
+const cls = d == null || Math.abs(d) < threshold ? "delta-flat" : d > 0 ? "delta-up" : "delta-down";
+const arrow = d == null || Math.abs(d) < threshold ? "" : d > 0 ? "▲ " : "▼ ";
+const label = d == null ? "no change data" : `${d > 0 ? "up" : d < 0 ? "down" : "unchanged"} ${Math.abs(d * 100).toFixed(1)} points`;
+---
+<span class={`num ${cls}`} aria-label={label}>{d == null ? "–" : <>{arrow && <span aria-hidden="true" style="font-size:0.7em">{arrow}</span>}{pts(d)}{unit}</>}</span>

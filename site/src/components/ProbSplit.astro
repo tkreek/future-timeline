@@ -1,0 +1,13 @@
+---
+/** Thin segmented bar of a scenario distribution, with values in the legend. */
+import { SIDS, scenarioName, type ScenarioProbs } from "../lib/data.ts";
+import { pct } from "../lib/format.ts";
+interface Props { probs: ScenarioProbs; label?: string }
+const { probs, label = "Scenario mix" } = Astro.props;
+---
+<div>
+  <div class="segbar thin" role="img" aria-label={`${label}: ${SIDS.map(s => `${scenarioName(s)} ${pct(probs[s])}`).join(", ")}`}>
+    {SIDS.map(s => <span class={`seg s-${s}`} style={`width:${probs[s] * 100}%`} data-tip={`${label};;${pct(probs[s], 1)}|${scenarioName(s)}`}></span>)}
+  </div>
+  <ul class="legend" style="margin-top:6px">{SIDS.map(s => <li class={`s-${s}`}><span class="sw"></span>{scenarioName(s)} <strong style="color:var(--ink);margin-left:4px" class="num">{pct(probs[s])}</strong></li>)}</ul>
+</div>

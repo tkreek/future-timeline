@@ -1,0 +1,21 @@
+---
+import type { IndicatorView } from "../lib/data.ts";
+import { href } from "../lib/url.ts";
+import { fmtValue, fmtPeriod, unitSuffix } from "../lib/format.ts";
+import Sparkline from "./Sparkline.astro";
+import MiniFan from "./MiniFan.astro";
+import ScenarioBadge from "./ScenarioBadge.astro";
+interface Props { v: IndicatorView; fan?: boolean }
+const { v, fan = false } = Astro.props;
+---
+<a class="card card-link ind-tile" href={href(`indicators/${v.ind.id}/`)}>
+  <div class="name">{v.ind.name}</div>
+  <div><span class="latest">{v.latest ? fmtValue(v.latest.value, v.ind.unit) : "–"}</span> <span class="unit">{unitSuffix(v.ind.unit)}</span></div>
+  {fan
+    ? <MiniFan ind={v.ind} points={v.points} label={`${v.ind.name}: scenario bands with observations`} />
+    : <Sparkline points={v.points.slice(-16)} width={180} height={30} label={v.ind.name} format={(x) => fmtValue(x, v.ind.unit)} />}
+  <div class="foot">
+    <span>{v.latest ? fmtPeriod(v.latest.date, v.ind.frequency) : "No data yet"}</span>
+    {v.closest ? <ScenarioBadge id={v.closest} prefix="Near " /> : null}
+  </div>
+</a>

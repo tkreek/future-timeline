@@ -1,0 +1,223 @@
+{
+  "id": "labor-share",
+  "updatedAt": "2026-12-27T04:50:25.514Z",
+  "points": [
+    {
+      "date": "2019-01-01",
+      "value": 101.342,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-04-01",
+      "value": 100.152,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-07-01",
+      "value": 98.947,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-10-01",
+      "value": 99.588,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-01-01",
+      "value": 102.159,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-04-01",
+      "value": 104.195,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-07-01",
+      "value": 100.005,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-10-01",
+      "value": 102.798,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-01",
+      "value": 100.507,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-04-01",
+      "value": 100.303,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-07-01",
+      "value": 100.747,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-01",
+      "value": 99.455,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-01",
+      "value": 99.159,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-04-01",
+      "value": 97.476,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-01",
+      "value": 98.149,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-01",
+      "value": 96.94,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-01",
+      "value": 96.618,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-01",
+      "value": 96.933,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-01",
+      "value": 96.566,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-01",
+      "value": 96.307,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-01-01",
+      "value": 96.693,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 96.347,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 96.42,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 96.35,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 96.861,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-04-01",
+      "value": 96.113,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-07-01",
+      "value": 95.254,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-10-01",
+      "value": 95.643,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-01-01",
+      "value": 95.518,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-04-01",
+      "value": 94.126,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 93.279,
+      "source": "https://fred.stlouisfed.org/series/PRS85006173",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    }
+  ]
+}

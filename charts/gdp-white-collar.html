@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where would GDP show white-collar automation gains?</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-1: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e6e6e6;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --neutral: #b4b4b4;
+  --tip-bg: #191919;
+  --tip-fg: #efefef;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2e2e2e;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --neutral: #5c5c5c;
+    --tip-bg: #efefef; --tip-fg: #191919;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2e2e2e;
+  --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --neutral: #5c5c5c;
+  --tip-bg: #efefef; --tip-fg: #191919;
+}
+html, body { margin: 0; }
+.viz-root { background: var(--surface-1); color: var(--text-primary); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 20px 24px; max-width: 820px; position: relative; }
+h1 { font-size: 17px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); margin: 0 0 14px; font-size: 13px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 10px; font-size: 13px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+svg text { fill: var(--text-primary); font-size: 12.5px; }
+svg .muted { fill: var(--text-secondary); }
+.bar { cursor: default; }
+.row:hover .bar { filter: brightness(1.08); }
+.row:hover .lbl { font-weight: 600; }
+.tip { position: absolute; pointer-events: none; background: var(--tip-bg); color: var(--tip-fg); padding: 8px 10px; border-radius: 6px; font-size: 12.5px; max-width: 280px; opacity: 0; transition: opacity .1s; }
+.tip b { display: block; margin-bottom: 2px; }
+.foot { color: var(--text-secondary); font-size: 12px; margin-top: 8px; }
+button { font: inherit; font-size: 12.5px; background: none; border: 1px solid var(--grid); color: var(--text-primary); border-radius: 6px; padding: 4px 10px; cursor: pointer; margin-top: 10px; }
+table { border-collapse: collapse; margin-top: 10px; font-size: 12.5px; width: 100%; }
+th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--grid); }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <h1>Where GDP would show white-collar automation gains</h1>
+  <p class="sub">US sectors by approximate share of GDP (value added, mid-2020s), grouped by how GDP would record agents replacing screen-based work</p>
+  <div class="legend" id="legend"></div>
+  <svg id="chart" role="img" aria-label="Horizontal bar chart of US sectors by share of GDP, colored by how GDP records AI gains"></svg>
+  <div class="tip" id="tip"></div>
+  <div class="foot">Shares are rounded approximations; grouping is a judgment call from the Future Timeline brainstorm. Hover a bar for the reasoning.</div>
+  <button id="toggle" aria-expanded="false">Show table</button>
+  <div id="tableWrap" hidden></div>
+</div>
+<script>
+const groups = {
+  clear:  { name: "Shows clearly in GDP", color: "var(--series-1)" },
+  profit: { name: "Shows mostly as profits", color: "var(--series-2)" },
+  hidden: { name: "Hidden, or counted as a decline", color: "var(--series-3)" },
+  low:    { name: "Little white-collar exposure", color: "var(--neutral)" },
+};
+const data = [
+  ["Real estate", 12.5, "low", "Mostly imputed rent. Brokerage and property management are only a small exposed slice."],
+  ["Government", 11, "hidden", "Output is measured by what government pays its workers, so replacing clerks with agents lowers measured GDP."],
+  ["Wholesale + retail trade", 12, "profit", "Procurement, merchandising, and support costs fall. Shows up as margins."],
+  ["Manufacturing", 10, "clear", "Engineering, design, and back-office overhead shrink. Physical output is measured well, so lower costs show up as real output."],
+  ["Professional & technical services", 8, "clear", "Legal, accounting, consulting, engineering, R&D. High exposure, demand responds to price, exportable. Likely #1 for visible gains."],
+  ["Health care", 8, "hidden", "A quarter or more of spending is admin (billing, coding, prior auth). Cutting it lowers spending, and spending is GDP."],
+  ["Finance & insurance", 7.5, "profit", "Underwriting, claims, compliance, operations. Finance output is measured strangely, so gains surface as profits."],
+  ["Information / software", 5.5, "clear", "Software volume explodes. Partly undercounted because in-house software is measured at cost."],
+  ["Construction", 4.5, "low", "Physical work. Becomes a bottleneck sector."],
+  ["Transport & warehousing", 3, "low", "Physical work. Robotics matters more than computer-use agents here."],
+  ["Accommodation & food", 3, "low", "In-person service work."],
+  ["Admin & support services", 3, "hidden", "Call centers, staffing, outsourced back offices. The sector shrinks as agents absorb the work."],
+  ["Management of companies", 2, "profit", "Corporate headquarters functions get leaner."],
+  ["Private education", 1, "hidden", "Tutoring and admin gains are largely invisible in GDP."],
+].map(([name, share, g, note]) => ({ name, share, g, note }));
+const order = ["clear", "profit", "hidden", "low"];
+data.sort((a, b) => order.indexOf(a.g) - order.indexOf(b.g) || b.share - a.share);
+
+document.getElementById("legend").innerHTML = order.map(k =>
+  `<span><i class="sw" style="background:${groups[k].color}"></i>${groups[k].name}</span>`).join("");
+
+const svg = document.getElementById("chart");
+const W = 770, labelW = 220, rowH = 26, barH = 16, padT = 6, valW = 46;
+const H = padT + data.length * rowH + 24;
+svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+svg.setAttribute("width", "100%");
+const max = 14, plotW = W - labelW - valW;
+const x = v => labelW + (v / max) * plotW;
+const NS = "http://www.w3.org/2000/svg";
+const el = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+
+for (let v = 0; v <= max; v += 2) {
+  svg.appendChild(el("line", { x1: x(v), x2: x(v), y1: padT, y2: H - 20, stroke: "var(--grid)", "stroke-width": 1 }));
+  const t = el("text", { x: x(v), y: H - 6, "text-anchor": "middle", class: "muted" }); t.textContent = v + "%"; svg.appendChild(t);
+}
+const tip = document.getElementById("tip"), root = document.querySelector(".viz-root");
+data.forEach((d, i) => {
+  const y = padT + i * rowH;
+  const g = el("g", { class: "row" });
+  g.appendChild(el("rect", { x: 0, y, width: W, height: rowH, fill: "transparent" }));
+  const lbl = el("text", { x: labelW - 10, y: y + rowH / 2 + 4, "text-anchor": "end", class: "lbl" }); lbl.textContent = d.name; g.appendChild(lbl);
+  const w = x(d.share) - labelW, by = y + (rowH - barH) / 2, r = 4;
+  g.appendChild(el("path", { class: "bar", fill: groups[d.g].color,
+    d: `M${labelW},${by} H${labelW + w - r} Q${labelW + w},${by} ${labelW + w},${by + r} V${by + barH - r} Q${labelW + w},${by + barH} ${labelW + w - r},${by + barH} H${labelW} Z` }));
+  const val = el("text", { x: labelW + w + 6, y: y + rowH / 2 + 4 }); val.textContent = "≈" + d.share + "%"; g.appendChild(val);
+  g.addEventListener("mousemove", e => {
+    tip.innerHTML = `<b>${d.name} · ≈${d.share}% of GDP</b>${groups[d.g].name}<br>${d.note}`;
+    const rb = root.getBoundingClientRect();
+    let left = e.clientX - rb.left + 14; if (left > rb.width - 290) left = e.clientX - rb.left - 294;
+    tip.style.left = left + "px"; tip.style.top = (e.clientY - rb.top + 12) + "px"; tip.style.opacity = 1;
+  });
+  g.addEventListener("mouseleave", () => tip.style.opacity = 0);
+  svg.appendChild(g);
+});
+
+const wrap = document.getElementById("tableWrap"), btn = document.getElementById("toggle");
+wrap.innerHTML = `<table><thead><tr><th>Sector</th><th>How GDP records it</th><th style="text-align:right">≈ Share of GDP</th><th>Why</th></tr></thead><tbody>${
+  data.map(d => `<tr><td>${d.name}</td><td>${groups[d.g].name}</td><td class="num">${d.share}%</td><td>${d.note}</td></tr>`).join("")}</tbody></table>`;
+btn.onclick = () => { const open = wrap.hidden; wrap.hidden = !open; btn.textContent = open ? "Hide table" : "Show table"; btn.setAttribute("aria-expanded", open); };
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+---
+import Base from "../layouts/Base.astro";
+import { href } from "../lib/url.ts";
+---
+<Base title="Not found">
+  <header class="page-head">
+    <span class="kicker">404</span>
+    <h1>This page isn't in any scenario</h1>
+    <p class="dek">Try the <a href={href()}>monitor</a>, the <a href={href("forecasts/")}>forecast board</a>, or the <a href={href("indicators/")}>indicators</a>.</p>
+  </header>
+</Base>

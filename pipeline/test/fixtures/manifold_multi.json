@@ -1,0 +1,60 @@
+{
+  "id": "2qy2A6LtS0",
+  "createdTime": 1742420408637,
+  "closeTime": 1830401940000,
+  "question": "How many top-50 US metros will Waymo serve at EOY 2027?",
+  "slug": "waymo-service-in-how-many-top50-us",
+  "url": "https://manifold.markets/JoshYou/waymo-service-in-how-many-top50-us",
+  "totalLiquidity": 1000,
+  "outcomeType": "MULTIPLE_CHOICE",
+  "mechanism": "cpmm-multi-1",
+  "volume": 3079.9831608988743,
+  "volume24Hours": 0,
+  "isResolved": false,
+  "uniqueBettorCount": 10,
+  "lastUpdatedTime": 1790348906522,
+  "lastBetTime": 1790348906522,
+  "lastCommentTime": 1775951313583,
+  "token": "MANA",
+  "shouldAnswersSumToOne": true,
+  "addAnswersMode": "DISABLED",
+  "answers": [
+    {
+      "id": "90uClNthlC",
+      "text": "<10",
+      "probability": 0.038194535213908365,
+      "index": 0
+    },
+    {
+      "id": "ORRp2uzUCt",
+      "text": "10-19",
+      "probability": 0.11020954648315114,
+      "index": 1
+    },
+    {
+      "id": "SNtIOQtPlR",
+      "text": "20-29",
+      "probability": 0.5936526412164072,
+      "index": 2
+    },
+    {
+      "id": "yA9qcs9hOP",
+      "text": "30-39",
+      "probability": 0.21943253732125334,
+      "index": 3
+    },
+    {
+      "id": "UP5CnSdQtq",
+      "text": "40+",
+      "probability": 0.038510739765280105,
+      "index": 4
+    }
+  ],
+  "groupSlugs": [
+    "waymo",
+    "ai",
+    "selfdriving-vehicles",
+    "tesla",
+    "google-ef2cf716540e"
+  ]
+}

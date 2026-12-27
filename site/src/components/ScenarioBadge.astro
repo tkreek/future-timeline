@@ -1,0 +1,6 @@
+---
+import { scenarioName, scenarioShort } from "../lib/data.ts";
+interface Props { id: string | null | undefined; prefix?: string; full?: boolean }
+const { id, prefix = "", full = false } = Astro.props;
+---
+{id ? <span class={`badge s-${id}`} title={`Closest to ${scenarioName(id)}`}><span class="sw" aria-hidden="true"></span>{prefix}{full ? scenarioName(id) : scenarioShort(id)}</span> : <span class="badge">No data</span>}

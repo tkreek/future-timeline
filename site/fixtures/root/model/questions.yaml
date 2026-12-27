@@ -1,0 +1,309 @@
+questions:
+  - id: Q001
+    title: Will a public model reach a METR 50% time horizon of 40 hours or more by
+      the end of 2027?
+    category: capabilities
+    resolution:
+      criteria: METR publishes a 50%-reliability time horizon of at least 40 hours for
+        a publicly available model.
+      source: METR
+      date: 2027-12-31
+    pGivenScenario:
+      steady: 0.4
+      acceleration: 0.88
+      turbulence: 0.25
+    adjustment: 0.15
+    indicators:
+      - metr-horizon-50
+    markets:
+      - platform: manifold
+        ref: metr-40h-2027
+        url: https://manifold.example.com/metr-40h-2027
+        comparability: close
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P01
+  - id: Q002
+    title: Will combined Big 4 hyperscaler capex in 2027 exceed 2026?
+    category: economy
+    resolution:
+      criteria: Sum of 2027 capital expenditures of Microsoft, Alphabet, Amazon and
+        Meta per 10-K filings exceeds the 2026 sum.
+      source: Company 10-K filings
+      date: 2027-12-31
+    pGivenScenario:
+      steady: 0.93
+      acceleration: 0.97
+      turbulence: 0.55
+    adjustment: 0
+    indicators:
+      - hyperscaler-capex
+    markets: []
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P02
+  - id: Q003
+    title: Will the Nasdaq-100 fall 20% or more from a peak at some point in 2027?
+    category: economy
+    resolution:
+      criteria: Any 2027 close at least 20% below the highest prior close in the
+        trailing 12 months.
+      source: Nasdaq closing prices
+      date: 2027-12-31
+    pGivenScenario:
+      steady: 0.14
+      acceleration: 0.22
+      turbulence: 0.68
+    adjustment: 0
+    indicators:
+      - nasdaq-100
+    markets:
+      - platform: polymarket
+        ref: nasdaq-bear-2027
+        url: https://polymarket.example.com/nasdaq-bear-2027
+        comparability: loose
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P03
+  - id: Q004
+    title: Will OpenAI or Anthropic publicly file for an IPO in 2027?
+    category: economy
+    resolution:
+      criteria: An S-1 (or equivalent) is publicly filed, or an IPO is completed.
+      source: SEC EDGAR
+      date: 2027-12-31
+    pGivenScenario:
+      steady: 0.36
+      acceleration: 0.45
+      turbulence: 0.18
+    adjustment: 0.3
+    indicators: []
+    markets:
+      - platform: polymarket
+        ref: openai-anthropic-ipo-2027
+        url: https://polymarket.example.com/openai-anthropic-ipo-2027
+        comparability: exact
+      - platform: kalshi
+        ref: KXAIIPO-27
+        url: https://kalshi.example.com/KXAIIPO-27
+        comparability: close
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P04
+  - id: Q005
+    title: Will a US federal law preempting state AI laws be enacted in 2027?
+    category: policy
+    resolution:
+      criteria: A bill that expressly preempts state AI regulation is signed into law.
+      source: congress.gov
+      date: 2027-12-31
+    pGivenScenario:
+      steady: 0.12
+      acceleration: 0.26
+      turbulence: 0.11
+    adjustment: 0
+    indicators: []
+    markets:
+      - platform: kalshi
+        ref: KXAIPREEMPT-27
+        url: https://kalshi.example.com/KXAIPREEMPT-27
+        comparability: close
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P06
+  - id: Q006
+    title: Will a Pew or Gallup survey show a majority of US adults use AI chatbots
+      at least weekly?
+    category: adoption
+    resolution:
+      criteria: A Pew or Gallup survey fielded in 2027 reports more than 50% of US
+        adults using AI chatbots weekly or more.
+      source: Pew Research Center, Gallup
+      date: 2027-12-31
+    pGivenScenario:
+      steady: 0.55
+      acceleration: 0.7
+      turbulence: 0.45
+    adjustment: 0
+    indicators:
+      - btos-ai-use
+    markets: []
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P15
+  - id: Q007
+    title: Will US Information-sector employment be lower in Dec 2027 than in Dec
+      2026?
+    category: labor
+    resolution:
+      criteria: BLS CES Information employment (seasonally adjusted), Dec 2027 vs Dec
+        2026, first print.
+      source: BLS CES
+      date: 2028-01-07
+    pGivenScenario:
+      steady: 0.7
+      acceleration: 0.86
+      turbulence: 0.76
+    adjustment: 0
+    indicators:
+      - info-employment-yoy
+    markets: []
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P18
+  - id: Q008
+    title: Will the US unemployment rate reach 5.0% or higher in any month of 2027?
+    category: labor
+    resolution:
+      criteria: Headline U-3 rate of at least 5.0% for any reference month in 2027,
+        first print.
+      source: BLS Employment Situation
+      date: 2028-01-07
+    pGivenScenario:
+      steady: 0.14
+      acceleration: 0.24
+      turbulence: 0.42
+    adjustment: 0
+    indicators:
+      - unemployment-rate
+    markets:
+      - platform: kalshi
+        ref: KXU3-27-5
+        url: https://kalshi.example.com/KXU3-27-5
+        comparability: close
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+    legacyId: P20
+  - id: Q009
+    title: Will the January 2027 jobs report show unemployment at 4.7% or higher?
+    category: labor
+    resolution:
+      criteria: Headline U-3 for January 2027 of at least 4.7% in the first print.
+      source: BLS Employment Situation
+      date: 2027-02-06
+    pGivenScenario:
+      steady: 0.25
+      acceleration: 0.3
+      turbulence: 0.45
+    adjustment: 0
+    indicators:
+      - unemployment-rate
+    markets: []
+    status: resolved_no
+    resolvedOn: 2027-02-05
+    resolutionNote: January U-3 printed at 4.6%.
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+  - id: Q010
+    title: Will a lab other than the current leader top the LMArena text leaderboard
+      by 2027-03-31?
+    category: capabilities
+    resolution:
+      criteria: "A model from a different lab holds the #1 LMArena text rank for at
+        least 7 consecutive days before the date."
+      source: LMArena
+      date: 2027-03-31
+    pGivenScenario:
+      steady: 0.5
+      acceleration: 0.72
+      turbulence: 0.45
+    adjustment: 0
+    indicators:
+      - metr-horizon-50
+    markets: []
+    status: resolved_yes
+    resolvedOn: 2027-03-12
+    resolutionNote: "A new release took #1 on 2027-03-02 and held it through 2027-03-12."
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+  - id: Q011
+    title: Will electricity CPI year-over-year for February 2027 be 6% or higher?
+    category: compute-energy
+    resolution:
+      criteria: CPI electricity index, 12-month change for February 2027, first print.
+      source: BLS CPI
+      date: 2027-03-15
+    pGivenScenario:
+      steady: 0.42
+      acceleration: 0.56
+      turbulence: 0.38
+    adjustment: 0
+    indicators:
+      - electricity-cpi-yoy
+    markets: []
+    status: resolved_no
+    resolvedOn: 2027-03-11
+    resolutionNote: February electricity CPI rose 5.7% YoY.
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+  - id: Q012
+    title: Will the EU formally delay the AI Act's high-risk obligations by
+      2027-06-30?
+    category: policy
+    resolution:
+      criteria: Adoption of a legal act postponing the application date of high-risk
+        system obligations.
+      source: EUR-Lex
+      date: 2027-06-30
+    pGivenScenario:
+      steady: 0.62
+      acceleration: 0.5
+      turbulence: 0.72
+    adjustment: 0
+    indicators: []
+    markets:
+      - platform: metaculus
+        ref: "31234"
+        url: https://metaculus.example.com/31234
+        comparability: close
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+  - id: Q013
+    title: Will Indeed software-development postings be below 60 in June 2027?
+    category: labor
+    resolution:
+      criteria: Monthly average of the Indeed software-development postings index for
+        June 2027 is below 60.
+      source: Indeed Hiring Lab
+      date: 2027-07-15
+    pGivenScenario:
+      steady: 0.42
+      acceleration: 0.72
+      turbulence: 0.66
+    adjustment: 0
+    indicators:
+      - indeed-software-postings
+    markets: []
+    status: open
+    createdOn: 2027-01-03
+    lockedOn: 2027-01-07
+  - id: Q014
+    title: Will recent-graduate unemployment in the latest 2027 NY Fed release
+      exceed the comparable 2026 figure?
+    category: labor
+    resolution:
+      criteria: NY Fed recent-grad unemployment rate, latest 2027 release vs the same
+        quarter of 2026.
+      source: NY Fed
+      date: 2027-12-31
+    pGivenScenario:
+      steady: 0.46
+      acceleration: 0.66
+      turbulence: 0.62
+    adjustment: 0
+    indicators:
+      - recent-grad-unemployment
+    markets: []
+    status: open
+    createdOn: 2027-01-17
+    lockedOn: 2027-01-07
+    legacyId: P11

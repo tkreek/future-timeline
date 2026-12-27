@@ -1,0 +1,37 @@
+---
+import { safeJson } from "../lib/format.ts";
+interface Props {
+  type: string; data: unknown; title?: string; subtitle?: string; ariaLabel: string;
+  table?: { columns: string[]; rows: (string | number | null)[][]; numeric?: number[] };
+  minHeight?: number; note?: string; id?: string; bare?: boolean;
+}
+const { type, data, title, subtitle, ariaLabel, table, minHeight = 260, note, id, bare } = Astro.props;
+const numeric = new Set(table?.numeric ?? []);
+---
+<figure class="chart" data-chart={type} id={id} style={bare ? "border:0;padding:0;background:none" : undefined}>
+  {(title || subtitle) && (
+    <figcaption>
+      {title && <h3>{title}</h3>}
+      {subtitle && <p>{subtitle}</p>}
+    </figcaption>
+  )}
+  <slot name="legend" />
+  <div class="chart-plot" role="img" aria-label={ariaLabel} style={`min-height:${minHeight}px`}></div>
+  <script type="application/json" class="chart-data" set:html={safeJson(data)}></script>
+  {note && <p class="chart-note">{note}</p>}
+  <slot />
+  {table && table.rows.length > 0 && (
+    <details class="table-view">
+      <summary>Table view</summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>{table.columns.map((c, i) => <th class={numeric.has(i) ? "n" : undefined} scope="col">{c}</th>)}</tr></thead>
+          <tbody>{table.rows.map(r => <tr>{r.map((c, i) => <td class={numeric.has(i) ? "n" : undefined}>{c ?? "–"}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+    </details>
+  )}
+</figure>
+<script>
+  import "../charts/index.ts";
+</script>

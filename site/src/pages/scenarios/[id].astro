@@ -1,0 +1,88 @@
+---
+import Base from "../../layouts/Base.astro";
+import Chart from "../../components/Chart.astro";
+import ForecastTable from "../../components/ForecastTable.astro";
+import EvidenceList from "../../components/EvidenceList.astro";
+import Delta from "../../components/Delta.astro";
+import { site, SIDS, currentScenarioProbs, allIndicatorViews, questionView, evidenceFor, scenarioName, scenarioShort, type Scenario } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { pct, fmtValue } from "../../lib/format.ts";
+import { narrativeHtml } from "../../lib/scenario-doc.ts";
+
+export function getStaticPaths() {
+  return site().scenarios.map(sc => ({ params: { id: sc.id }, props: { sc } }));
+}
+const { sc } = Astro.props as { sc: Scenario };
+const s = site();
+const id = sc.id;
+const cur = currentScenarioProbs();
+const doc = narrativeHtml(sc);
+const names = Object.fromEntries(s.scenarios.map(x => [x.id, x.name]));
+const chartData = {
+  rows: s.history.map(h => ({ date: h.date, kind: h.kind, note: h.note, ...h.probs })),
+  nowcast: s.nowcast && s.history.length && s.nowcast.date > s.history.at(-1)!.date ? { date: s.nowcast.date, ...s.nowcast.provisional } : null,
+  names, short: Object.fromEntries(SIDS.map(x => [x, scenarioShort(x)])), emphasis: id,
+};
+const inds = allIndicatorViews().filter(v => v.latest && v.z[id] != null).sort((a, b) => Math.abs(a.z[id]!) - Math.abs(b.z[id]!));
+// Questions that hinge most on this scenario: P(yes|this) far from P(yes|others), weighted by current probabilities.
+const hinge = s.questions.filter(q => q.status === "open").map(q => {
+  const others = SIDS.filter(x => x !== id);
+  const w = others.reduce((a, x) => a + cur.probs[x], 0) || 1;
+  const pOthers = others.reduce((a, x) => a + cur.probs[x] * q.pGivenScenario[x], 0) / w;
+  return { v: questionView(q), diff: q.pGivenScenario[id] - pOthers };
+}).sort((a, b) => Math.abs(b.diff) - Math.abs(a.diff)).slice(0, 6);
+const ev = evidenceFor(`scenario:${id}`).slice(0, 12);
+---
+<Base title={sc.name} section="scenarios" description={sc.summary}>
+  <nav aria-label="Breadcrumb" class="muted" style="font-size:0.85rem;margin-bottom:10px"><a href={href("scenarios/")}>Scenarios</a> / {sc.name}</nav>
+  <header class={`page-head s-${id}`}>
+    <span class="kicker"><span class="sw" aria-hidden="true"></span>Scenario</span>
+    <h1>{sc.name}</h1>
+    <p class="dek">{sc.summary}</p>
+  </header>
+  <div class="stats" style="margin-bottom:24px;max-width:720px">
+    <div class="stat"><div class="label">Current probability</div><div class="value">{pct(cur.probs[id])}</div><div class="delta muted"><Delta d={cur.probs[id] - sc.prior} /> pts since lock</div></div>
+    <div class="stat"><div class="label">Lock-date prior</div><div class="value">{pct(sc.prior)}</div></div>
+    {chartData.nowcast && <div class="stat"><div class="label">Provisional nowcast</div><div class="value">{pct(chartData.nowcast[id])}</div></div>}
+  </div>
+  <div class="grid grid-main">
+    <div style="min-width:0">
+      <Chart type="scenario-history" data={chartData} title={`${sc.name} over time`} subtitle="Other scenarios in gray for context." ariaLabel={`Line chart of ${sc.name} probability over time, with the other scenarios de-emphasised`}
+        table={{ columns: ["Date", ...SIDS.map(x => scenarioName(x))], numeric: [1, 2, 3], rows: chartData.rows.map(r => [r.date, pct(r.steady, 1), pct(r.acceleration, 1), pct(r.turbulence, 1)]) }} />
+      {doc ? <article class="prose section" style="margin-top:32px"><Fragment set:html={doc} /></article> : <p class="muted section">Narrative not found at {sc.narrativePath}.</p>}
+    </div>
+    <aside style="min-width:0;display:grid;gap:16px;align-content:start">
+      <div class="card">
+        <h2 style="font-size:1.05rem">Signposts</h2>
+        <p class="muted" style="font-size:0.85rem">Indicators ranked by how close their latest reading is to this scenario's path (in σ).</p>
+        {inds.length ? (
+          <ul style="list-style:none;padding:0;margin:0;font-size:0.88rem">
+            {inds.map(v => {
+              const z = v.z[id]!;
+              const onPath = 1 >= Math.abs(z);
+              return (
+                <li style="padding:7px 0;border-top:1px solid var(--grid)">
+                  <div style="display:flex;justify-content:space-between;gap:8px"><a href={href(`indicators/${v.ind.id}/`)}>{v.ind.name}</a><span class="num" style="white-space:nowrap">{z >= 0 ? "+" : "−"}{Math.abs(z).toFixed(1)}σ</span></div>
+                  <div class="muted" style="font-size:0.78rem">{fmtValue(v.latest!.value, v.ind.unit)} · {onPath ? "on this path" : 1.645 >= Math.abs(z) ? "inside the 90% band" : "outside the band"}{v.closest === id ? " · closest" : ""}</div>
+                </li>
+              );
+            })}
+          </ul>
+        ) : <p class="muted" style="font-size:0.88rem">No indicator readings yet.</p>}
+      </div>
+    </aside>
+  </div>
+  {hinge.length > 0 && (
+    <section class="section">
+      <div class="section-head"><h2>Questions that hinge on this scenario</h2></div>
+      <p class="muted" style="max-width:760px">Open questions where P(yes | {sc.name}) differs most from the other scenarios. If {sc.name} gains ground, these move the most.</p>
+      <div class="card" style="padding:6px 10px"><ForecastTable views={hinge.map(h => h.v)} compact caption={`Questions most sensitive to ${sc.name}`} /></div>
+    </section>
+  )}
+  {ev.length > 0 && (
+    <section class="section">
+      <div class="section-head"><h2>Recent evidence tagged to {sc.name}</h2><a href={href("evidence/")}>Evidence log →</a></div>
+      <div class="card" style="padding:8px 20px"><EvidenceList items={ev} highlight={`scenario:${id}`} /></div>
+    </section>
+  )}
+</Base>

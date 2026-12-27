@@ -1,0 +1,1 @@
+{ "name": "@ft/engine", "private": true, "type": "module", "dependencies": { "@ft/core": "*" } }

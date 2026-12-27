@@ -1,0 +1,57 @@
+---
+import Base from "../../layouts/Base.astro";
+import Delta from "../../components/Delta.astro";
+import { site, SIDS, scenarioName, type DocMeta, type ReviewMeta } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { fmtDate, pct } from "../../lib/format.ts";
+import { renderMarkdown } from "../../lib/markdown.ts";
+
+export function getStaticPaths() {
+  const all = site().reviews;
+  return all.map((r, i) => ({ params: { week: r.slug }, props: { r, newer: all[i - 1] ?? null, older: all[i + 1] ?? null } }));
+}
+const { r, newer, older } = Astro.props as { r: DocMeta<ReviewMeta>; newer: DocMeta<ReviewMeta> | null; older: DocMeta<ReviewMeta> | null };
+const m = r.meta;
+const { html } = renderMarkdown(r.body, { fromRel: `data/reviews/weekly/${r.slug}.md` });
+const qTitle = new Map(site().questions.map(q => [q.id, q.title]));
+---
+<Base title={`Review ${m.week}: ${m.headline}`} section="briefs">
+  <nav aria-label="Breadcrumb" class="muted" style="font-size:0.85rem;margin-bottom:10px"><a href={href("reviews/")}>Weekly reviews</a> / {m.week}</nav>
+  <header class="page-head">
+    <span class="kicker">Weekly review · {m.week}{m.date ? ` · ${fmtDate(m.date)}` : ""}</span>
+    <h1>{m.headline}</h1>
+  </header>
+  {m.scenariosBefore && m.scenariosAfter && (
+    <div class="grid grid-2" style="margin-bottom:28px">
+      <div class="card">
+        <h2 style="font-size:1rem">Scenarios: before and after</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Scenario</th><th scope="col" class="n">Before</th><th scope="col" class="n">After</th><th scope="col" class="n">Change (pts)</th></tr></thead>
+            <tbody>{SIDS.map(s => <tr><td><span class={`sw s-${s}`} aria-hidden="true"></span>{scenarioName(s)}</td><td class="n">{pct(m.scenariosBefore[s], 1)}</td><td class="n"><strong>{pct(m.scenariosAfter[s], 1)}</strong></td><td class="n"><Delta d={m.scenariosAfter[s] - m.scenariosBefore[s]} /></td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h2 style="font-size:1rem">Forecast changes</h2>
+        {m.questionChanges.length ? (
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Question</th><th scope="col" class="n">From</th><th scope="col" class="n">To</th><th scope="col">Why</th></tr></thead>
+              <tbody>{m.questionChanges.map(c => <tr><td><a href={href(`forecasts/${c.id}/`)} title={qTitle.get(c.id)}>{c.id}</a></td><td class="n">{pct(c.from, 1)}</td><td class="n"><strong>{pct(c.to, 1)}</strong></td><td style="font-size:0.85rem">{c.reason}</td></tr>)}</tbody>
+            </table>
+          </div>
+        ) : <p class="muted">No forecast changes recorded.</p>}
+        {m.modelChanges.length > 0 && (<><h3 style="font-size:0.9rem;margin-top:14px">Model changes</h3><ul style="font-size:0.88rem;padding-left:1.2em;margin:0">{m.modelChanges.map(x => <li>{x}</li>)}</ul></>)}
+      </div>
+    </div>
+  )}
+  <div class="doc-layout">
+    <article class="prose"><Fragment set:html={html} /></article>
+    <nav class="card" aria-label="Other reviews" style="font-size:0.9rem;display:grid;gap:6px;align-self:start">
+      {newer && <a href={href(`reviews/${newer.slug}/`)}>← Newer: {newer.meta.week}</a>}
+      {older && <a href={href(`reviews/${older.slug}/`)}>Older: {older.meta.week} →</a>}
+      <a href={href("reviews/")}>All reviews</a>
+    </nav>
+  </div>
+</Base>

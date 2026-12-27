@@ -1,0 +1,217 @@
+{
+  "date": "2027-04-01",
+  "generatedAt": "2027-04-01T07:30:00Z",
+  "official": {
+    "steady": 0.507,
+    "acceleration": 0.292,
+    "turbulence": 0.201
+  },
+  "provisional": {
+    "steady": 0.495,
+    "acceleration": 0.309,
+    "turbulence": 0.196
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "official": 0.547,
+      "provisional": 0.556
+    },
+    {
+      "id": "Q002",
+      "official": 0.865,
+      "provisional": 0.868
+    },
+    {
+      "id": "Q003",
+      "official": 0.272,
+      "provisional": 0.271
+    },
+    {
+      "id": "Q004",
+      "official": 0.421,
+      "provisional": 0.424
+    },
+    {
+      "id": "Q005",
+      "official": 0.159,
+      "provisional": 0.161
+    },
+    {
+      "id": "Q006",
+      "official": 0.574,
+      "provisional": 0.577
+    },
+    {
+      "id": "Q007",
+      "official": 0.759,
+      "provisional": 0.761
+    },
+    {
+      "id": "Q008",
+      "official": 0.225,
+      "provisional": 0.226
+    },
+    {
+      "id": "Q012",
+      "official": 0.605,
+      "provisional": 0.603
+    },
+    {
+      "id": "Q013",
+      "official": 0.556,
+      "provisional": 0.56
+    },
+    {
+      "id": "Q014",
+      "official": 0.551,
+      "provisional": 0.553
+    }
+  ],
+  "indicatorStatus": [
+    {
+      "indicatorId": "metr-horizon-50",
+      "latest": {
+        "date": "2027-03-12",
+        "value": 29,
+        "source": "https://metr.org/",
+        "method": "manual",
+        "recordedAt": "2027-03-14T06:00:00Z"
+      },
+      "closestScenario": "acceleration",
+      "zScores": {
+        "steady": 2.45,
+        "acceleration": 0.73,
+        "turbulence": 2.94
+      }
+    },
+    {
+      "indicatorId": "unemployment-rate",
+      "latest": {
+        "date": "2027-02-01",
+        "value": 4.56,
+        "source": "https://fred.stlouisfed.org/series/UNRATE",
+        "method": "fetch",
+        "recordedAt": "2027-03-08T06:00:00Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": -0.07,
+        "acceleration": -0.46,
+        "turbulence": -0.95
+      }
+    },
+    {
+      "indicatorId": "info-employment-yoy",
+      "latest": {
+        "date": "2027-02-01",
+        "value": -1.4,
+        "source": "https://fred.stlouisfed.org/series/USINFO",
+        "method": "fetch",
+        "recordedAt": "2027-03-08T06:00:00Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0.27,
+        "acceleration": 1.19,
+        "turbulence": 0.8
+      }
+    },
+    {
+      "indicatorId": "indeed-software-postings",
+      "latest": {
+        "date": "2027-03-01",
+        "value": 63.87,
+        "source": "https://github.com/hiring-lab/job_postings_tracker",
+        "method": "fetch",
+        "recordedAt": "2027-04-01T06:00:00Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0.87,
+        "acceleration": 1.62,
+        "turbulence": 1.84
+      }
+    },
+    {
+      "indicatorId": "hyperscaler-capex",
+      "latest": {
+        "date": "2027-01-01",
+        "value": 137,
+        "source": "https://www.sec.gov/edgar/search/",
+        "method": "manual",
+        "recordedAt": "2027-03-17T06:00:00Z"
+      },
+      "closestScenario": "acceleration",
+      "zScores": {
+        "steady": 1.18,
+        "acceleration": -0.21,
+        "turbulence": 2.14
+      }
+    },
+    {
+      "indicatorId": "electricity-cpi-yoy",
+      "latest": {
+        "date": "2027-02-01",
+        "value": 5.38,
+        "source": "https://fred.stlouisfed.org/series/CUSR0000SEHF01",
+        "method": "fetch",
+        "recordedAt": "2027-03-08T06:00:00Z"
+      },
+      "closestScenario": "turbulence",
+      "zScores": {
+        "steady": -1.47,
+        "acceleration": -1.78,
+        "turbulence": -0.49
+      }
+    },
+    {
+      "indicatorId": "btos-ai-use",
+      "latest": {
+        "date": "2027-03-01",
+        "value": 11.4,
+        "source": "https://www.census.gov/hfp/btos/data",
+        "method": "fetch",
+        "recordedAt": "2027-04-01T06:00:00Z"
+      },
+      "closestScenario": "turbulence",
+      "zScores": {
+        "steady": -0.57,
+        "acceleration": -1.53,
+        "turbulence": 0.41
+      }
+    },
+    {
+      "indicatorId": "nasdaq-100",
+      "latest": {
+        "date": "2027-03-29",
+        "value": 20430,
+        "source": "https://fred.stlouisfed.org/series/NASDAQ100",
+        "method": "fetch",
+        "recordedAt": "2027-03-31T06:00:00Z"
+      },
+      "closestScenario": "turbulence",
+      "zScores": {
+        "steady": -3.15,
+        "acceleration": -3.17,
+        "turbulence": -1.24
+      }
+    },
+    {
+      "indicatorId": "recent-grad-unemployment",
+      "latest": {
+        "date": "2027-01-01",
+        "value": 6,
+        "source": "https://www.newyorkfed.org/research/college-labor-market",
+        "method": "fetch",
+        "recordedAt": "2027-03-17T06:00:00Z"
+      },
+      "closestScenario": "acceleration",
+      "zScores": {
+        "steady": 0.9,
+        "acceleration": -0.22,
+        "turbulence": -0.64
+      }
+    }
+  ]
+}

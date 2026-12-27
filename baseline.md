@@ -30,4 +30,4 @@
 - [ ] Latest hyperscaler capex guidance for 2027
 - [ ] Status of the EU AI Act timeline
 - [ ] Any major AI incidents, lawsuits, or rulings
-- [ ] Labor market data: new-grad unemployment, entry-level postings
+- [x] Labor market data: see [2026 hiring research](research/2026-knowledge-work-hiring.md). Unemployment 4.0% (Nov 2026), recent grads 5.2%, entry-level postings −7.5% YoY, Information −109K YoY.

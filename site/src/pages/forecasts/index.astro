@@ -1,0 +1,77 @@
+---
+import Base from "../../layouts/Base.astro";
+import ForecastTable from "../../components/ForecastTable.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { site, allQuestionViews } from "../../lib/data.ts";
+import { categoryLabel, CATEGORY_ORDER, fmtDate } from "../../lib/format.ts";
+
+const s = site();
+const views = allQuestionViews();
+const cats = CATEGORY_ORDER.filter(c => views.some(v => v.q.category === c));
+const openN = views.filter(v => !v.resolved).length;
+---
+<Base title="Forecasts" section="forecasts">
+  <header class="page-head">
+    <span class="kicker">Forecast board</span>
+    <h1>Every question, every probability</h1>
+    <p class="dek">{views.length ? `${views.length} binary questions with explicit resolution criteria (${openN} open). ` : ""}Each forecast is P(yes) = Σ P(scenario) · P(yes | scenario), plus a capped, logged adjustment. Changes are versioned weekly{s.latest.date !== "1970-01-01" ? `; latest official update ${fmtDate(s.latest.date)}` : ""}.</p>
+  </header>
+  {views.length ? (
+    <>
+      <div class="filters" role="group" aria-label="Filter questions">
+        <div class="chips" data-filter="category">
+          <button class="chip" type="button" aria-pressed="true" data-value="">All</button>
+          {cats.map(c => <button class="chip" type="button" aria-pressed="false" data-value={c}>{categoryLabel(c)}</button>)}
+        </div>
+        <label class="sr-only" for="status-filter">Status</label>
+        <select class="input" id="status-filter">
+          <option value="">All statuses</option>
+          <option value="open" selected>Open</option>
+          <option value="resolved">Resolved</option>
+        </select>
+        <label class="sr-only" for="sort">Sort by</label>
+        <select class="input" id="sort">
+          <option value="id">Sort: ID</option>
+          <option value="res">Sort: resolves soonest</option>
+          <option value="p">Sort: highest chance</option>
+          <option value="d7">Sort: biggest 7-day move</option>
+        </select>
+        <span class="count" aria-live="polite" id="q-count"></span>
+      </div>
+      <div class="card" style="padding:6px 10px" id="board">
+        <ForecastTable views={views} caption="All forecast questions" />
+      </div>
+      <p class="chart-note">7d and 30d columns show the change in percentage points. Market is the average of matched prediction-market prices where a comparable market exists.</p>
+    </>
+  ) : <EmptyState title="No questions yet" body="The question set (model/questions.yaml) is being drafted ahead of the Jan 7, 2027 lock." />}
+</Base>
+<script>
+  const tbody = document.querySelector<HTMLTableSectionElement>("#board tbody");
+  const chips = [...document.querySelectorAll<HTMLButtonElement>("[data-filter=category] .chip")];
+  const status = document.getElementById("status-filter") as HTMLSelectElement | null;
+  const sort = document.getElementById("sort") as HTMLSelectElement | null;
+  const count = document.getElementById("q-count");
+  let cat = "";
+  function apply() {
+    if (!tbody) return;
+    const rows = [...tbody.querySelectorAll<HTMLTableRowElement>("tr")];
+    const st = status?.value ?? "";
+    let n = 0;
+    for (const r of rows) {
+      const ok = (!cat || r.dataset.category === cat) && (!st || (st === "open" ? r.dataset.status === "open" : r.dataset.status !== "open"));
+      r.hidden = !ok; if (ok) n++;
+    }
+    const key = sort?.value ?? "id";
+    const val = (r: HTMLTableRowElement) => key === "p" ? -Number(r.dataset.p) : key === "d7" ? -Math.abs(Number(r.dataset.d7)) : key === "res" ? r.dataset.res ?? "" : r.dataset.id ?? "";
+    rows.sort((a, b) => { const x = val(a), y = val(b); return x < y ? -1 : x > y ? 1 : 0; }).forEach(r => tbody.append(r));
+    if (count) count.textContent = `${n} of ${rows.length} questions`;
+  }
+  chips.forEach(c => c.addEventListener("click", () => {
+    cat = c.dataset.value ?? "";
+    chips.forEach(x => x.setAttribute("aria-pressed", String(x === c)));
+    apply();
+  }));
+  status?.addEventListener("change", apply);
+  sort?.addEventListener("change", apply);
+  apply();
+</script>

@@ -1,0 +1,772 @@
+[
+  {
+    "date": "2026-12-27",
+    "questionId": "Q001",
+    "p": 0.446,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q002",
+    "p": 0.8605,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q003",
+    "p": 0.2765,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q004",
+    "p": 0.636,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q005",
+    "p": 0.365,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q006",
+    "p": 0.081,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q007",
+    "p": 0.1,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q008",
+    "p": 0.1655,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q009",
+    "p": 0.374,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q010",
+    "p": 0.068,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q011",
+    "p": 0.479,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q012",
+    "p": 0.579,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q013",
+    "p": 0.1465,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q014",
+    "p": 0.2035,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q015",
+    "p": 0.3475,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q016",
+    "p": 0.0295,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q017",
+    "p": 0.546,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q018",
+    "p": 0.7275,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q019",
+    "p": 0.411,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q020",
+    "p": 0.2245,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q021",
+    "p": 0.314,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q022",
+    "p": 0.512,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q023",
+    "p": 0.558,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q024",
+    "p": 0.345,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q025",
+    "p": 0.506,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q027",
+    "p": 0.3115,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q028",
+    "p": 0.2075,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q029",
+    "p": 0.3825,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q030",
+    "p": 0.5305,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q031",
+    "p": 0.1985,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q032",
+    "p": 0.1215,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q033",
+    "p": 0.4575,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q034",
+    "p": 0.435,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q035",
+    "p": 0.4235,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q036",
+    "p": 0.475,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q037",
+    "p": 0.1925,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q038",
+    "p": 0.5665,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q039",
+    "p": 0.54,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q041",
+    "p": 0.506,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q043",
+    "p": 0.565,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q044",
+    "p": 0.8025,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q046",
+    "p": 0.7775,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q026",
+    "p": 0.723,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q040",
+    "p": 0.1835,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q042",
+    "p": 0.474,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q045",
+    "p": 0.4135,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q047",
+    "p": 0.17,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q048",
+    "p": 0.2685,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q049",
+    "p": 0.209,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q050",
+    "p": 0.435,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q051",
+    "p": 0.4525,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q052",
+    "p": 0.5325,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q053",
+    "p": 0.54,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q054",
+    "p": 0.2485,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  },
+  {
+    "date": "2026-12-27",
+    "questionId": "Q055",
+    "p": 0.3325,
+    "kind": "initial",
+    "scenarioProbs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "adjustment": 0,
+    "reason": "Initial forecast: scenario mixture of P(yes | scenario) plus adjustment.",
+    "evidence": []
+  }
+]

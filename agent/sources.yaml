@@ -1,0 +1,572 @@
+# Future Timeline: source registry for the daily and weekly agent runs.
+#
+# feeds:    RSS/Atom feeds swept by `npm run news:candidates` (pipeline RSS fetcher).
+#           Shape: { id, name, url, category, cadence }. category is a core Category.
+#           Every URL below returned HTTP 200 with a <rss>/<feed>/<rdf:RDF> root when
+#           fetched with User-Agent "future-timeline-bot/0.1" on 2026-12-27.
+#           Labs without a first-party feed (Anthropic, Mistral, Meta AI) use the
+#           community-maintained Olshansk/rss-feeds mirrors (GitHub raw), so they can lag
+#           by up to a day. Check the lab's newsroom directly when something big is rumored.
+# searches: web-search templates the daily agent runs (see agent/playbooks/daily.md).
+#           "{month}" = current month name + year (e.g. "January 2027"), "{date}" = today.
+# watch:    pages without a feed, checked on their cadence for manual indicator updates.
+#           `indicators` are ids in model/indicators.yaml. They are hints; confirm the
+#           indicator's unit/transform before you record an observation.
+#
+# cadence:  daily | weekly | monthly | quarterly (how often the agent should look).
+#
+# Verified but left out on purpose (to keep the inbox triageable, about 50 feeds): arXiv cs.AI
+# (about 400 items/day; search it on demand), AWS ML blog, Google Research, NVIDIA blog, FEDS Notes,
+# PJM Inside Lines, CSET, IFP, Noahpinion, AI as Normal Technology, Bloomberg/NYT/WIRED/Verge/BBC/CNBC
+# tech headlines (Techmeme covers them). hnrss keyword search (newest?q=AI...&points=100) timed out.
+# Dropped because the check failed: anthropic.com/news/rss.xml (404), ai.meta.com/blog/rss (no feed),
+# mistral.ai/news/rss.xml (404), epoch.ai/blog/rss.xml (404; Epoch is covered via its Substack),
+# x.ai news (404), Reuters (no public feed), Guardian AI (403), Lawfare (403), VentureBeat (429),
+# Axios (404), Fortune AI (404), Stanford HAI / Brookings / IAPP / Yale Budget Lab / Ramp /
+# Revelio / ADP / OpenRouter / Artificial Analysis / LMArena (no feed, HTML only), TSMC (Cloudflare 403),
+# SEC EDGAR atom (needs a contact UA), layoffs.fyi (feed stale since 2020).
+
+feeds:
+  # ── Frontier labs ──
+  - id: openai-news
+    name: OpenAI News
+    url: https://openai.com/news/rss.xml
+    category: capabilities
+    cadence: daily
+  - id: anthropic-news
+    name: Anthropic News (mirror)
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+    category: capabilities
+    cadence: daily
+  - id: anthropic-research
+    name: Anthropic Research (mirror)
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml
+    category: capabilities
+    cadence: daily
+  - id: google-deepmind
+    name: Google DeepMind Blog
+    url: https://deepmind.google/blog/rss.xml
+    category: capabilities
+    cadence: daily
+  - id: google-ai-blog
+    name: Google AI (The Keyword)
+    url: https://blog.google/innovation-and-ai/technology/ai/rss/
+    category: capabilities
+    cadence: daily
+  - id: meta-ai
+    name: Meta AI Blog (mirror)
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml
+    category: capabilities
+    cadence: daily
+  - id: mistral-news
+    name: Mistral AI News (mirror)
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml
+    category: capabilities
+    cadence: daily
+  - id: huggingface-blog
+    name: Hugging Face Blog
+    url: https://huggingface.co/blog/feed.xml
+    category: capabilities
+    cadence: daily
+  - id: microsoft-ai
+    name: "Microsoft Source: AI"
+    url: https://news.microsoft.com/source/topics/ai/feed/
+    category: adoption
+    cadence: daily
+  - id: nvidia-newsroom
+    name: NVIDIA Newsroom
+    url: https://nvidianews.nvidia.com/releases.xml
+    category: compute-energy
+    cadence: daily
+
+  # ── Measurement and research orgs ──
+  - id: metr
+    name: METR
+    url: https://metr.org/feed.xml
+    category: capabilities
+    cadence: daily
+  - id: epoch-gradient-updates
+    name: Epoch AI (Gradient Updates)
+    url: https://epochai.substack.com/feed
+    category: capabilities
+    cadence: daily
+  - id: arc-prize
+    name: ARC Prize Blog
+    url: https://arcprize.org/feed.xml
+    category: capabilities
+    cadence: weekly
+  - id: ai-incident-database
+    name: AI Incident Database
+    url: https://incidentdatabase.ai/rss.xml
+    category: society
+    cadence: daily
+  - id: pew-research
+    name: Pew Research Center
+    url: https://www.pewresearch.org/feed/
+    category: society
+    cadence: daily
+
+  # ── Official statistics and central banks ──
+  - id: bls-empsit
+    name: BLS Employment Situation
+    url: https://www.bls.gov/feed/empsit.rss
+    category: labor
+    cadence: daily
+  - id: bls-jolts
+    name: BLS JOLTS
+    url: https://www.bls.gov/feed/jolts.rss
+    category: labor
+    cadence: daily
+  - id: bls-cpi
+    name: BLS Consumer Price Index
+    url: https://www.bls.gov/feed/cpi.rss
+    category: economy
+    cadence: daily
+  - id: bls-productivity
+    name: BLS Productivity and Costs
+    url: https://www.bls.gov/feed/prod2.rss
+    category: economy
+    cadence: daily
+  - id: fed-press
+    name: Federal Reserve Board press releases
+    url: https://www.federalreserve.gov/feeds/press_all.xml
+    category: economy
+    cadence: daily
+  - id: nyfed-liberty-street
+    name: NY Fed Liberty Street Economics
+    url: https://libertystreeteconomics.newyorkfed.org/feed/
+    category: economy
+    cadence: daily
+  - id: stlfed-blog
+    name: St. Louis Fed On the Economy
+    url: https://www.stlouisfed.org/rss/page%20resources/publications/blog-entries
+    category: economy
+    cadence: daily
+  - id: census-economic-indicators
+    name: Census Economic Indicators
+    url: https://www.census.gov/economic-indicators/indicator.xml
+    category: economy
+    cadence: daily
+  - id: census-press
+    name: Census Bureau press releases
+    url: https://www.census.gov/newsroom/press-releases.xml
+    category: adoption
+    cadence: daily
+  - id: eia-today-in-energy
+    name: EIA Today in Energy
+    url: https://www.eia.gov/rss/todayinenergy.xml
+    category: compute-energy
+    cadence: daily
+  - id: indeed-hiring-lab
+    name: Indeed Hiring Lab
+    url: https://hiringlab.indeed.com/feed/
+    category: labor
+    cadence: daily
+  - id: challenger-gray
+    name: Challenger, Gray & Christmas
+    url: https://www.challengergray.com/feed/
+    category: labor
+    cadence: daily
+
+  # ── Policy ──
+  - id: federal-register-ai
+    name: Federal Register search (artificial intelligence)
+    url: https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22artificial+intelligence%22&order=newest
+    category: policy
+    cadence: daily
+  - id: eu-ai-act
+    name: EU AI Act newsletter / tracker
+    url: https://artificialintelligenceact.eu/feed/
+    category: policy
+    cadence: weekly
+  - id: politico-tech
+    name: Politico Technology
+    url: https://rss.politico.com/technology.xml
+    category: policy
+    cadence: daily
+
+  # ── Analysis and newsletters ──
+  - id: import-ai
+    name: Import AI (Jack Clark)
+    url: https://importai.substack.com/feed
+    category: capabilities
+    cadence: weekly
+  - id: transformer
+    name: Transformer (Shakeel Hashim)
+    url: https://www.transformernews.ai/feed
+    category: policy
+    cadence: daily
+  - id: zvi
+    name: Don't Worry About the Vase (Zvi Mowshowitz)
+    url: https://thezvi.substack.com/feed
+    category: capabilities
+    cadence: daily
+  - id: understanding-ai
+    name: Understanding AI (Timothy B. Lee)
+    url: https://www.understandingai.org/feed
+    category: capabilities
+    cadence: weekly
+  - id: exponential-view
+    name: Exponential View (Azeem Azhar)
+    url: https://www.exponentialview.co/feed
+    category: economy
+    cadence: weekly
+  - id: semianalysis
+    name: SemiAnalysis
+    url: https://newsletter.semianalysis.com/feed
+    category: compute-energy
+    cadence: weekly
+  - id: stratechery
+    name: Stratechery (free posts)
+    url: https://stratechery.com/feed/
+    category: economy
+    cadence: weekly
+  - id: one-useful-thing
+    name: One Useful Thing (Ethan Mollick)
+    url: https://www.oneusefulthing.org/feed
+    category: adoption
+    cadence: weekly
+  - id: interconnects
+    name: Interconnects (Nathan Lambert)
+    url: https://www.interconnects.ai/feed
+    category: capabilities
+    cadence: weekly
+  - id: chinatalk
+    name: ChinaTalk
+    url: https://www.chinatalk.media/feed
+    category: policy
+    cadence: weekly
+  - id: simon-willison
+    name: Simon Willison's Weblog
+    url: https://simonwillison.net/atom/everything/
+    category: capabilities
+    cadence: daily
+
+  # ── Aggregators and news ──
+  - id: hn-frontpage
+    name: Hacker News front page
+    url: https://hnrss.org/frontpage
+    category: capabilities
+    cadence: daily
+  - id: techmeme
+    name: Techmeme
+    url: https://www.techmeme.com/feed.xml
+    category: economy
+    cadence: daily
+  - id: techcrunch-ai
+    name: TechCrunch AI
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    category: adoption
+    cadence: daily
+  - id: ars-ai
+    name: Ars Technica AI
+    url: https://arstechnica.com/ai/feed/
+    category: capabilities
+    cadence: daily
+  - id: mit-tech-review-ai
+    name: MIT Technology Review AI
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+    category: capabilities
+    cadence: daily
+  - id: ft-technology
+    name: Financial Times Technology (headlines)
+    url: https://www.ft.com/technology?format=rss
+    category: economy
+    cadence: daily
+  - id: cnbc-economy
+    name: CNBC Economy
+    url: https://www.cnbc.com/id/20910258/device/rss/rss.html
+    category: economy
+    cadence: daily
+  - id: datacenter-dynamics
+    name: DatacenterDynamics
+    url: https://www.datacenterdynamics.com/en/rss/
+    category: compute-energy
+    cadence: daily
+  - id: utility-dive
+    name: Utility Dive
+    url: https://www.utilitydive.com/feeds/news/
+    category: compute-energy
+    cadence: daily
+
+searches:
+  # Labor
+  - id: labor-ai-layoffs
+    category: labor
+    query: '"layoffs" (AI OR "artificial intelligence" OR automation) white-collar {month}'
+    cadence: daily
+  - id: labor-entry-level
+    category: labor
+    query: 'entry-level OR "new grad" hiring AI software engineers data {month}'
+    cadence: weekly
+  - id: labor-bigtech-headcount
+    category: labor
+    query: '(Microsoft OR Google OR Amazon OR Meta OR Salesforce) headcount cuts engineers AI {month}'
+    cadence: daily
+  - id: labor-research
+    category: labor
+    query: 'study AI employment effects workers (Stanford OR "Budget Lab" OR Revelio OR ADP OR "Burning Glass") {month}'
+    cadence: weekly
+  # Capabilities
+  - id: cap-model-release
+    category: capabilities
+    query: 'new frontier model release (OpenAI OR Anthropic OR Google OR xAI OR DeepSeek OR Qwen OR Meta) benchmark'
+    cadence: daily
+  - id: cap-benchmarks
+    category: capabilities
+    query: '(METR "time horizon" OR SWE-bench OR "ARC-AGI" OR FrontierMath OR GDPval OR "Humanity''s Last Exam") new result'
+    cadence: daily
+  - id: cap-open-weights
+    category: capabilities
+    query: 'open-weight model release frontier gap (DeepSeek OR Qwen OR Kimi OR Llama OR Mistral) {month}'
+    cadence: weekly
+  - id: cap-ai-rnd
+    category: capabilities
+    query: 'AI automating AI research OR "recursive self-improvement" lab announcement {month}'
+    cadence: weekly
+  # Compute and energy
+  - id: ce-datacenter-gw
+    category: compute-energy
+    query: 'gigawatt data center online OR energized OR "first power" AI campus {month}'
+    cadence: daily
+  - id: ce-capex
+    category: compute-energy
+    query: 'hyperscaler capex guidance 2027 (Microsoft OR Alphabet OR Amazon OR Meta OR Oracle)'
+    cadence: weekly
+  - id: ce-chips-export
+    category: compute-energy
+    query: '(export controls OR "rare earth") chips China Nvidia TSMC {month}'
+    cadence: daily
+  - id: ce-power-grid
+    category: compute-energy
+    query: 'data center electricity demand grid interconnection PJM ERCOT prices {month}'
+    cadence: weekly
+  # Policy
+  - id: pol-federal-preemption
+    category: policy
+    query: 'federal AI preemption bill Congress state AI laws {month}'
+    cadence: daily
+  - id: pol-state-laws
+    category: policy
+    query: 'state AI law signed OR passed (California OR New York OR Texas OR Colorado) {month}'
+    cadence: weekly
+  - id: pol-eu-china
+    category: policy
+    query: '("EU AI Act" OR "AI Office") delay OR enforcement OR "code of practice" {month}'
+    cadence: weekly
+  - id: pol-security
+    category: policy
+    query: 'AI model weights theft OR espionage OR "national security" frontier lab {month}'
+    cadence: weekly
+  # Economy and markets
+  - id: econ-ai-bubble
+    category: economy
+    query: 'AI bubble OR "AI stocks" selloff OR drawdown Nasdaq Nvidia {date}'
+    cadence: daily
+  - id: econ-lab-revenue
+    category: economy
+    query: '(OpenAI OR Anthropic) revenue run-rate OR funding round OR IPO {month}'
+    cadence: daily
+  - id: econ-productivity
+    category: economy
+    query: 'AI productivity growth macro evidence economists {month}'
+    cadence: weekly
+  # Adoption
+  - id: adopt-usage
+    category: adoption
+    query: '(ChatGPT OR Claude OR Gemini OR Copilot) weekly active users OR enterprise adoption survey {month}'
+    cadence: daily
+  - id: adopt-surveys
+    category: adoption
+    query: 'business AI adoption rate survey (Census BTOS OR Ramp OR Gallup OR "St. Louis Fed") {month}'
+    cadence: weekly
+  - id: adopt-agents
+    category: adoption
+    query: 'AI agents deployed production enterprise replaced workflow {month}'
+    cadence: weekly
+  # Society
+  - id: soc-backlash
+    category: society
+    query: 'AI backlash protest OR ballot measure OR poll public opinion {month}'
+    cadence: weekly
+  - id: soc-incidents
+    category: society
+    query: 'AI incident OR harm lawsuit chatbot OR deepfake major {month}'
+    cadence: daily
+  - id: soc-companions
+    category: society
+    query: 'AI companion chatbot law minors legislation {month}'
+    cadence: weekly
+  # Housing
+  - id: housing-sf-bayarea
+    category: housing
+    query: 'San Francisco rents OR home prices AI boom tech workers {month}'
+    cadence: weekly
+  - id: housing-mortgage
+    category: housing
+    query: 'mortgage rates housing market outlook {month}'
+    cadence: weekly
+
+watch:
+  - id: metr-time-horizons
+    name: METR time-horizon measurements
+    url: https://metr.org/time-horizons/
+    why: Core capability metric (50% task-completion horizon). New frontier models get added here, sometimes before a blog post.
+    cadence: weekly
+    indicators: [metr-time-horizon]
+  - id: openai-gdpval
+    name: OpenAI GDPval / evals
+    url: https://openai.com/index/gdpval/
+    why: Economically valuable task win-rate vs. experts. Check after any frontier release.
+    cadence: weekly
+    indicators: [gdpval-best]
+  - id: epoch-benchmarks
+    name: Epoch AI Benchmarking Hub
+    url: https://epoch.ai/benchmarks
+    why: Independent FrontierMath, SWE-bench Verified, GPQA results, and the Epoch Capabilities Index (frontier and best open-weight model).
+    cadence: weekly
+    indicators: [eci-frontier, eci-open-weight-gap]
+  - id: epoch-data-hub
+    name: Epoch AI Data Hub (models, data centers, hardware)
+    url: https://epoch.ai/data
+    why: Largest training runs, frontier data center capacity, and hardware stock.
+    cadence: weekly
+    indicators: [epoch-largest-training-run]
+  - id: arc-prize-leaderboard
+    name: ARC Prize leaderboard
+    url: https://arcprize.org/leaderboard
+    why: ARC-AGI-2/3 scores for frontier systems, with cost per task.
+    cadence: weekly
+    indicators: []
+  - id: artificial-analysis
+    name: Artificial Analysis leaderboards
+    url: https://artificialanalysis.ai/
+    why: Intelligence index and open-vs-closed frontier gap. Use it for the open-weight lag question.
+    cadence: weekly
+    indicators: []
+  - id: lmarena
+    name: LMArena leaderboard
+    url: https://lmarena.ai/leaderboard
+    why: Which lab holds #1. Signals release cadence.
+    cadence: weekly
+    indicators: []
+  - id: challenger-reports
+    name: Challenger job cuts reports
+    url: https://www.challengergray.com/blog/category/job-cuts-report/
+    why: Monthly announced job cuts and AI-cited cuts (YTD). Released about 5:30am ET, typically the day before the BLS jobs report.
+    cadence: monthly
+    indicators: [challenger-ai-job-cuts-ytd]
+  - id: nyfed-recent-grads
+    name: "NY Fed: The Labor Market for Recent College Graduates"
+    url: https://www.newyorkfed.org/research/college-labor-market
+    why: Recent-grad unemployment and underemployment. Updated roughly in Feb, May, Aug, and Nov.
+    cadence: monthly
+    indicators: [nyfed-recent-grad-unemployment]
+  - id: census-btos
+    name: Census Business Trends and Outlook Survey (AI use)
+    url: https://www.census.gov/programs-surveys/btos.html
+    why: Biweekly share of firms using AI to produce goods and services. The structured fetcher may cover it. Check manually if the fetch fails.
+    cadence: weekly
+    indicators: [btos-ai-use-rate]
+  - id: anthropic-economic-index
+    name: Anthropic Economic Index
+    url: https://www.anthropic.com/economic-index
+    why: Task- and occupation-level usage, automation vs. augmentation share. There's no RSS feed.
+    cadence: weekly
+    indicators: []
+  - id: ramp-ai-index
+    name: Ramp AI Index
+    url: https://ramp.com/data/ai-index
+    why: Share of US businesses paying for AI tools (card and bill-pay data). Monthly.
+    cadence: monthly
+    indicators: []
+  - id: stlfed-genai-survey
+    name: St. Louis Fed generative AI adoption survey
+    url: https://www.stlouisfed.org/on-the-economy
+    why: Worker-level genAI adoption and hours saved (Real-Time Population Survey).
+    cadence: monthly
+    indicators: []
+  - id: microsoft-ir
+    name: Microsoft investor relations
+    url: https://www.microsoft.com/en-us/investor
+    why: Quarterly capex (including finance leases), Azure growth, and AI revenue run-rate.
+    cadence: quarterly
+    indicators: [hyperscaler-capex]
+  - id: alphabet-ir
+    name: Alphabet investor relations
+    url: https://abc.xyz/investor/
+    why: Quarterly capex and full-year guidance, Google Cloud growth and backlog.
+    cadence: quarterly
+    indicators: [hyperscaler-capex]
+  - id: amazon-ir
+    name: Amazon investor relations
+    url: https://ir.aboutamazon.com/
+    why: Quarterly capex (cash capex + finance leases), AWS growth.
+    cadence: quarterly
+    indicators: [hyperscaler-capex]
+  - id: meta-ir
+    name: Meta investor relations
+    url: https://investor.atmeta.com/
+    why: Quarterly capex and next-year capex guidance range, headcount.
+    cadence: quarterly
+    indicators: [hyperscaler-capex]
+  - id: nvidia-ir
+    name: NVIDIA investor relations
+    url: https://investor.nvidia.com/
+    why: Data center revenue and guidance. The best single read on AI compute demand.
+    cadence: quarterly
+    indicators: []
+  - id: ai-incident-database
+    name: AI Incident Database
+    url: https://incidentdatabase.ai/
+    why: Count and severity of reported incidents. Use for society questions about prominent harms.
+    cadence: weekly
+    indicators: []
+  - id: layoffs-fyi
+    name: layoffs.fyi tracker
+    url: https://layoffs.fyi/
+    why: Tech layoffs tally (people, companies). Cross-check Challenger and spot mid-level engineering waves.
+    cadence: weekly
+    indicators: []
+  - id: yale-budget-lab-ai
+    name: Yale Budget Lab AI labor-market tracker
+    url: https://budgetlab.yale.edu/topics/artificial-intelligence
+    why: Occupational-mix dissimilarity index. Tests whether AI is reshaping the occupation mix faster than past tech waves.
+    cadence: monthly
+    indicators: []
+  - id: indeed-postings-tracker
+    name: Indeed Hiring Lab job postings tracker (GitHub)
+    url: https://github.com/hiring-lab/job_postings_tracker
+    why: The structured fetcher pulls this. Check here only if the fetch fails or the occupation taxonomy changes.
+    cadence: weekly
+    indicators: [indeed-software-dev-postings, indeed-total-postings]
+  - id: multistate-ai-legislation
+    name: MultiState AI legislation tracker
+    url: https://www.multistate.ai/artificial-intelligence-ai-legislation
+    why: State AI bills introduced and enacted. Cross-check enactments against the governor's signature or the official session law.
+    cadence: weekly
+    indicators: [state-ai-bills-enacted]
+  - id: pew-ai-topic
+    name: Pew Research Center, artificial intelligence topic page
+    url: https://www.pewresearch.org/topic/internet-technology/emerging-technology/artificial-intelligence/
+    why: Public concern and excitement about AI ("more concerned than excited" share), and AI use surveys.
+    cadence: monthly
+    indicators: [pew-ai-concern]
+  - id: openai-newsroom-usage
+    name: OpenAI newsroom (usage milestones)
+    url: https://openai.com/news/
+    why: ChatGPT weekly-active-user and revenue milestones are usually announced here or at events. Record the date of the announcement.
+    cadence: weekly
+    indicators: [chatgpt-weekly-users, ai-lab-revenue-run-rate]
+  - id: polymarket-ai
+    name: Polymarket AI markets
+    url: https://polymarket.com/
+    why: Discover new markets comparable to our questions (the market fetcher only tracks matched ones).
+    cadence: weekly
+    indicators: []
+  - id: metaculus-ai
+    name: Metaculus AI questions
+    url: https://www.metaculus.com/questions/?categories=artificial-intelligence
+    why: Discover comparable crowd forecasts for new and existing questions.
+    cadence: weekly
+    indicators: []

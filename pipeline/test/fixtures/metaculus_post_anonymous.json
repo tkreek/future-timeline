@@ -1,0 +1,227 @@
+{
+  "id": 42744,
+  "title": "Will the United States attack Cuba before 2027?",
+  "short_title": "US attacks Cuba before 2027?",
+  "url_title": "US attacks Cuba before 2027?",
+  "slug": "us-attacks-cuba-before-2027",
+  "author_id": 119839,
+  "author_username": "DaAdCh",
+  "coauthors": [],
+  "created_at": "2026-03-17T07:55:49.641343Z",
+  "published_at": "2026-03-20T14:19:50Z",
+  "edited_at": "2026-12-27T03:59:22.286712Z",
+  "curation_status": "approved",
+  "curation_status_updated_at": "2026-03-20T14:36:33.999701Z",
+  "comment_count": 38,
+  "status": "open",
+  "resolved": false,
+  "actual_close_time": null,
+  "scheduled_close_time": "2026-12-31T23:59:00Z",
+  "scheduled_resolve_time": "2027-01-05T11:00:00Z",
+  "actual_resolve_time": null,
+  "open_time": "2026-03-20T20:00:00Z",
+  "nr_forecasters": 181,
+  "question": {
+    "id": 42686,
+    "title": "Will the United States attack Cuba before 2027?",
+    "created_at": "2026-03-17T07:55:49.641771Z",
+    "open_time": "2026-03-20T20:00:00Z",
+    "cp_reveal_time": "2026-03-25T14:19:50Z",
+    "spot_scoring_time": "2026-03-25T14:19:50Z",
+    "scheduled_resolve_time": "2027-01-05T11:00:00Z",
+    "actual_resolve_time": null,
+    "resolution_set_time": null,
+    "scheduled_close_time": "2026-12-31T23:59:00Z",
+    "actual_close_time": "2026-12-31T23:59:00Z",
+    "type": "binary",
+    "options": null,
+    "all_options_ever": null,
+    "options_history": null,
+    "options_order": null,
+    "group_variable": "",
+    "status": "open",
+    "possibilities": null,
+    "resolution": null,
+    "resolution_lower_bound": null,
+    "resolution_upper_bound": null,
+    "include_bots_in_aggregates": false,
+    "question_weight": 1,
+    "default_score_type": "peer",
+    "default_aggregation_method": "recency_weighted",
+    "label": "",
+    "unit": "",
+    "open_upper_bound": false,
+    "open_lower_bound": false,
+    "inbound_outcome_count": null,
+    "scaling": {
+      "range_min": null,
+      "range_max": null,
+      "nominal_min": null,
+      "nominal_max": null,
+      "zero_point": null,
+      "open_upper_bound": false,
+      "open_lower_bound": false,
+      "inbound_outcome_count": null,
+      "continuous_range": null
+    },
+    "group_rank": null,
+    "coherence_links": null,
+    "coherence_link_aggregations": null,
+    "short_title": "US attacks Cuba before 2027?",
+    "post_id": 42744,
+    "aggregations": {
+      "recency_weighted": {
+        "history": null,
+        "latest": null,
+        "score_data": null,
+        "movement": null
+      }
+    },
+    "average_coverage": null
+  },
+  "user_permission": "forecaster",
+  "vote": {
+    "score": 9,
+    "user_vote": null
+  },
+  "forecasts_count": 1789,
+  "key_factors": [
+    {
+      "id": 1938,
+      "author": {
+        "id": 287822,
+        "username": "Lost_Gaussian",
+        "is_bot": false,
+        "is_staff": false,
+        "metadata": null
+      },
+      "comment_id": 773868,
+      "created_at": "2026-03-27T18:28:41.128238+00:00",
+      "vote": {
+        "score": 2.6666666666666665,
+        "aggregated_data": [
+          {
+            "score": 1,
+            "count": 1
+          },
+          {
+            "score": 5,
+            "count": 1
+          },
+          {
+            "score": 2,
+            "count": 1
+          }
+        ],
+        "user_vote": null,
+        "user_vote_reason": null,
+        "count": 3
+      },
+      "question_id": null,
+      "question": null,
+      "question_option": "",
+      "freshness": 2.0230269377377903,
+      "driver": {
+        "text": "Cuba lacks valuable assets to seize",
+        "impact_direction": -1,
+        "certainty": null
+      },
+      "base_rate": null,
+      "news": null,
+      "post": {
+        "id": 42744,
+        "question_type": "binary",
+        "unit": ""
+      }
+    },
+    {
+      "id": 1940,
+      "author": {
+        "id": 287822,
+        "username": "Lost_Gaussian",
+        "is_bot": false,
+        "is_staff": false,
+        "metadata": null
+      },
+      "comment_id": 773868,
+      "created_at": "2026-03-27T18:28:45.667271+00:00",
+      "vote": {
+        "score": 1.3333333333333333,
+        "aggregated_data": [
+          {
+            "score": 1,
+            "count": 2
+          },
+          {
+            "score": 2,
+            "count": 1
+          }
+        ],
+        "user_vote": null,
+        "user_vote_reason": null,
+        "count": 3
+      },
+      "question_id": null,
+      "question": null,
+      "question_option": "",
+      "freshness": 1.976975070278125,
+      "driver": {
+        "text": "American public opposes wider conflict",
+        "impact_direction": -1,
+        "certainty": null
+      },
+      "base_rate": null,
+      "news": null,
+      "post": {
+        "id": 42744,
+        "question_type": "binary",
+        "unit": ""
+      }
+    },
+    {
+      "id": 1939,
+      "author": {
+        "id": 287822,
+        "username": "Lost_Gaussian",
+        "is_bot": false,
+        "is_staff": false,
+        "metadata": null
+      },
+      "comment_id": 773868,
+      "created_at": "2026-03-27T18:28:43.684600+00:00",
+      "vote": {
+        "score": 0.6666666666666666,
+        "aggregated_data": [
+          {
+            "score": 2,
+            "count": 1
+          },
+          {
+            "score": 0,
+            "count": 2
+          }
+        ],
+        "user_vote": null,
+        "user_vote_reason": null,
+        "count": 3
+      },
+      "question_id": null,
+      "question": null,
+      "question_option": "",
+      "freshness": 1.916388714171246,
+      "driver": {
+        "text": "Russian intervention in blockade possible",
+        "impact_direction": 1,
+        "certainty": null
+      },
+      "base_rate": null,
+      "news": null,
+      "post": {
+        "id": 42744,
+        "question_type": "binary",
+        "unit": ""
+      }
+    }
+  ],
+  "is_current_content_translated": false
+}

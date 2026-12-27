@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-12-27",
+    "kind": "prior",
+    "probs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "drivers": [],
+    "note": "Lock-date priors from model/scenarios.yaml."
+  }
+]

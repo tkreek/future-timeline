@@ -1,0 +1,27 @@
+---
+import Base from "../../layouts/Base.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import ProbSplit from "../../components/ProbSplit.astro";
+import { site } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+import { fmtDate } from "../../lib/format.ts";
+const s = site();
+---
+<Base title="Weekly reviews" section="briefs">
+  <header class="page-head">
+    <span class="kicker">Weekly reviews</span>
+    <h1>The official updates, with reasoning</h1>
+    <p class="dek">Every Sunday the model takes the week's indicator readings, updates scenario probabilities, applies any capped judgmental adjustments, and checks resolutions. Each review records the before and after, and why.</p>
+  </header>
+  {s.reviews.length ? (
+    <ul class="feed card" style="padding:4px 22px">
+      {s.reviews.map(r => (
+        <li>
+          <div class="meta"><span>{r.meta.week}</span>{r.meta.date && <time datetime={r.meta.date}>{fmtDate(r.meta.date)}</time>}{r.meta.questionChanges.length > 0 && <span>· {r.meta.questionChanges.length} forecast changes</span>}</div>
+          <h3><a href={href(`reviews/${r.slug}/`)}>{r.meta.headline}</a></h3>
+          {r.meta.scenariosAfter && <div style="max-width:520px;margin-top:6px"><ProbSplit probs={r.meta.scenariosAfter} label="After review" /></div>}
+        </li>
+      ))}
+    </ul>
+  ) : <EmptyState title="No weekly reviews yet" body="The first weekly review follows the forecast lock on Jan 7, 2027." />}
+</Base>

@@ -1,0 +1,45 @@
+---
+import Base from "../../layouts/Base.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { deepDives, researchDocs } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+const dives = deepDives();
+const research = researchDocs();
+const clean = (t: string) => t.replace(/^(Deep Dive|Research|Best Guess|Scenario):\s*/i, "");
+const label = (t: string) => t.match(/^(Deep Dive|Research|Best Guess|Scenario):/i)?.[1] ?? "Essay";
+---
+<Base title="Deep dives" section="deep-dives">
+  <header class="page-head">
+    <span class="kicker">Deep dives &amp; research</span>
+    <h1>The thinking behind the numbers</h1>
+    <p class="dek">Longer explorations of specific questions, and data checks against real-world releases. These essays shape the scenarios and P(yes | scenario) values; they are speculative where they say so.</p>
+  </header>
+  <section aria-labelledby="dd-h">
+    <h2 id="dd-h" class="sr-only">Deep dives</h2>
+    {dives.length ? (
+      <div class="grid grid-3">
+        {dives.map(d => (
+          <a class="card card-link" href={href(`deep-dives/${d.slug}/`)}>
+            <span class="kicker">{label(d.title)}</span>
+            <h3>{clean(d.title)}</h3>
+            <p class="muted" style="font-size:0.9rem">{d.dek}</p>
+          </a>
+        ))}
+      </div>
+    ) : <EmptyState title="No deep dives yet" />}
+  </section>
+  <section class="section" aria-labelledby="rs-h">
+    <div class="section-head"><h2 id="rs-h">Research notes</h2></div>
+    {research.length ? (
+      <div class="grid grid-3">
+        {research.map(d => (
+          <a class="card card-link" href={href(`research/${d.slug}/`)}>
+            <span class="kicker">Research</span>
+            <h3>{clean(d.title)}</h3>
+            <p class="muted" style="font-size:0.9rem">{d.dek}</p>
+          </a>
+        ))}
+      </div>
+    ) : <EmptyState title="No research notes yet" />}
+  </section>
+</Base>

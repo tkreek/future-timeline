@@ -1,0 +1,27 @@
+{
+  "name": "future-timeline",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "core",
+    "pipeline",
+    "engine",
+    "site"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "init": "node engine/src/cli/init.ts",
+    "validate": "node core/src/cli/validate.ts",
+    "fetch": "node pipeline/src/cli/fetch.ts",
+    "news:candidates": "node pipeline/src/cli/news-candidates.ts",
+    "evidence:add": "node core/src/cli/evidence-add.ts",
+    "nowcast": "node engine/src/cli/nowcast.ts",
+    "update:weekly": "node engine/src/cli/update-weekly.ts",
+    "score": "node engine/src/cli/score.ts",
+    "test": "node --test 'core/test/**/*.test.ts' 'pipeline/test/**/*.test.ts' 'engine/test/**/*.test.ts'",
+    "dev": "npm run dev -w site",
+    "build": "npm run build -w site"
+  }
+}

@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { researchDocs } from "../../lib/data.ts";
+import { href } from "../../lib/url.ts";
+const docs = researchDocs();
+---
+<Base title="Research" section="deep-dives">
+  <header class="page-head">
+    <span class="kicker">Research</span>
+    <h1>Data checks against real-world releases</h1>
+    <p class="dek">Short, sourced notes that test our assumptions against the latest data. See also the <a href={href("deep-dives/")}>deep dives</a>.</p>
+  </header>
+  {docs.length ? (
+    <ul class="feed card" style="padding:4px 22px">
+      {docs.map(d => <li><h3><a href={href(`research/${d.slug}/`)}>{d.title.replace(/^Research:\s*/i, "")}</a></h3><p class="muted">{d.dek}</p></li>)}
+    </ul>
+  ) : <EmptyState title="No research notes yet" />}
+</Base>

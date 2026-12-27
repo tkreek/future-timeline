@@ -1,0 +1,671 @@
+{
+  "id": "pbs-employment",
+  "updatedAt": "2026-12-27T04:50:25.514Z",
+  "points": [
+    {
+      "date": "2019-01-01",
+      "value": 21201,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-02-01",
+      "value": 21230,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-03-01",
+      "value": 21258,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-04-01",
+      "value": 21315,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-05-01",
+      "value": 21356,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-06-01",
+      "value": 21402,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-07-01",
+      "value": 21421,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-08-01",
+      "value": 21455,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-09-01",
+      "value": 21465,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-10-01",
+      "value": 21476,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-11-01",
+      "value": 21487,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2019-12-01",
+      "value": 21467,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-01-01",
+      "value": 21476,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-02-01",
+      "value": 21483,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-03-01",
+      "value": 21388,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-04-01",
+      "value": 19223,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-05-01",
+      "value": 19410,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-06-01",
+      "value": 19768,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-07-01",
+      "value": 19953,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-08-01",
+      "value": 20147,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-09-01",
+      "value": 20267,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-10-01",
+      "value": 20455,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-11-01",
+      "value": 20602,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2020-12-01",
+      "value": 20770,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-01-01",
+      "value": 20922,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-02-01",
+      "value": 20999,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-03-01",
+      "value": 21109,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-04-01",
+      "value": 21103,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-05-01",
+      "value": 21176,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-06-01",
+      "value": 21257,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-07-01",
+      "value": 21418,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-08-01",
+      "value": 21535,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-09-01",
+      "value": 21636,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-10-01",
+      "value": 21873,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-11-01",
+      "value": 22019,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2021-12-01",
+      "value": 22129,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-01-01",
+      "value": 22183,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-02-01",
+      "value": 22372,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-03-01",
+      "value": 22483,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-04-01",
+      "value": 22468,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-05-01",
+      "value": 22503,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-06-01",
+      "value": 22564,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-07-01",
+      "value": 22658,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-08-01",
+      "value": 22697,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-09-01",
+      "value": 22744,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-10-01",
+      "value": 22783,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-11-01",
+      "value": 22792,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2022-12-01",
+      "value": 22774,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-01-01",
+      "value": 22791,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-02-01",
+      "value": 22837,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-03-01",
+      "value": 22832,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-04-01",
+      "value": 22837,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-05-01",
+      "value": 22850,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-06-01",
+      "value": 22826,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-07-01",
+      "value": 22779,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-08-01",
+      "value": 22768,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-09-01",
+      "value": 22743,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-10-01",
+      "value": 22715,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-11-01",
+      "value": 22661,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2023-12-01",
+      "value": 22643,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-01-01",
+      "value": 22668,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-02-01",
+      "value": 22658,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-03-01",
+      "value": 22631,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 22616,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-05-01",
+      "value": 22633,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-06-01",
+      "value": 22606,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 22584,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-08-01",
+      "value": 22544,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-09-01",
+      "value": 22525,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 22486,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-11-01",
+      "value": 22499,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2024-12-01",
+      "value": 22532,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 22480,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-02-01",
+      "value": 22473,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-03-01",
+      "value": 22457,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-04-01",
+      "value": 22470,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-05-01",
+      "value": 22450,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-06-01",
+      "value": 22419,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-07-01",
+      "value": 22403,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-08-01",
+      "value": 22375,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-09-01",
+      "value": 22359,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-10-01",
+      "value": 22335,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-11-01",
+      "value": 22391,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2025-12-01",
+      "value": 22372,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-01-01",
+      "value": 22408,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-02-01",
+      "value": 22412,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-03-01",
+      "value": 22440,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-04-01",
+      "value": 22460,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-05-01",
+      "value": 22466,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-06-01",
+      "value": 22502,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 22496,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-08-01",
+      "value": 22526,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-09-01",
+      "value": 22514,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-10-01",
+      "value": 22571,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-11-01",
+      "value": 22588,
+      "source": "https://fred.stlouisfed.org/series/USPBS",
+      "method": "fetch",
+      "recordedAt": "2026-12-27T04:45:44.800Z"
+    }
+  ]
+}

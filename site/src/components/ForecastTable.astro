@@ -1,0 +1,52 @@
+---
+import { type QuestionView, site } from "../lib/data.ts";
+import { href } from "../lib/url.ts";
+import { pct, fmtDate, categoryLabel, STATUS_LABEL } from "../lib/format.ts";
+import Sparkline from "./Sparkline.astro";
+import Delta from "./Delta.astro";
+interface Props { views: QuestionView[]; compact?: boolean; caption?: string }
+const { views, compact = false, caption } = Astro.props;
+const asOf = site().asOf;
+---
+<div class="table-wrap">
+  <table class="forecast-table">
+    {caption && <caption class="sr-only">{caption}</caption>}
+    <thead>
+      <tr>
+        <th scope="col">Question</th>
+        <th scope="col" class="n">Chance</th>
+        <th scope="col" class="n">7d</th>
+        {!compact && <th scope="col" class="n hide-sm">30d</th>}
+        <th scope="col" class="hide-sm">Trend</th>
+        <th scope="col" class="n hide-sm">Market</th>
+        {!compact && <th scope="col" class="n hide-sm">Resolves</th>}
+        {!compact && <th scope="col" class="hide-sm">Status</th>}
+      </tr>
+    </thead>
+    <tbody>
+      {views.map(v => {
+        const pts = v.hist.filter(h => h.kind !== "resolution").map(h => ({ date: h.date, value: h.p }));
+        if (!v.resolved && v.p != null && pts.length && asOf > pts.at(-1)!.date) pts.push({ date: asOf, value: v.p });
+        // Padded domain with a minimum 20-point span, so small moves are visible but not exaggerated.
+        const vs = pts.map(x => x.value), mid = vs.length ? (Math.min(...vs) + Math.max(...vs)) / 2 : 0.5;
+        const half = Math.max(0.1, vs.length ? (Math.max(...vs) - Math.min(...vs)) / 2 + 0.03 : 0.1);
+        const lo = Math.max(0, Math.min(mid - half, 1 - 2 * half)), dom: [number, number] = [lo, Math.min(1, lo + 2 * half)];
+        return (
+          <tr data-category={v.q.category} data-status={v.q.status} data-p={v.p ?? -1} data-d7={v.d7 ?? 0} data-res={v.q.resolution.date} data-id={v.q.id}>
+            <td class="q-title">
+              <span class="q-id">{v.q.id}</span>{!compact && <span class="muted" style="font-size:0.75rem"> · {categoryLabel(v.q.category)}</span>}<br />
+              <a href={href(`forecasts/${v.q.id}/`)}>{v.q.title}</a>
+            </td>
+            <td class="n" style="font-size:1.05rem;font-weight:650">{v.q.status === "open" ? pct(v.p) : STATUS_LABEL[v.q.status]}</td>
+            <td class="n"><Delta d={v.d7} /></td>
+            {!compact && <td class="n hide-sm"><Delta d={v.d30} /></td>}
+            <td class="hide-sm"><Sparkline points={pts} step domain={dom} width={compact ? 90 : 110} height={26} label={`${v.q.id} forecast history`} format={(x) => pct(x)} baseline={0.5} /></td>
+            <td class="n hide-sm muted">{v.marketP != null ? pct(v.marketP) : "–"}</td>
+            {!compact && <td class="n hide-sm muted">{fmtDate(v.q.resolution.date)}</td>}
+            {!compact && <td class="hide-sm"><span class={`status status-${v.q.status}`}>{STATUS_LABEL[v.q.status]}</span></td>}
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</div>

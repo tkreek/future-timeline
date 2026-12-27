@@ -1,0 +1,17 @@
+# Lock-date priors. Probabilities over time live in data/scenarios/history.json.
+scenarios:
+  - id: steady
+    name: Steady Compounding
+    summary: Rapid but continuous progress. Agents spread through knowledge work and the economy absorbs it unevenly. Capex keeps rising, power is the bottleneck, and the bubble debate never resolves.
+    prior: 0.55
+    narrativePath: scenarios/steady-compounding.md
+  - id: acceleration
+    name: Acceleration
+    summary: AI meaningfully speeds up AI research. Release cadence tightens, capabilities jump above trend, governments treat frontier AI as strategic, and US–China tension sharpens.
+    prior: 0.20
+    narrativePath: scenarios/acceleration.md
+  - id: turbulence
+    name: Turbulence
+    summary: Revenue falls short of capex, triggering a financing correction. Prominent incidents and AI-blamed layoffs feed a backlash. Progress continues, but the story sours.
+    prior: 0.25
+    narrativePath: scenarios/turbulence.md

@@ -1,0 +1,5 @@
+{ "id": 30333, "title": "Group post", "nr_forecasters": 50, "group_of_questions": { "id": 1, "questions": [
+  { "id": 30132, "label": "Before 2028", "type": "binary", "resolution": null,
+    "aggregations": { "recency_weighted": { "latest": { "centers": [0.12], "forecast_values": [0.88, 0.12] } } } },
+  { "id": 30133, "label": "Before 2030", "type": "binary", "resolution": null,
+    "aggregations": { "recency_weighted": { "latest": { "centers": [0.35] } } } } ] } }

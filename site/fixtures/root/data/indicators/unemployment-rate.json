@@ -1,0 +1,104 @@
+{
+  "id": "unemployment-rate",
+  "updatedAt": "2027-04-01T06:00:00Z",
+  "points": [
+    {
+      "date": "2026-01-01",
+      "value": 4.1,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-02-05T06:00:00Z"
+    },
+    {
+      "date": "2026-02-01",
+      "value": 4.16,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-03-08T06:00:00Z"
+    },
+    {
+      "date": "2026-03-01",
+      "value": 4.14,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-04-05T06:00:00Z"
+    },
+    {
+      "date": "2026-04-01",
+      "value": 4.19,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-05-06T06:00:00Z"
+    },
+    {
+      "date": "2026-05-01",
+      "value": 4.21,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-06-05T06:00:00Z"
+    },
+    {
+      "date": "2026-06-01",
+      "value": 4.23,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-07-06T06:00:00Z"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 4.3,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-08-05T06:00:00Z"
+    },
+    {
+      "date": "2026-08-01",
+      "value": 4.34,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-09-05T06:00:00Z"
+    },
+    {
+      "date": "2026-09-01",
+      "value": 4.41,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-10-06T06:00:00Z"
+    },
+    {
+      "date": "2026-10-01",
+      "value": 4.36,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-11-05T06:00:00Z"
+    },
+    {
+      "date": "2026-11-01",
+      "value": 4.47,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2026-12-06T06:00:00Z"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 4.44,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2027-01-05T06:00:00Z"
+    },
+    {
+      "date": "2027-01-01",
+      "value": 4.47,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2027-02-05T06:00:00Z"
+    },
+    {
+      "date": "2027-02-01",
+      "value": 4.56,
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "method": "fetch",
+      "recordedAt": "2027-03-08T06:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:/hiring-lab/job_postings_tracker/commits/master</id>
+  <link type="text/html" rel="alternate" href="https://github.com/hiring-lab/job_postings_tracker/commits/master"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/hiring-lab/job_postings_tracker/commits/master.atom"/>
+  <title>Recent Commits to job_postings_tracker:master</title>
+  <updated>2026-12-11T21:58:53Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Grit::Commit/783e77fd9dde68e3144043dbc051fd327e05fe4c</id>
+    <link type="text/html" rel="alternate" href="https://github.com/hiring-lab/job_postings_tracker/commit/783e77fd9dde68e3144043dbc051fd327e05fe4c"/>
+    <title>
+        Merge pull request #190 from hiring-lab/2026-12-11-update
+    </title>
+    <updated>2026-12-11T21:58:53Z</updated>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/0?s=30&amp;v=4"/>
+    <author>
+      <name>example-user</name>
+      <uri>https://github.com/example-user</uri>
+    </author>
+    <content type="html">
+      &lt;pre style=&#39;white-space:pre-wrap;width:81ex&#39;&gt;Merge pull request #190 from hiring-lab/2026-12-11-update
+
+data update&lt;/pre&gt;
+    </content>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Grit::Commit/f3af731060673a4f4f4647e371dda8da31c2abdf</id>
+    <link type="text/html" rel="alternate" href="https://github.com/hiring-lab/job_postings_tracker/commit/f3af731060673a4f4f4647e371dda8da31c2abdf"/>
+    <title>
+        data update
+    </title>
+    <updated>2026-12-11T20:29:11Z</updated>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/0?s=30&amp;v=4"/>
+    <author>
+      <name>example-user</name>
+      <uri>https://github.com/example-user</uri>
+    </author>
+    <content type="html">
+      &lt;pre style=&#39;white-space:pre-wrap;width:81ex&#39;&gt;data update&lt;/pre&gt;
+    </content>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Grit::Commit/d876002488b4497a50c3cc0a2912da53acc023ae</id>
+    <link type="text/html" rel="alternate" href="https://github.com/hiring-lab/job_postings_tracker/commit/d876002488b4497a50c3cc0a2912da53acc023ae"/>
+    <title>
+        Merge pull request #189 from hiring-lab/2026-11-17-update
+    </title>
+    <updated>2026-11-17T23:15:49Z</updated>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/0?s=30&amp;v=4"/>
+    <author>
+      <name>example-user</name>
+      <uri>https://github.com/example-user</uri>
+    </author>
+    <content type="html">
+      &lt;pre style=&#39;white-space:pre-wrap;width:81ex&#39;&gt;Merge pull request #189 from hiring-lab/2026-11-17-update
+
+data update&lt;/pre&gt;
+    </content>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Grit::Commit/404fb7e20b26d7db80188d1c278e748a0c54da8e</id>
+    <link type="text/html" rel="alternate" href="https://github.com/hiring-lab/job_postings_tracker/commit/404fb7e20b26d7db80188d1c278e748a0c54da8e"/>
+    <title>
+        data update
+    </title>
+    <updated>2026-11-17T21:00:12Z</updated>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/0?s=30&amp;v=4"/>
+    <author>
+      <name>example-user</name>
+      <uri>https://github.com/example-user</uri>
+    </author>
+    <content type="html">
+      &lt;pre style=&#39;white-space:pre-wrap;width:81ex&#39;&gt;data update&lt;/pre&gt;
+    </content>
+  </entry>
+  </feed>

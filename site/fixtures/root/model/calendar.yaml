@@ -1,0 +1,60 @@
+releases:
+  - date: 2027-03-26
+    name: Census BTOS (biweekly)
+    source: Census
+    url: https://www.census.gov/hfp/btos/data
+    indicators:
+      - btos-ai-use
+    questions:
+      - Q006
+  - date: 2027-04-02
+    name: Employment Situation (Mar 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/empsit.toc.htm
+    indicators:
+      - unemployment-rate
+      - info-employment-yoy
+    questions:
+      - Q007
+      - Q008
+  - date: 2027-04-09
+    name: Census BTOS (biweekly)
+    source: Census
+    url: https://www.census.gov/hfp/btos/data
+    indicators:
+      - btos-ai-use
+    questions:
+      - Q006
+  - date: 2027-04-13
+    name: Consumer Price Index (Mar 2027)
+    source: BLS
+    url: https://www.bls.gov/cpi/
+    indicators:
+      - electricity-cpi-yoy
+    questions: []
+  - date: 2027-04-15
+    name: Indeed Hiring Lab postings update
+    source: Indeed
+    url: https://github.com/hiring-lab/job_postings_tracker
+    indicators:
+      - indeed-software-postings
+    questions:
+      - Q013
+  - date: 2027-04-28
+    name: Alphabet, Microsoft and Meta Q1 earnings
+    source: Company filings
+    url: https://www.sec.gov/edgar/search/
+    indicators:
+      - hyperscaler-capex
+    questions:
+      - Q002
+  - date: 2027-05-07
+    name: Employment Situation (Apr 2027)
+    source: BLS
+    url: https://www.bls.gov/news.release/empsit.toc.htm
+    indicators:
+      - unemployment-rate
+      - info-employment-yoy
+    questions:
+      - Q007
+      - Q008

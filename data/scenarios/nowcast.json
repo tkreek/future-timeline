@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T16:04:01.804Z",
+  "official": {
+    "steady": 0.55,
+    "acceleration": 0.2,
+    "turbulence": 0.25
+  },
+  "provisional": {
+    "steady": 0.55,
+    "acceleration": 0.2,
+    "turbulence": 0.25
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "official": 0.446,
+      "provisional": 0.446
+    },
+    {
+      "id": "Q002",
+      "official": 0.8605,
+      "provisional": 0.8605
+    },
+    {
+      "id": "Q003",
+      "official": 0.2765,
+      "provisional": 0.2765
+    },
+    {
+      "id": "Q004",
+      "official": 0.636,
+      "provisional": 0.636
+    },
+    {
+      "id": "Q005",
+      "official": 0.365,
+      "provisional": 0.365
+    },
+    {
+      "id": "Q006",
+      "official": 0.081,
+      "provisional": 0.081
+    },
+    {
+      "id": "Q007",
+      "official": 0.1,
+      "provisional": 0.1
+    },
+    {
+      "id": "Q008",
+      "official": 0.1655,
+      "provisional": 0.1655
+    },
+    {
+      "id": "Q009",
+      "official": 0.374,
+      "provisional": 0.374
+    },
+    {
+      "id": "Q010",
+      "official": 0.068,
+      "provisional": 0.068
+    },
+    {
+      "id": "Q011",
+      "official": 0.479,
+      "provisional": 0.479
+    },
+    {
+      "id": "Q012",
+      "official": 0.579,
+      "provisional": 0.579
+    },
+    {
+      "id": "Q013",
+      "official": 0.1465,
+      "provisional": 0.1465
+    },
+    {
+      "id": "Q014",
+      "official": 0.2035,
+      "provisional": 0.2035
+    },
+    {
+      "id": "Q015",
+      "official": 0.3475,
+      "provisional": 0.3475
+    },
+    {
+      "id": "Q016",
+      "official": 0.0295,
+      "provisional": 0.0295
+    },
+    {
+      "id": "Q017",
+      "official": 0.546,
+      "provisional": 0.546
+    },
+    {
+      "id": "Q018",
+      "official": 0.7275,
+      "provisional": 0.7275
+    },
+    {
+      "id": "Q019",
+      "official": 0.411,
+      "provisional": 0.411
+    },
+    {
+      "id": "Q020",
+      "official": 0.2245,
+      "provisional": 0.2245
+    },
+    {
+      "id": "Q021",
+      "official": 0.314,
+      "provisional": 0.314
+    },
+    {
+      "id": "Q022",
+      "official": 0.512,
+      "provisional": 0.512
+    },
+    {
+      "id": "Q023",
+      "official": 0.558,
+      "provisional": 0.558
+    },
+    {
+      "id": "Q024",
+      "official": 0.345,
+      "provisional": 0.345
+    },
+    {
+      "id": "Q025",
+      "official": 0.506,
+      "provisional": 0.506
+    },
+    {
+      "id": "Q027",
+      "official": 0.3115,
+      "provisional": 0.3115
+    },
+    {
+      "id": "Q028",
+      "official": 0.2075,
+      "provisional": 0.2075
+    },
+    {
+      "id": "Q029",
+      "official": 0.3825,
+      "provisional": 0.3825
+    },
+    {
+      "id": "Q030",
+      "official": 0.5305,
+      "provisional": 0.5305
+    },
+    {
+      "id": "Q031",
+      "official": 0.1985,
+      "provisional": 0.1985
+    },
+    {
+      "id": "Q032",
+      "official": 0.1215,
+      "provisional": 0.1215
+    },
+    {
+      "id": "Q033",
+      "official": 0.4575,
+      "provisional": 0.4575
+    },
+    {
+      "id": "Q034",
+      "official": 0.435,
+      "provisional": 0.435
+    },
+    {
+      "id": "Q035",
+      "official": 0.4235,
+      "provisional": 0.4235
+    },
+    {
+      "id": "Q036",
+      "official": 0.475,
+      "provisional": 0.475
+    },
+    {
+      "id": "Q037",
+      "official": 0.1925,
+      "provisional": 0.1925
+    },
+    {
+      "id": "Q038",
+      "official": 0.5665,
+      "provisional": 0.5665
+    },
+    {
+      "id": "Q039",
+      "official": 0.54,
+      "provisional": 0.54
+    },
+    {
+      "id": "Q041",
+      "official": 0.506,
+      "provisional": 0.506
+    },
+    {
+      "id": "Q043",
+      "official": 0.565,
+      "provisional": 0.565
+    },
+    {
+      "id": "Q044",
+      "official": 0.8025,
+      "provisional": 0.8025
+    },
+    {
+      "id": "Q046",
+      "official": 0.7775,
+      "provisional": 0.7775
+    },
+    {
+      "id": "Q026",
+      "official": 0.723,
+      "provisional": 0.723
+    },
+    {
+      "id": "Q040",
+      "official": 0.1835,
+      "provisional": 0.1835
+    },
+    {
+      "id": "Q042",
+      "official": 0.474,
+      "provisional": 0.474
+    },
+    {
+      "id": "Q045",
+      "official": 0.4135,
+      "provisional": 0.4135
+    },
+    {
+      "id": "Q047",
+      "official": 0.17,
+      "provisional": 0.17
+    },
+    {
+      "id": "Q048",
+      "official": 0.2685,
+      "provisional": 0.2685
+    },
+    {
+      "id": "Q049",
+      "official": 0.209,
+      "provisional": 0.209
+    },
+    {
+      "id": "Q050",
+      "official": 0.435,
+      "provisional": 0.435
+    },
+    {
+      "id": "Q051",
+      "official": 0.4525,
+      "provisional": 0.4525
+    },
+    {
+      "id": "Q052",
+      "official": 0.5325,
+      "provisional": 0.5325
+    },
+    {
+      "id": "Q053",
+      "official": 0.54,
+      "provisional": 0.54
+    },
+    {
+      "id": "Q054",
+      "official": 0.2485,
+      "provisional": 0.2485
+    },
+    {
+      "id": "Q055",
+      "official": 0.3325,
+      "provisional": 0.3325
+    }
+  ],
+  "indicatorStatus": [
+    {
+      "indicatorId": "metr-time-horizon",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "eci-frontier",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "eci-open-weight-gap",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "gdpval-best",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "epoch-largest-training-run",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "electricity-cpi-yoy",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 3.7359,
+        "source": "https://fred.stlouisfed.org/series/CUSR0000SEHF01",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": -0.005,
+        "acceleration": -0.005,
+        "turbulence": -0.005
+      }
+    },
+    {
+      "indicatorId": "unemployment-rate",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 4,
+        "source": "https://fred.stlouisfed.org/series/UNRATE",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "information-employment",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 2739,
+        "source": "https://fred.stlouisfed.org/series/USINFO",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "pbs-employment",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 22588,
+        "source": "https://fred.stlouisfed.org/series/USPBS",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "computer-systems-design-employment",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 2351.1,
+        "source": "https://fred.stlouisfed.org/series/CES6054150001",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "information-job-openings-rate",
+      "latest": {
+        "date": "2026-10-01",
+        "value": 3,
+        "source": "https://fred.stlouisfed.org/series/JTU5100JOR",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "pbs-quits-rate",
+      "latest": {
+        "date": "2026-10-01",
+        "value": 2.2,
+        "source": "https://fred.stlouisfed.org/series/JTS540099QUR",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "bachelors-unemployment-rate",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 2.4,
+        "source": "https://fred.stlouisfed.org/series/LNS14027662",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "indeed-software-dev-postings",
+      "latest": {
+        "date": "2026-12-04",
+        "value": 81.95,
+        "source": "https://github.com/hiring-lab/job_postings_tracker",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "indeed-total-postings",
+      "latest": {
+        "date": "2026-12-04",
+        "value": 107.13,
+        "source": "https://github.com/hiring-lab/job_postings_tracker",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "challenger-ai-job-cuts-ytd",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "nyfed-recent-grad-unemployment",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "labor-share",
+      "latest": {
+        "date": "2026-07-01",
+        "value": 93.279,
+        "source": "https://fred.stlouisfed.org/series/PRS85006173",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "productivity-yoy",
+      "latest": {
+        "date": "2026-07-01",
+        "value": 2.3882,
+        "source": "https://fred.stlouisfed.org/series/OPHNFB",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": -0.004,
+        "acceleration": -0.004,
+        "turbulence": -0.004
+      }
+    },
+    {
+      "indicatorId": "nasdaq-100",
+      "latest": {
+        "date": "2026-12-24",
+        "value": 28003.51,
+        "source": "https://fred.stlouisfed.org/series/NASDAQ100",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "hy-credit-spread",
+      "latest": {
+        "date": "2026-12-23",
+        "value": 3.55,
+        "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "hyperscaler-capex",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "ai-lab-revenue-run-rate",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "btos-ai-use-rate",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "chatgpt-weekly-users",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "pew-ai-concern",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "state-ai-bills-enacted",
+      "zScores": {}
+    },
+    {
+      "indicatorId": "sf-rent-yoy",
+      "latest": {
+        "date": "2026-11-01",
+        "value": 12.7005,
+        "source": "https://www.zillow.com/research/data/",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "sf-home-price-yoy",
+      "latest": {
+        "date": "2026-09-01",
+        "value": 3.7102,
+        "source": "https://fred.stlouisfed.org/series/SFXRSA",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    },
+    {
+      "indicatorId": "mortgage-rate-30y",
+      "latest": {
+        "date": "2026-12-24",
+        "value": 7.21,
+        "source": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+        "method": "fetch",
+        "recordedAt": "2026-12-27T04:45:44.800Z"
+      },
+      "closestScenario": "steady",
+      "zScores": {
+        "steady": 0,
+        "acceleration": 0,
+        "turbulence": 0
+      }
+    }
+  ]
+}

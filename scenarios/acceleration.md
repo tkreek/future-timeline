@@ -8,6 +8,8 @@
 - At least one AI-originated scientific breakthrough is widely acknowledged.
 - Serious proposals for international compute governance are on the table.
 
+**Physical constraint.** 2027 compute is mostly locked in already, so this acceleration is *software-only*: the gains come from algorithms on fixed hardware. Turning it into a lasting physical lead needs power, fabs, and robots, which take years. See [physical bottlenecks](../deep-dives/physical-bottlenecks.md).
+
 **Key drivers.** Automated AI R&D, a gap that compounds between the top labs and everyone else, rising compute.
 
 **Signposts.** A sudden shortening of release intervals; labs reporting multiplied researcher productivity; jumps in the METR time horizon above trend.

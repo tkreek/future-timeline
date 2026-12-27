@@ -1,0 +1,36 @@
+{
+  "id": "zg7xJ5ZkJJ4wJPJDPjWO",
+  "creatorId": "SPzJ51CkHAUDH0kQ9XrPrVuPBfZ2",
+  "creatorUsername": "ScottAlexander",
+  "creatorName": "Scott Alexander",
+  "createdTime": 1676932264244,
+  "creatorAvatarUrl": "https://lh3.googleusercontent.com/a/AATXAJwBTuc9HH2ol7466asmjnFco0Z6LioKnIYqdNEn=s96-c",
+  "closeTime": 1830412740000,
+  "question": "By 2028, will there be a visible break in trend line on US GDP, GDP per capita, unemployment, or productivity, which most economists attribute directly to the effects of AI?",
+  "slug": "by-2028-will-there-be-a-visible-bre",
+  "url": "https://manifold.markets/ScottAlexander/by-2028-will-there-be-a-visible-bre",
+  "pool": {
+    "NO": 5360.837970227538,
+    "YES": 4679.136898383977
+  },
+  "probability": 0.3487096338089931,
+  "p": 0.3184893973298936,
+  "totalLiquidity": 5260,
+  "outcomeType": "BINARY",
+  "mechanism": "cpmm-1",
+  "volume": 747915.3371788438,
+  "volume24Hours": 100,
+  "isResolved": false,
+  "uniqueBettorCount": 679,
+  "lastUpdatedTime": 1798315625809,
+  "lastBetTime": 1798315625809,
+  "lastCommentTime": 1798255113565,
+  "token": "MANA",
+  "groupSlugs": [
+    "ai",
+    "acx",
+    "economics-default",
+    "scott-alexanders-5-year-predictions",
+    "global-macro"
+  ]
+}

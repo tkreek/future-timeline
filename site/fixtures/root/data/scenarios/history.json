@@ -1,0 +1,349 @@
+[
+  {
+    "date": "2027-01-03",
+    "kind": "prior",
+    "probs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "drivers": [],
+    "note": "Lock-date prior."
+  },
+  {
+    "date": "2027-01-10",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.55,
+      "acceleration": 0.2,
+      "turbulence": 0.25
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.498,
+          "acceleration": -0.67,
+          "turbulence": -1.741
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.498,
+          "acceleration": -0.523,
+          "turbulence": -0.843
+        }
+      }
+    ],
+    "note": "METR measurement above the Steady band nudges Acceleration up."
+  },
+  {
+    "date": "2027-01-17",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.54,
+      "acceleration": 0.212,
+      "turbulence": 0.248
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.806,
+          "acceleration": -0.581,
+          "turbulence": -1.784
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.474,
+          "acceleration": -0.77,
+          "turbulence": -0.669
+        }
+      }
+    ],
+    "note": "Quiet week; labor data in line with Steady."
+  },
+  {
+    "date": "2027-01-24",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.545,
+      "acceleration": 0.216,
+      "turbulence": 0.239
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.601,
+          "acceleration": -0.413,
+          "turbulence": -1.103
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.514,
+          "acceleration": -0.736,
+          "turbulence": -0.616
+        }
+      }
+    ],
+    "note": "Capex guidance raised at Q4 earnings; Turbulence down slightly."
+  },
+  {
+    "date": "2027-01-31",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.533,
+      "acceleration": 0.231,
+      "turbulence": 0.236
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.521,
+          "acceleration": -0.234,
+          "turbulence": -1.083
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.372,
+          "acceleration": -0.623,
+          "turbulence": -0.652
+        }
+      }
+    ],
+    "note": "Unemployment ticked up; small Turbulence gain."
+  },
+  {
+    "date": "2027-02-07",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.529,
+      "acceleration": 0.237,
+      "turbulence": 0.234
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.935,
+          "acceleration": -0.588,
+          "turbulence": -1.732
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.361,
+          "acceleration": -0.654,
+          "turbulence": -0.652
+        }
+      }
+    ],
+    "note": "Nasdaq rally and strong lab revenue reports favour Steady."
+  },
+  {
+    "date": "2027-02-14",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.539,
+      "acceleration": 0.233,
+      "turbulence": 0.228
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -1.354,
+          "acceleration": -0.204,
+          "turbulence": -1.688
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.53,
+          "acceleration": -0.521,
+          "turbulence": -0.928
+        }
+      }
+    ],
+    "note": "New frontier release well above trend; Acceleration +2pp."
+  },
+  {
+    "date": "2027-02-21",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.524,
+      "acceleration": 0.253,
+      "turbulence": 0.223
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.653,
+          "acceleration": -0.553,
+          "turbulence": -1.986
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.364,
+          "acceleration": -0.705,
+          "turbulence": -0.825
+        }
+      }
+    ],
+    "note": "Software postings fell again; mixed signal."
+  },
+  {
+    "date": "2027-02-28",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.516,
+      "acceleration": 0.263,
+      "turbulence": 0.221
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -1.318,
+          "acceleration": -0.288,
+          "turbulence": -1.974
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.434,
+          "acceleration": -0.642,
+          "turbulence": -0.858
+        }
+      }
+    ],
+    "note": "Little new data; minor drift."
+  },
+  {
+    "date": "2027-03-07",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.52,
+      "acceleration": 0.265,
+      "turbulence": 0.215
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.987,
+          "acceleration": -0.386,
+          "turbulence": -1.749
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.509,
+          "acceleration": -0.657,
+          "turbulence": -0.621
+        }
+      }
+    ],
+    "note": "Second METR result in a row above trend."
+  },
+  {
+    "date": "2027-03-14",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.51,
+      "acceleration": 0.279,
+      "turbulence": 0.211
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.405,
+          "acceleration": -0.661,
+          "turbulence": -1.266
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.367,
+          "acceleration": -0.734,
+          "turbulence": -0.893
+        }
+      }
+    ],
+    "note": "Electricity CPI cooler than expected; Acceleration band less consistent."
+  },
+  {
+    "date": "2027-03-21",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.504,
+      "acceleration": 0.288,
+      "turbulence": 0.208
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -0.898,
+          "acceleration": -0.65,
+          "turbulence": -1.491
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.498,
+          "acceleration": -0.757,
+          "turbulence": -0.674
+        }
+      }
+    ],
+    "note": "Q1 closes with Acceleration at its high for the year."
+  },
+  {
+    "date": "2027-03-28",
+    "kind": "weekly",
+    "probs": {
+      "steady": 0.507,
+      "acceleration": 0.292,
+      "turbulence": 0.201
+    },
+    "drivers": [
+      {
+        "indicatorId": "metr-horizon-50",
+        "logLikelihoods": {
+          "steady": -1.249,
+          "acceleration": -0.621,
+          "turbulence": -1.121
+        }
+      },
+      {
+        "indicatorId": "unemployment-rate",
+        "logLikelihoods": {
+          "steady": -0.462,
+          "acceleration": -0.71,
+          "turbulence": -0.719
+        }
+      }
+    ],
+    "note": "Steady holds; credit spreads calm."
+  }
+]

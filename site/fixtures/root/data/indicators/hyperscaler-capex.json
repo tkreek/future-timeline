@@ -1,0 +1,55 @@
+{
+  "id": "hyperscaler-capex",
+  "updatedAt": "2027-04-01T06:00:00Z",
+  "points": [
+    {
+      "date": "2025-07-01",
+      "value": 92,
+      "source": "https://www.sec.gov/edgar/search/",
+      "method": "manual",
+      "recordedAt": "2025-09-14T06:00:00Z"
+    },
+    {
+      "date": "2025-10-01",
+      "value": 97,
+      "source": "https://www.sec.gov/edgar/search/",
+      "method": "manual",
+      "recordedAt": "2025-12-15T06:00:00Z"
+    },
+    {
+      "date": "2026-01-01",
+      "value": 103,
+      "source": "https://www.sec.gov/edgar/search/",
+      "method": "manual",
+      "recordedAt": "2026-03-17T06:00:00Z"
+    },
+    {
+      "date": "2026-04-01",
+      "value": 110,
+      "source": "https://www.sec.gov/edgar/search/",
+      "method": "manual",
+      "recordedAt": "2026-06-15T06:00:00Z"
+    },
+    {
+      "date": "2026-07-01",
+      "value": 119,
+      "source": "https://www.sec.gov/edgar/search/",
+      "method": "manual",
+      "recordedAt": "2026-09-14T06:00:00Z"
+    },
+    {
+      "date": "2026-10-01",
+      "value": 128,
+      "source": "https://www.sec.gov/edgar/search/",
+      "method": "manual",
+      "recordedAt": "2026-12-15T06:00:00Z"
+    },
+    {
+      "date": "2027-01-01",
+      "value": 137,
+      "source": "https://www.sec.gov/edgar/search/",
+      "method": "manual",
+      "recordedAt": "2027-03-17T06:00:00Z"
+    }
+  ]
+}
