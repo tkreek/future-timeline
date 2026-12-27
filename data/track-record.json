@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-27T18:03:59.625Z",
+  "resolvedCount": 0,
+  "brier": {
+    "model": null,
+    "noChangeBaseline": null,
+    "markets": null
+  },
+  "calibration": [
+    {
+      "bin": "0.0-0.1",
+      "predicted": 0.05,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.1-0.2",
+      "predicted": 0.15,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.2-0.3",
+      "predicted": 0.25,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.3-0.4",
+      "predicted": 0.35,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.4-0.5",
+      "predicted": 0.45,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.5-0.6",
+      "predicted": 0.55,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.6-0.7",
+      "predicted": 0.65,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.7-0.8",
+      "predicted": 0.75,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.8-0.9",
+      "predicted": 0.85,
+      "observed": null,
+      "n": 0
+    },
+    {
+      "bin": "0.9-1.0",
+      "predicted": 0.95,
+      "observed": null,
+      "n": 0
+    }
+  ],
+  "perQuestion": []
+}
