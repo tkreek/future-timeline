@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T07:10:13.940Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:03:45.004Z",
   "official": {
     "steady": 0.55,
     "acceleration": 0.2,
     "turbulence": 0.25
   },
   "provisional": {
-    "steady": 0.55,
-    "acceleration": 0.2,
-    "turbulence": 0.25
+    "steady": 0.549987,
+    "acceleration": 0.199957,
+    "turbulence": 0.250056
   },
   "questions": [
     {
@@ -512,33 +512,33 @@
     {
       "indicatorId": "nasdaq-100",
       "latest": {
-        "date": "2026-12-24",
-        "value": 28003.51,
+        "date": "2026-12-28",
+        "value": 27924.63,
         "source": "https://fred.stlouisfed.org/series/NASDAQ100",
         "method": "fetch",
-        "recordedAt": "2026-12-27T04:45:44.800Z"
+        "recordedAt": "2026-12-29T07:00:23.542Z"
       },
-      "closestScenario": "steady",
+      "closestScenario": "turbulence",
       "zScores": {
-        "steady": 0,
-        "acceleration": 0,
-        "turbulence": 0
+        "steady": -0.072,
+        "acceleration": -0.088,
+        "turbulence": 0.005
       }
     },
     {
       "indicatorId": "hy-credit-spread",
       "latest": {
-        "date": "2026-12-23",
-        "value": 3.55,
+        "date": "2026-12-24",
+        "value": 3.53,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "method": "fetch",
-        "recordedAt": "2026-12-27T04:45:44.800Z"
+        "recordedAt": "2026-12-29T07:00:23.542Z"
       },
-      "closestScenario": "steady",
+      "closestScenario": "acceleration",
       "zScores": {
-        "steady": 0,
-        "acceleration": 0,
-        "turbulence": 0
+        "steady": -0.067,
+        "acceleration": -0.064,
+        "turbulence": -0.085
       }
     },
     {
