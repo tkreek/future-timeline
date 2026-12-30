@@ -1,6 +1,6 @@
 {
   "id": "nasdaq-100",
-  "updatedAt": "2026-12-29T07:00:23.542Z",
+  "updatedAt": "2026-12-30T07:00:41.165Z",
   "points": [
     {
       "date": "2019-01-04",
@@ -2922,11 +2922,11 @@
       "recordedAt": "2026-12-27T04:45:44.800Z"
     },
     {
-      "date": "2026-12-28",
-      "value": 27924.63,
+      "date": "2026-12-29",
+      "value": 27755.77,
       "source": "https://fred.stlouisfed.org/series/NASDAQ100",
       "method": "fetch",
-      "recordedAt": "2026-12-29T07:00:23.542Z"
+      "recordedAt": "2026-12-30T07:00:41.165Z"
     }
   ]
 }

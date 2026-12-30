@@ -1,10 +1,577 @@
 [
   {
-    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-    "title": "AI Is Making Everything Sound the Same",
+    "url": "https://www.techmeme.com/261230/p6",
+    "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Financial Times : Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center — Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261230/p5",
+    "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain (Reuters)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Reuters : China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt Taiwan's chip supply chain — China accused Taiwan on Wednesday of betraying its own interests for a US export-control bill aimed at restricting Beijing's…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "title": "Beating Neural Nets with Code",
+    "source": "Hacker News front page",
+    "published": "2026-12-30",
+    "snippet": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 6 # Comments: 0",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261230/p4",
+    "title": "Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "The Information : Filings: Oracle is borrowing $15.7B from Broadcom; sources: Oracle intends to buy OpenAI's custom Jalape&ntilde;o data center chips developed with Broadcom — Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips …",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261230/p3",
+    "title": "Singapore faces a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in its digitally advanced economy (Bloomberg)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Bloomberg : Singapore faces a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in its digitally advanced economy — Singapore is reeling from a wave of cyberattacks that have compromised the personal data of millions of people …",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261230/p2",
+    "title": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Cristina Criddle / Financial Times : The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far — Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261230/p1",
+    "title": "South Korea's FTC blocks Naver's acquisition of Dunamu, owner of Upbit, the country's largest crypto exchange, over concerns the deal would restrict competition (Bloomberg)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Bloomberg : South Korea's FTC blocks Naver's acquisition of Dunamu, owner of Upbit, the country's largest crypto exchange, over concerns the deal would restrict competition — South Korean regulators blocked internet conglomerate Naver Corp.'s acquisition of the country's largest cryptocurrency…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b",
+    "title": "Five simple ways to reset your finances in 2027",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b",
+    "title": "How software groups are gearing up for the AI era",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080",
+    "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471",
+    "title": "German electricity grid faces hostile attacks ‘every day’",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "Head of country’s largest power network warns that state actors are ‘probably’ behind the incidents",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
+    "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
+    "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
+    "title": "Data centres are the Mundaneums of the modern age",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/cd318e85-7b73-43de-a0fa-a0ad6d8903f4",
+    "title": "What next for tech in 2027?",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-30",
+    "snippet": "Losing control of AI, humanoid robots, and data centres in space",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p28",
+    "title": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Meir Orbach / CTech : Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M — The deal brings approximately 100 employees into Entrust, where they will lead a new business unit focused on securing…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "source": "Hacker News front page",
+    "published": "2026-12-30",
+    "snippet": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 163 # Comments: 64",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.assemblee-nationale.fr/",
+    "title": "France's National Assembly website defaced",
+    "source": "Hacker News front page",
+    "published": "2026-12-30",
+    "snippet": "Article URL: https://www.assemblee-nationale.fr/ Comments URL: https://news.ycombinator.com/item?id=51114179 Points: 104 # Comments: 20",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "source": "Hacker News front page",
+    "published": "2026-12-30",
+    "snippet": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 77 # Comments: 77",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p27",
+    "title": "A federal judge rules Trump Media's Truth API, which sells \"real-time\" access to Trump's Truth Social posts, likely violates the First and Fifth amendments (Todd Spangler/Variety)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Todd Spangler / Variety : A federal judge rules Trump Media's Truth API, which sells “real-time” access to Trump's Truth Social posts, likely violates the First and Fifth amendments — Trump Media & Technology Group's service selling “real-time” access to posts on Truth Social — including messages …",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "title": "Jarvis",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-30",
+    "snippet": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+    "feedId": "simon-willison",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "title": "Quoting Amos Wenger",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-30",
+    "snippet": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of…",
+    "feedId": "simon-willison",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p26",
+    "title": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Jason Farago / New York Times : How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution — Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly:…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "title": "ChatGPT is not your friend",
+    "source": "Hacker News front page",
+    "published": "2026-12-30",
+    "snippet": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 168 # Comments: 181",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p25",
+    "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "The Information : Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed — Last year, two chip smugglers in China got an unusual pitch from an overseas seller. The seller claimed to have Nvidia…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p24",
+    "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
+    "source": "Techmeme",
+    "published": "2026-12-30",
+    "snippet": "Laura Bratton / The Information : Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies — Anthropic is already under fire from some users over limits it introduced with its newest AI model.",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "source": "TechCrunch AI",
+    "published": "2026-12-30",
+    "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p23",
+    "title": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
+    "source": "Techmeme",
+    "published": "2026-12-29",
+    "snippet": "Patrick Wardle / Objective-See's Blog : An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware — Reverse engineering Claude Desktop's anti-fraud code on macOS … Background — Over the holidays, a…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
     "source": "Hacker News front page",
     "published": "2026-12-29",
-    "snippet": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 24 # Comments: 4",
+    "snippet": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 237 # Comments: 22",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "source": "TechCrunch AI",
+    "published": "2026-12-29",
+    "snippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9",
+    "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-29",
+    "snippet": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p22",
+    "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+    "source": "Techmeme",
+    "published": "2026-12-29",
+    "snippet": "Financial Times : Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be “hard” to recreate from the stolen copies — A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p21",
+    "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+    "source": "Techmeme",
+    "published": "2026-12-29",
+    "snippet": "Jeffrey Kampman / Tom's Hardware : China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability — Moore Threads throws down with the most VRAM of any consumer GPU. … Chinese GPU and AI accelerator…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "title": "Why is everyone making the same game?",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 470 # Comments: 333",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261229/p20",
+    "title": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
+    "source": "Techmeme",
+    "published": "2026-12-29",
+    "snippet": "Douglas Gillison / Reuters : A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures — A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the trading platforms…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "title": "2026 Interconnects year in review",
+    "source": "Interconnects (Nathan Lambert)",
+    "published": "2026-12-29",
+    "snippet": "Four years writing every week about AI.",
+    "feedId": "interconnects",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://boppreh.com/strings",
+    "title": "String operations are evil",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 142 # Comments: 71",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "title": "Ask HN: Best short but information dense books?",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short…",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "title": "Datasette video advent calendar retrospective",
+    "source": "Simon Willison's Weblog",
+    "published": "2026-12-29",
+    "snippet": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.…",
+    "feedId": "simon-willison",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 216 # Comments: 35",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "source": "TechCrunch AI",
+    "published": "2026-12-29",
+    "snippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+    "title": "5.4M Solar Panels",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 105 # Comments: 49",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 992 # Comments: 408",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 195 # Comments: 100",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://pentester.ca/blog/troomi",
+    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 160 # Comments: 57",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54",
+    "title": "FBI investigates theft of Google’s state of the art AI model",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-29",
+    "snippet": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "source": "Federal Reserve Board press releases",
+    "published": "2026-12-29",
+    "snippet": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "feedId": "fed-press",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+    "title": "Monthly Roundup #49: December 2026",
+    "source": "Don't Worry About the Vase (Zvi Mowshowitz)",
+    "published": "2026-12-29",
+    "snippet": "There will always be one day a month that is not about AI.",
+    "feedId": "zvi",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c",
+    "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-29",
+    "snippet": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
+    "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-29",
+    "snippet": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://theblazehen.github.io/texfont/",
+    "title": "TexFont: A font that typesets LaTeX",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://theblazehen.github.io/texfont/ Comments URL: https://news.ycombinator.com/item?id=51106701 Points: 98 # Comments: 13",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 270 # Comments: 33",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229",
+    "title": "House Dems summon AI CEOs for hearing",
+    "source": "Politico Technology",
+    "published": "2026-12-29",
+    "snippet": "CEOs from Anthropic, OpenAI, SpaceX, Meta and Google are expected to testify early in the new Congress.",
+    "feedId": "politico-tech",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://380kv.eu/",
+    "title": "Europe's Electricity, Live",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 669 # Comments: 277",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 258 # Comments: 33",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "source": "TechCrunch AI",
+    "published": "2026-12-29",
+    "snippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://github.com/simeronAI/marlin",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 498 # Comments: 126",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "source": "TechCrunch AI",
+    "published": "2026-12-29",
+    "snippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "title": "The next wave of software innovation will come from removing layers",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 221 # Comments: 117",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "title": "The latest AI news we announced in December 2026",
+    "source": "Google AI (The Keyword)",
+    "published": "2026-12-29",
+    "snippet": "Here are Google’s latest AI updates from December 2026",
+    "feedId": "google-ai-blog",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "title": "60 of our biggest announcements in 2026",
+    "source": "Google AI (The Keyword)",
+    "published": "2026-12-29",
+    "snippet": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "feedId": "google-ai-blog",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+    "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+    "source": "EIA Today in Energy",
+    "published": "2026-12-29",
+    "snippet": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and…",
+    "feedId": "eia-today-in-energy",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 231 # Comments: 120",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://facebookresearch.github.io/DeFormer/",
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "source": "Hacker News front page",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 28 # Comments: 4",
     "feedId": "hn-frontpage",
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
@@ -18,57 +585,12 @@
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
-    "url": "https://www.ft.com/content/39c523f4-5ba6-4e07-bb97-d0bd411aa628",
-    "title": "Year in a word: Hyperscaler",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-29",
-    "snippet": "Markets are hyperventilating about data centre spending plans",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://emeraldbook.org/news/dec-2526-2/",
-    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "url": "https://inference.coop/",
+    "title": "Inference Cooperative",
     "source": "Hacker News front page",
     "published": "2026-12-29",
-    "snippet": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 231 # Comments: 120",
+    "snippet": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 68 # Comments: 11",
     "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-    "title": "Gratitude in the Time of Private Equity",
-    "source": "Hacker News front page",
-    "published": "2026-12-29",
-    "snippet": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 37 # Comments: 6",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p24",
-    "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
-    "source": "Techmeme",
-    "published": "2026-12-29",
-    "snippet": "Kane Wu / Reuters : Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A — Chinese AI company RobbyAnt, founded by fintech Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://facebookresearch.github.io/DeFormer/",
-    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-    "source": "Hacker News front page",
-    "published": "2026-12-29",
-    "snippet": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 28 # Comments: 4",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p23",
-    "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
-    "source": "Techmeme",
-    "published": "2026-12-29",
-    "snippet": "Claude Support : Anthropic removes a Claude Desktop “fraud prevention” test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test — We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max,…",
-    "feedId": "techmeme",
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
@@ -90,12 +612,21 @@
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
-    "url": "https://www.yanirnulman.com/humane",
-    "title": "Humane",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "title": "AI Is Making Everything Sound the Same",
     "source": "Hacker News front page",
     "published": "2026-12-29",
-    "snippet": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 153 # Comments: 65",
+    "snippet": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 24 # Comments: 4",
     "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.ft.com/content/39c523f4-5ba6-4e07-bb97-d0bd411aa628",
+    "title": "Year in a word: Hyperscaler",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-29",
+    "snippet": "Markets are hyperventilating about data centre spending plans",
+    "feedId": "ft-technology",
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
@@ -117,265 +648,76 @@
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
-    "url": "https://inference.coop/",
-    "title": "Inference Cooperative",
+    "url": "https://www.techmeme.com/261228/p23",
+    "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+    "source": "Techmeme",
+    "published": "2026-12-29",
+    "snippet": "Claude Support : Anthropic removes a Claude Desktop “fraud prevention” test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test — We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max,…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p24",
+    "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+    "source": "Techmeme",
+    "published": "2026-12-29",
+    "snippet": "Kane Wu / Reuters : Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A — Chinese AI company RobbyAnt, founded by fintech Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.yanirnulman.com/humane",
+    "title": "Humane",
     "source": "Hacker News front page",
     "published": "2026-12-29",
-    "snippet": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 68 # Comments: 11",
+    "snippet": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 153 # Comments: 65",
     "feedId": "hn-frontpage",
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
-    "url": "https://lwn.net/Articles/1111617/",
-    "title": "Progress in the slow removal of high memory",
+    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "title": "Gratitude in the Time of Private Equity",
     "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 57 # Comments: 6",
+    "published": "2026-12-29",
+    "snippet": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 37 # Comments: 6",
     "feedId": "hn-frontpage",
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "source": "TechCrunch AI",
-    "published": "2026-12-28",
-    "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-    "feedId": "techcrunch-ai",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/what-drives-treasury-yields",
+    "title": "Beyond Fed Expectations: What Drives Treasury Yields?",
+    "source": "St. Louis Fed On the Economy",
+    "published": "2026-12-29",
+    "snippet": "Two economic models show how rate expectations, risk premiums and market liquidity drive Treasury yields and shape U.S. government borrowing costs.",
+    "feedId": "stlfed-blog",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-    "title": "The recovery of the Morris Worm's original source code, after 38 years",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 182 # Comments: 37",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://github.com/facebookresearch/stem-fission",
-    "title": "Show HN: Stem Fission, a new music source separation model",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made…",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "title": "Can a word-guessing game keep AI under control?",
-    "source": "TechCrunch AI",
-    "published": "2026-12-28",
-    "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "feedId": "techcrunch-ai",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "title": "Check if Claude Desktop's hidden device check ran on your computer",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 875 # Comments: 305",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-    "title": "Beyond the Git bottleneck: scaling Git on any server",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 70 # Comments: 16",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://de-claude.net/",
-    "title": "Time to DeClaude",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1549 # Comments: 336",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p21",
-    "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Lava : An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates — Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting organizations…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "source": "TechCrunch AI",
-    "published": "2026-12-28",
-    "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-    "feedId": "techcrunch-ai",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 737 # Comments: 349",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "title": "The Mind of a DeepSeek Engineer",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 472 # Comments: 240",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://max.engineer/miyoo-flip-crpgs",
-    "title": "Old cRPGs on a Cheap Plastic Handheld",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 114 # Comments: 37",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-    "title": "What will enter the public domain in 2027?",
-    "source": "Hacker News front page",
-    "published": "2026-12-28",
-    "snippet": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 398 # Comments: 121",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p20",
-    "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Zac Hall / 9to5Mac : OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode — OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p19",
-    "title": "Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Politico : Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress — Silicon Valley-backed defense tech companies expected to cash out under the Trump administration.",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.ft.com/content/c5abe597-b1d3-4995-904a-f801b75dfbed",
-    "title": "Cutting the digital cord in 2027",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-28",
-    "snippet": "One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p18",
-    "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Jennifer Pattison Tuohy / The Verge : Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey — Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. … But…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk",
-    "title": "52 Fun Facts We Learned Making ChinaTalk in 2026",
+    "url": "https://www.chinatalk.media/p/tibet-1976-present",
+    "title": "Tibet, 1976-Today",
     "source": "ChinaTalk",
-    "published": "2026-12-28",
-    "snippet": "!",
+    "published": "2026-12-29",
+    "snippet": "A political history",
     "feedId": "chinatalk",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-    "title": "6 ways to stick to your 2027 resolutions with Search",
-    "source": "Google AI (The Keyword)",
-    "published": "2026-12-28",
-    "snippet": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-    "feedId": "google-ai-blog",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+    "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+    "source": "DatacenterDynamics",
+    "published": "2026-12-29",
+    "snippet": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+    "feedId": "datacenter-dynamics",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202",
-    "title": "The Cuban drones that the US claimed were a threat",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-28",
-    "snippet": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p17",
-    "title": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Reuters : The US removes CXMT from the Pentagon's “Chinese military companies” list, citing an August appeals court ruling, after CXMT sued earlier this year — The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military …",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p16",
-    "title": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Brian Spegele / Wall Street Journal : China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics — The country is harnessing its expertise as it experiments with robots across a range of…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.ft.com/content/87f2a832-e92c-4e40-ab38-6d84aadf0652",
-    "title": "‘Metropolis’ now: lessons from a movie classic",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-28",
-    "snippet": "One hundred years on, Fritz Lang’s film can help us handle today’s age of the machines",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p15",
-    "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue” — I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models. If you are not…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.census.gov/econ/indicators/index.html",
-    "title": "Advance Retail Inventories",
-    "source": "Census Economic Indicators",
-    "published": "2026-12-28",
-    "snippet": "November 2026 end-of-month inventories were $891.6 billion, down 0.1 percent (+/-0.2 percent)* from last month. November 2026: -0.1* % Change in Inventories October 2026 (r): +0.7 % Change in Inventories",
-    "feedId": "census-economic-indicators",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p14",
-    "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Financial Times : Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips — ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.politico.com/news/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips-01228223",
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-    "source": "Politico Technology",
-    "published": "2026-12-28",
-    "snippet": "Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm.",
-    "feedId": "politico-tech",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+    "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+    "source": "Federal Register search (artificial intelligence)",
+    "published": "2026-12-29",
+    "snippet": "Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these…",
+    "feedId": "federal-register-ai",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
@@ -384,33 +726,6 @@
     "published": "2026-12-28",
     "snippet": "The good, the bad, and the hype of AI's role in today's security regimens.",
     "feedId": "ars-ai",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
-    "title": "Claude Opus 5.6 Is Capable But Troubled",
-    "source": "Don't Worry About the Vase (Zvi Mowshowitz)",
-    "published": "2026-12-28",
-    "snippet": "I am a fan of both Opus 5.6 and Astra 6.3.",
-    "feedId": "zvi",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p13",
-    "title": "Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Financial Times : Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs — Dmytro's first victim was an older woman with a soft voice. — She was disabled, living on a pension of about…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261228/p12",
-    "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
-    "source": "Techmeme",
-    "published": "2026-12-28",
-    "snippet": "Elisabeth Rosenthal / Washington Post : A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor — One patient owed over $700 after her appointment bill included a test she never took. — In…",
-    "feedId": "techmeme",
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
@@ -432,6 +747,15 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "source": "Google AI (The Keyword)",
+    "published": "2026-12-28",
+    "snippet": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "feedId": "google-ai-blog",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://chord.xerus.ai/",
     "title": "Show HN: Multiplayer ADE for Teams Alignment",
     "source": "Hacker News front page",
@@ -439,6 +763,15 @@
     "snippet": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers.…",
     "feedId": "hn-frontpage",
     "fetchedAt": "2026-12-28T07:00:32.763Z"
+  },
+  {
+    "url": "https://de-claude.net/",
+    "title": "Time to DeClaude",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1549 # Comments: 336",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
     "url": "https://dynomight.net/feed-readers/",
@@ -468,6 +801,24 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://github.com/facebookresearch/stem-fission",
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made…",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 875 # Comments: 305",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://it.arizona.edu/incident",
     "title": "University of Arizona Systems Down After Cybersecurity Incident",
     "source": "Hacker News front page",
@@ -475,6 +826,33 @@
     "snippet": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 57 # Comments: 4",
     "feedId": "hn-frontpage",
     "fetchedAt": "2026-12-28T07:00:32.763Z"
+  },
+  {
+    "url": "https://lwn.net/Articles/1111617/",
+    "title": "Progress in the slow removal of high memory",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 57 # Comments: 6",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 737 # Comments: 349",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://max.engineer/miyoo-flip-crpgs",
+    "title": "Old cRPGs on a Cheap Plastic Handheld",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 114 # Comments: 37",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
     "url": "https://news.ycombinator.com/item?id=51080177",
@@ -504,6 +882,15 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "title": "What will enter the public domain in 2027?",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 398 # Comments: 121",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
     "title": "AI in 2050: Three obsessions and a utopia",
     "source": "Hacker News front page",
@@ -522,6 +909,42 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "source": "TechCrunch AI",
+    "published": "2026-12-28",
+    "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "Can a word-guessing game keep AI under control?",
+    "source": "TechCrunch AI",
+    "published": "2026-12-28",
+    "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "source": "TechCrunch AI",
+    "published": "2026-12-28",
+    "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "feedId": "techcrunch-ai",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+    "title": "Claude Opus 5.6 Is Capable But Troubled",
+    "source": "Don't Worry About the Vase (Zvi Mowshowitz)",
+    "published": "2026-12-28",
+    "snippet": "I am a fan of both Opus 5.6 and Astra 6.3.",
+    "feedId": "zvi",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "source": "Hacker News front page",
@@ -531,12 +954,30 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://www.census.gov/econ/indicators/index.html",
+    "title": "Advance Retail Inventories",
+    "source": "Census Economic Indicators",
+    "published": "2026-12-28",
+    "snippet": "November 2026 end-of-month inventories were $891.6 billion, down 0.1 percent (+/-0.2 percent)* from last month. November 2026: -0.1* % Change in Inventories October 2026 (r): +0.7 % Change in Inventories",
+    "feedId": "census-economic-indicators",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://www.challengergray.com/blog/executive-transition-coaching-for-new-and-promoted-leaders/",
     "title": "Executive Transition Coaching for New and Promoted Leaders",
     "source": "Challenger, Gray & Christmas",
     "published": "2026-12-28",
     "snippet": "Promotions and new roles are where leaders most often stumble. See how executive transition coaching speeds time-to-impact and protects succession. The post Executive Transition Coaching for New and Promoted Leaders appeared first on Challenger, Gray & Christmas, Inc. | Outplacement & Career…",
     "feedId": "challenger-gray",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.chinatalk.media/p/52-fun-facts-we-learned-making-chinatalk",
+    "title": "52 Fun Facts We Learned Making ChinaTalk in 2026",
+    "source": "ChinaTalk",
+    "published": "2026-12-28",
+    "snippet": "!",
+    "feedId": "chinatalk",
     "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
@@ -556,6 +997,42 @@
     "snippet": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
     "feedId": "cnbc-economy",
     "fetchedAt": "2026-12-28T07:00:32.763Z"
+  },
+  {
+    "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+    "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+    "source": "DatacenterDynamics",
+    "published": "2026-12-28",
+    "snippet": "Yet to be deployed in live grid operations",
+    "feedId": "datacenter-dynamics",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+    "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+    "source": "DatacenterDynamics",
+    "published": "2026-12-28",
+    "snippet": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+    "feedId": "datacenter-dynamics",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.exponentialview.co/p/solar-after-sunset",
+    "title": "🔮 Solar after sunset",
+    "source": "Exponential View (Azeem Azhar)",
+    "published": "2026-12-28",
+    "snippet": "Cheap batteries extend our solar supercycle model. But flying cars and humanoid robots will need another breakthrough.",
+    "feedId": "exponential-view",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "title": "The Mind of a DeepSeek Engineer",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 472 # Comments: 240",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
     "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
@@ -585,6 +1062,33 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202",
+    "title": "The Cuban drones that the US claimed were a threat",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-28",
+    "snippet": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.ft.com/content/87f2a832-e92c-4e40-ab38-6d84aadf0652",
+    "title": "‘Metropolis’ now: lessons from a movie classic",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-28",
+    "snippet": "One hundred years on, Fritz Lang’s film can help us handle today’s age of the machines",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.ft.com/content/c5abe597-b1d3-4995-904a-f801b75dfbed",
+    "title": "Cutting the digital cord in 2027",
+    "source": "Financial Times Technology (headlines)",
+    "published": "2026-12-28",
+    "snippet": "One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar",
+    "feedId": "ft-technology",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
     "title": "Writing Leads to Thinking",
     "source": "Hacker News front page",
@@ -592,6 +1096,42 @@
     "snippet": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 184 # Comments: 38",
     "feedId": "hn-frontpage",
     "fetchedAt": "2026-12-28T07:00:32.763Z"
+  },
+  {
+    "url": "https://www.politico.com/news/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips-01228223",
+    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+    "source": "Politico Technology",
+    "published": "2026-12-28",
+    "snippet": "Singapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm.",
+    "feedId": "politico-tech",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+    "title": "Beyond the Git bottleneck: scaling Git on any server",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 70 # Comments: 16",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/banking-analytics-overview-us-banks-q3-performance",
+    "title": "Banking Analytics: An Overview of U.S. Banks’ Q3 Performance",
+    "source": "St. Louis Fed On the Economy",
+    "published": "2026-12-28",
+    "snippet": "The U.S. banking industry’s asset growth slowed in the third quarter of 2026, but profitability, credit quality, liquidity and capital metrics remained steady.",
+    "feedId": "stlfed-blog",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "source": "Hacker News front page",
+    "published": "2026-12-28",
+    "snippet": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 182 # Comments: 37",
+    "feedId": "hn-frontpage",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
     "url": "https://www.techmeme.com/261227/p15",
@@ -657,6 +1197,96 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://www.techmeme.com/261228/p10",
+    "title": "Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's \"no evidence that research records have been impacted\" (Victoria Forster/Forbes)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Victoria Forster / Forbes : Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's “no evidence that research records have been impacted” — This voice experience is generated by AI. Learn more. … The world's second largest scientific research…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p11",
+    "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Geoff Weiss / Business Insider : Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex — Nvidia is restructuring an engineering group responsible for testing chips, according to a person familiar…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p12",
+    "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Elisabeth Rosenthal / Washington Post : A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor — One patient owed over $700 after her appointment bill included a test she never took. — In…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p13",
+    "title": "Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Financial Times : Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs — Dmytro's first victim was an older woman with a soft voice. — She was disabled, living on a pension of about…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p14",
+    "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Financial Times : Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips — ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p15",
+    "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue” — I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models. If you are not…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p16",
+    "title": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Brian Spegele / Wall Street Journal : China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics — The country is harnessing its expertise as it experiments with robots across a range of…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p17",
+    "title": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Reuters : The US removes CXMT from the Pentagon's “Chinese military companies” list, citing an August appeals court ruling, after CXMT sued earlier this year — The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military …",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p18",
+    "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Jennifer Pattison Tuohy / The Verge : Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey — Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. … But…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p19",
+    "title": "Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Politico : Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress — Silicon Valley-backed defense tech companies expected to cash out under the Trump administration.",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://www.techmeme.com/261228/p2",
     "title": "Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC)",
     "source": "Techmeme",
@@ -664,6 +1294,24 @@
     "snippet": "Shikhar Gupta / CNBC : Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi — Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84…",
     "feedId": "techmeme",
     "fetchedAt": "2026-12-28T07:00:32.763Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p20",
+    "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Zac Hall / 9to5Mac : OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode — OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
+    "url": "https://www.techmeme.com/261228/p21",
+    "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
+    "source": "Techmeme",
+    "published": "2026-12-28",
+    "snippet": "Lava : An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates — Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting organizations…",
+    "feedId": "techmeme",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
     "url": "https://www.techmeme.com/261228/p3",
@@ -693,58 +1341,184 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
-    "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
-    "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
-    "source": "DatacenterDynamics",
+    "url": "https://confilegal.com/20260608-tsj-galicia-citas-falsas-ia-recurso-enfermedad-profesional-cancer-pulmonar/",
+    "title": "El TSXG abre expediente a un abogado por llenar su recurso con 24 sentencias inventadas por una IA",
+    "source": "AI Incident Database",
     "published": "2026-12-28",
-    "snippet": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
-    "feedId": "datacenter-dynamics",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "snippet": "La Sala de lo Social del Tribunal Superior de Xustiza de Galicia (TSXG) acaba de dictar una resolución que va a hacer historia. No por el fondo del asunto —un cáncer de pulmón que no logró ser reconocido como enfermedad profesional—, sino ... (https://incidentdatabase.ai/cite/1923#8857)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://www.techmeme.com/261228/p11",
-    "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
-    "source": "Techmeme",
+    "url": "https://confilegal.com/20260721-el-tsxg-fija-el-primer-estandar-judicial-sobre-el-uso-de-la-ia-por-los-abogados/",
+    "title": "El TSXG fija el primer estándar judicial sobre el uso de la IA por los abogados",
+    "source": "AI Incident Database",
     "published": "2026-12-28",
-    "snippet": "Geoff Weiss / Business Insider : Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex — Nvidia is restructuring an engineering group responsible for testing chips, according to a person familiar…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "snippet": "El Tribunal Superior de Justicia de Galicia (TSXG) fija un estándar de diligencia para la abogacía en cuanto al uso de la Inteligencia Artificial en ejercicio de la profesión. La IA puede asistir al abogado, pero nunca sustituir su juicio ... (https://incidentdatabase.ai/cite/1923#8859)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://www.exponentialview.co/p/solar-after-sunset",
-    "title": "🔮 Solar after sunset",
-    "source": "Exponential View (Azeem Azhar)",
+    "url": "https://news.delaware.gov/2026/12/17/consumer-alert-allstate-insurance-co-service-interruptions-and-claims-assistance/",
+    "title": "Consumer Alert: Allstate Insurance Co. Service Interruptions and Claims Assistance",
+    "source": "AI Incident Database",
     "published": "2026-12-28",
-    "snippet": "Cheap batteries extend our solar supercycle model. But flying cars and humanoid robots will need another breakthrough.",
-    "feedId": "exponential-view",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "snippet": "DOVER, Del. (December 17, 2026)–The Delaware Department of Insurance is aware of significant service interruptions affecting Allstate Insurance and is closely monitoring the situation given the impact these disruptions may have on Delaware ... (https://incidentdatabase.ai/cite/1921#8848)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://www.techmeme.com/261228/p10",
-    "title": "Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's \"no evidence that research records have been impacted\" (Victoria Forster/Forbes)",
-    "source": "Techmeme",
+    "url": "https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider",
+    "title": "Information about a data breach at our e-commerce platform provider",
+    "source": "AI Incident Database",
     "published": "2026-12-28",
-    "snippet": "Victoria Forster / Forbes : Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's “no evidence that research records have been impacted” — This voice experience is generated by AI. Learn more. … The world's second largest scientific research…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "snippet": "Norce, which provides our e-commerce platform, has had a data breach. An unauthorised party gained access to personal data belonging to some of our customers. We are sorry this has happened and take it very seriously. What happened? Betwe ... (https://incidentdatabase.ai/cite/1922#8851)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://www.stlouisfed.org/on-the-economy/2026/dec/banking-analytics-overview-us-banks-q3-performance",
-    "title": "Banking Analytics: An Overview of U.S. Banks’ Q3 Performance",
-    "source": "St. Louis Fed On the Economy",
+    "url": "https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F",
+    "title": "Okej, det här är anledningen till att jag valde att berätta öppet för Breakit och Emil om intrånget hos Norce förra veckan.",
+    "source": "AI Incident Database",
     "published": "2026-12-28",
-    "snippet": "The U.S. banking industry’s asset growth slowed in the third quarter of 2026, but profitability, credit quality, liquidity and capital metrics remained steady.",
-    "feedId": "stlfed-blog",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "snippet": "Okej, det här är anledningen till att jag valde att berätta öppet för Breakit och Emil om intrånget hos Norce förra veckan. Inte för att det är roligt, för det är det verkligen inte. Men jag tror att fler behöver höra hur det faktiskt går t ... (https://incidentdatabase.ai/cite/1922#8852)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
-    "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
-    "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
-    "source": "DatacenterDynamics",
+    "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+    "title": "Allstate suffers multiday tech outage ahead of Thanksgiving",
+    "source": "AI Incident Database",
     "published": "2026-12-28",
-    "snippet": "Yet to be deployed in live grid operations",
-    "feedId": "datacenter-dynamics",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
+    "snippet": "U.S. insurer Allstate has been experiencing a tech outage since Monday morning, leaving customers nationwide unable to access their accounts, review their policy information, file claims, pay their bills, and more, just ahead of the U.S. Th ... (https://incidentdatabase.ai/cite/1921#8841)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "Allstate’s lengthy tech outage, which disrupted the insurance giant’s operations for more than a week, was the result of a deliberate decision to shut down its systems, CEO Tom Wilson told agency owners during an internal company event, a v ... (https://incidentdatabase.ai/cite/1921#8844)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+    "title": "Allstate’s website is down again, while agents complain of continued outages",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "At the beginning of this month, Allstate said its lengthy tech outage was essentially over, as “virtually” all its systems were back online. But Allstate agents tell TechCrunch that’s not the case at all — not only have some of their system ... (https://incidentdatabase.ai/cite/1921#8845)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf",
+    "title": "Sentencia 2408/2026 de 26 de mayo de 2026, recurso de suplicación 5472/2025",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "ANTECEDENTES DE HECHO PRIMERO: D/Dª MUTUA UNIVERSAL - MUGENAT presentó demanda contra Fausto, IMASA INGENIERIA Y PROYECTOS S A , INSTITUTO NACIONAL DE LA SEGURIDAD SOCIAL , TESORERIA GENERAL DE LA SEGURIDAD SOCIAL , RESONAC GRAPHITE SPAIN ... (https://incidentdatabase.ai/cite/1923#8855)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877",
+    "title": "Attack drabbar Teknikmagasinet – uppgifter läckta",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "Hackare har kommit åt uppgifter från Teknikmagasinets kunder, uppger bolaget i ett mejlutskick. Enligt bolaget har deras leverantör Norce drabbats av ett intrång, vilket lett till att uppgifter från teknikjättens kunder läckt. ”En obehöri ... (https://incidentdatabase.ai/cite/1922#8853)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.allstate.com/serviceupdate",
+    "title": "Protecting Allstate's Customers",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "To our customers, Artificial intelligence advances are here and offer both benefits and risks to our daily lives. Allstate has the technology expertise to protect and deliver value to our customers in this new world. Over the last several ... (https://incidentdatabase.ai/cite/1921#8847)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.allstatenewsroom.com/news/allstate-statement-on-customer-service-availability/",
+    "title": "Allstate Statement on Customer Service Availability",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "Update – Dec. 1, 2026: Virtually all of Allstate’s customer support services are back up and running. We’re also addressing any outstanding customer service issues from last week’s outages. Nov. 25, 2026: Allstate issued the following st ... (https://incidentdatabase.ai/cite/1921#8840)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors",
+    "title": "E-handelsplattform drabbad av dataintrång – vd:n bekräftar",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "I ett kundmejl som Ehandel.se tagit del av skriver Norce att en extern aktör tog sig in i Norce Commerce med giltiga inloggningsuppgifter som läckt utanför bolaget. Intrånget berör både Norce Commerce och Norce Checkout. På frågan om hur m ... (https://incidentdatabase.ai/cite/1922#8849)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.europapress.es/galicia/noticia-tsxg-abre-pieza-mala-fe-procesal-contra-abogado-uso-verificar-ia-recurso-20260604160522.html",
+    "title": "El TSXG abre una pieza por \"mala fe procesal\" contra un abogado por el uso sin verificar de IA en un recurso",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "La Sala de lo Social del Tribunal Superior de Xustiza de Galicia (TSXG) ha acordado formar una pieza separada \"por mala fe procesal\", a fin depurar las responsabilidades en que haya podido incurrir un abogado firmante de un recurso con reit ... (https://incidentdatabase.ai/cite/1923#8856)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-to-pay-agents-up-to-15000-each-after-weeklong-outage-600191.aspx",
+    "title": "Allstate to pay agents up to $15,000 each after week-long outage",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "Allstate will pay its agents a total of $10 million for business they lost during a technology outage that began November 23 and lasted more than a week. For much of Thanksgiving week, the outage stopped agents from writing new policies. I ... (https://incidentdatabase.ai/cite/1921#8843)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.okhouse.gov/posts/news-20261125_1",
+    "title": "Sneed, Adams Urge Allstate to Protect Policyholders Amid Outage",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "OKLAHOMA CITY – House Insurance Committee Chair Rep. Chris Sneed, R-Fort Gibson, and Vice Chair Rep. Stacy Jo Adams, R-Duncan, are calling on Allstate Insurance to ensure Oklahoma policyholders are not penalized or left without coverage due ... (https://incidentdatabase.ai/cite/1921#8839)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+    "title": "The Allstate Corporation Form 8-K, December 15, 2026",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "Section 8 - Other Events Item 8.01. Other Events. Beginning November 18, 2026, The Allstate Corporation (the “Company” or “Allstate”) identified periods of suspicious activity in its technology environment, which the Company now believes ... (https://incidentdatabase.ai/cite/1921#8846)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack",
+    "title": "Företaget använde AI – för att stoppa AI-baserad cyberattack",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "Statistik från Integritetsskyddsmyndigheten, IMY, visar hur antalet dataintrång med läckta personuppgifter som följd, inom privat sektor, har gått från i genomsnitt 0,9 incidenter per dag första halvåret – till 19 per dag hittills i decembe ... (https://incidentdatabase.ai/cite/1922#8850)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://www.wgcu.org/science-tech/2026-12-01/allstate-says-virtually-all-company-systems-working-over-a-week-after-tech-outage",
+    "title": "Allstate says virtually all company systems now working, over a week after tech outage",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "The Allstate insurance company said Tuesday that the mayhem that hit the firm on Nov. 23 has been \"virtually\" fixed. An updated statement posted Tuesday on the company website said: \"Virtually all of Allstate’s customer support services ar ... (https://incidentdatabase.ai/cite/1921#8842)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
+  },
+  {
+    "url": "https://zytk3mcoaiv9yvqy.public.blob.vercel-storage.com/cl-uploads/wp-content/uploads/2026/07/Vea-sentencia-Tribunal-Superior-de-Xustiza-de-Galicia-OTjpuLAicSc0kAjDGkfeDqYOjahaxF.pdf",
+    "title": "Auto 61/2026 de 7 de julio de 2026, pieza separada del recurso 5472/2025",
+    "source": "AI Incident Database",
+    "published": "2026-12-28",
+    "snippet": "Vistas las actuaciones seguidas en la pieza separada dimanante del Recurso de Suplicación núm. 5472/2025, en relación con la eventual imposición de multa al Letrado D. XXX, ha sido Magistrado Ponente D. Luis Fernando de Castro Mejuto, se di ... (https://incidentdatabase.ai/cite/1923#8858)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-30T07:00:53.144Z"
   },
   {
     "url": "http://chunkofcoal.com/posts/gpu-json/",
@@ -780,6 +1554,15 @@
     "published": "2026-12-27",
     "feedId": "google-deepmind",
     "fetchedAt": "2026-12-28T07:00:32.763Z"
+  },
+  {
+    "url": "https://efe.com/canarias/2026-02-13/multan-con-420-euros-a-un-abogado-que-incluyo-en-un-recurso-48-citas-de-sentencias-inventadas-por-la-ia/",
+    "title": "Multan con 420 euros a un abogado que incluyó en un recurso 48 citas de sentencias inventadas por una inteligencia artificial",
+    "source": "AI Incident Database",
+    "published": "2026-12-27",
+    "snippet": "Las Palmas de Gran Canaria (EFE).- El Tribunal Superior de Justicia de Canarias (TSJC) ha multado con 420 euros a un abogado que introdujo en un recurso hasta 48 citas de jurisprudencia falsas, que hacían referencia a sentencias inexistente ... (https://incidentdatabase.ai/cite/1920#8837)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
   },
   {
     "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
@@ -980,6 +1763,15 @@
     "fetchedAt": "2026-12-28T07:00:32.763Z"
   },
   {
+    "url": "https://websitedc.s3.amazonaws.com/documents/1771188875411.pdf",
+    "title": "Auto de 10 de febrero de 2026, recurso de apelación 140/2025",
+    "source": "AI Incident Database",
+    "published": "2026-12-27",
+    "snippet": "ANTECEDENTES DE HECHO PRIMERO. En el fundamento cuarto de la sentencia de esta Sala, recaída en el rollo de apelación 140/2025, dijimos lo siguiente: En el fundamento segundo hemos dejado constancia de una cita espuria detectada en el esc ... (https://incidentdatabase.ai/cite/1920#8836)",
+    "feedId": "ai-incident-database",
+    "fetchedAt": "2026-12-29T07:00:23.534Z"
+  },
+  {
     "url": "https://wien.orf.at/stories/3310896/",
     "title": "Kritik an Gesichtserkennung bei Demos",
     "source": "AI Incident Database",
@@ -1005,626 +1797,5 @@
     "snippet": "In the fast pace of daily business, emails from superiors often set priorities. When senior management issues an instruction, it is usually carried out quickly and without question. This reflex is deliberately exploited in CEO fraud. Attack ... (https://incidentdatabase.ai/cite/1917#8815)",
     "feedId": "ai-incident-database",
     "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.biometricupdate.com/202601/deepfake-voice-fraud-dupes-swiss-businessman-into-transferring-millions",
-    "title": "Deepfake voice fraud dupes Swiss businessman into transferring millions",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "CEO fraud enabled by voice deepfake technology has claimed another victim, this time in Switzerland. Deploying audio manipulated to sound like a trusted business partner, fraudsters bamboozled an entrepreneur from the canton of Schwyz into ... (https://incidentdatabase.ai/cite/1917#8814)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.derstandard.at/story/3000000215580/kampf-um-entschaedigung-nach-fehler-der-gesichtserkennung",
-    "title": "Kampf um Entschädigung nach Fehler der Gesichtserkennung",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Seit vier Jahren setzt die heimische Polizei zur Aufklärung von Verbrechen auch die digitale Gesichtserkennung ein. Das Bundeskriminalamt, die Landeskriminalämter und der Verfassungsschutz dürfen Bilder, die zum Beispiel von Überwachungskam ... (https://incidentdatabase.ai/cite/1919#8824)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.exponentialview.co/p/key-reads-2026",
-    "title": "🔮 The reads that shaped our 2026",
-    "source": "Exponential View (Azeem Azhar)",
-    "published": "2026-12-27",
-    "snippet": "The team and I have picked our top key reads from the 160 we have covered in our Sunday wondermissives this year.",
-    "feedId": "exponential-view",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d",
-    "title": "Trump says China export controls bill will become law without his signature",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-27",
-    "snippet": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
-    "title": "EU refuses to surrender frontier AI race to US and China",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-27",
-    "snippet": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-    "title": "AI debt insurance cost surges to record level",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-27",
-    "snippet": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
-    "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-27",
-    "snippet": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
-    "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-27",
-    "snippet": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.krone.at/3235486",
-    "title": "KI-Fehler: Das Tagebuch aus dem Horror-Knast",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "David P.s Drama sorgt für Aufregung. Wie am Sonntag von der „Krone“ in einer ausführlichen Reportage berichtet, war der junge Wiener im Frühjahr 2023 von einem polizeilichen KI-Gesichtsfelderkennungsprogramm fälschlicherweise als der gesuch ... (https://incidentdatabase.ai/cite/1919#8825)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.parlament.gv.at/dokument/XXVII/AB/17229/imfname_1621805.pdf",
-    "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17229/AB)",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Der Abgeordnete zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 9. Februar 2024 unter der Nr. 17797/J an mich eine schriftliche parlamentarische Anfrage betreffend „Falsche Beschuldigung aufgrund fehlerhafter Ges ... (https://incidentdatabase.ai/cite/1919#8827)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.parlament.gv.at/dokument/XXVII/AB/17230/imfname_1621813.pdf",
-    "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17230/AB)",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "die Abgeordneten zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 9. Februar 2024 unter der Nr. 17798/J-NR/2024 an mich eine schriftliche parlamentarische Anfrage betreffend „Falsche Beschuldigung aufgrund fehlerh ... (https://incidentdatabase.ai/cite/1919#8828)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.parlament.gv.at/dokument/XXVII/AB/18378/imfname_1652916.pdf",
-    "title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18378/AB)",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "die Abgeordneten zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 27. Juni 2024 unter der Nr. 18982/J-NR/2024 an mich eine schriftliche parlamentarische Anfrage betreffend „Folgeanfrage: Falsche Beschuldigung aufg ... (https://incidentdatabase.ai/cite/1919#8830)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.parlament.gv.at/dokument/XXVII/AB/18380/imfname_1652923.pdf",
-    "title": "Folgeanfrage: Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (18380/AB)",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Der Abgeordnete zum Nationalrat Dr. Nikolaus Scherak, MA, Kolleginnen und Kollegen haben am 27. Juni 2024 unter der Nr. 18981/J an mich eine schriftliche parlamentarische Anfrage betreffend „Folgeanfrage: Falsche Beschuldigung aufgrund fehl ... (https://incidentdatabase.ai/cite/1919#8829)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.parlament.gv.at/dokument/XXVII/J/17798/fnameorig_1609765.html",
-    "title": "Falsche Beschuldigung aufgrund fehlerhafter Gesichtserkennung (17798/J)",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Am 4.2.2023 wurde in der Krone ein Bericht veröffentlicht, in welchem geschildert wird, dass sich ein unbeteiligter Bürger aufgrund fehlerhafter Gesichtserkennungssoftware plötzlich im Gefängnis wiederfindet. Die Geschichte beginnt am 23.05 ... (https://incidentdatabase.ai/cite/1919#8826)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Oficina-de-Comunicacion/Notas-de-prensa/El-TSJ-de-Canarias-multa-a-un-abogado-por-citar-hasta-48-sentencias-falsas-sugeridas-por-IA",
-    "title": "El TSJ de Canarias multa a un abogado por citar hasta 48 sentencias falsas sugeridas por IA",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "La Sala de lo Penal del Tribunal Superior de Justicia de Canarias (TSJC) ha impuesto una multa de 420 euros a un abogado como autor de una actuación contraria al deber de veracidad y a las reglas de la buena fe con abuso del servicio públic ... (https://incidentdatabase.ai/cite/1920#8833)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.politico.com/news/2026/12/27/trump-now-says-he-will-not-sign-bill-restricting-chip-exports-01228192",
-    "title": "Trump now says he will not sign bill restricting chip exports",
-    "source": "Politico Technology",
-    "published": "2026-12-27",
-    "snippet": "But he says he'll allow the legislation to become law.",
-    "feedId": "politico-tech",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.reuters.com/legal/litigation/australian-cyber-breaches-mount-2026-2026-12-18/",
-    "title": "Australian companies grapple with cyber breaches in 2026",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "December 24 - Australia's Praemium (PPS.AX) said on Thursday a cybersecurity incident had affected a secondary data environment of its wealth management platform Powerwrap, potentially exposing personal information. The breach is the lates ... (https://incidentdatabase.ai/cite/1916#8810)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.rsi.ch/info/svizzera/Svitto-azienda-perde-milioni-a-causa-di-truffatori-telefonici--3438249.html",
-    "title": "Svitto, azienda perde milioni a causa di truffatori telefonici",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Dei truffatori hanno ingannato telefonicamente un imprenditore del Cantone di Svitto e sottratto alla sua azienda diversi milioni di franchi. Per perpetrare la truffa hanno anche utilizzato l’intelligenza artificiale. I criminali hanno pre ... (https://incidentdatabase.ai/cite/1917#8813)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.srf.ch/news/schweiz/mittels-ki-zu-millionenbetrug-ki-stimme-betrug-schwyzer-unternehmer-verliert-millionen",
-    "title": "KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Ein Geschäftsinhaber aus dem Kanton Schwyz ist Opfer eines sogenannten CEO-Fraud-Versuchs geworden. Eine unbekannte Täterschaft hat zur Täuschung künstliche Intelligenz eingesetzt und so mehrere Millionen Franken erbeutet. Die Überweisung ... (https://incidentdatabase.ai/cite/1917#8812)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p10",
-    "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
-    "source": "Techmeme",
-    "published": "2026-12-27",
-    "snippet": "Christine Murray / Financial Times : A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports — US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261227/p10",
-    "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
-    "source": "Techmeme",
-    "published": "2026-12-27",
-    "snippet": "Lawrence Abrams / BleepingComputer : Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper — Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261227/p11",
-    "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
-    "source": "Techmeme",
-    "published": "2026-12-27",
-    "snippet": "Financial Times : Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 — The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261227/p12",
-    "title": "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he'd sign it (Alex Isenstadt/Axios)",
-    "source": "Techmeme",
-    "published": "2026-12-27",
-    "snippet": "Alex Isenstadt / Axios : Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it — The White House is warning Republican members of Congress that legislation restricting chip exports makes a…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261227/p13",
-    "title": "Trump says he won't sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)",
-    "source": "Techmeme",
-    "published": "2026-12-27",
-    "snippet": "Kevin Liptak / CNN : Trump says he won't sign the chip export bill, which passed unanimously, because it does “serious damage” to US-China ties, but will let it move forward — President Donald Trump is backtracking on his previous pledge to sign a bill limiting the export of advanced chips to…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261227/p14",
-    "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
-    "source": "Techmeme",
-    "published": "2026-12-27",
-    "snippet": "Albertina Torsoli / Bloomberg : Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories — Mistral AI suffered a “security incident” in November that impacted some of the French artificial…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.threatintel.co.nz/kinatico-cyber-incident-personal-information-of-320-individuals-accessed-after-ai-agent-activity/",
-    "title": "Kinatico Cyber Incident: Personal Information of 320 Individuals Accessed After AI-Agent Activity",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "An Australian technology company with operations across Australia and New Zealand is investigating a cybersecurity incident involving unauthorised access to personal information held within one of its legacy software platforms. Kinatico Li ... (https://incidentdatabase.ai/cite/1916#8807)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/experts-human-rights-committee-praise-austrias-efforts-identify",
-    "title": "Experts of the Human Rights Committee Praise Austria’s Efforts to Identify Victims of Trafficking, Raise Questions on Dealing with Extreme Heat and the High Proportion of Women in Part-Time Work",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "The Human Rights Committee today concluded its consideration of the sixth periodic report of Austria on how the State implements the provisions of the International Covenant on Civil and Political Rights. Committee Experts praised Austria’s ... (https://incidentdatabase.ai/cite/1918#8823)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-28T07:00:32.763Z"
-  },
-  {
-    "url": "https://www.ft.com/content/7caea50a-7729-485b-8772-d4dddc52b678",
-    "title": "Is talking to yourself still the first sign of madness?",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-27",
-    "snippet": "The muttering classes now include people with airpods conversing with absent friends, as well as chronic ‘self-talkers’ like me",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://efe.com/canarias/2026-02-13/multan-con-420-euros-a-un-abogado-que-incluyo-en-un-recurso-48-citas-de-sentencias-inventadas-por-la-ia/",
-    "title": "Multan con 420 euros a un abogado que incluyó en un recurso 48 citas de sentencias inventadas por una inteligencia artificial",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Las Palmas de Gran Canaria (EFE).- El Tribunal Superior de Justicia de Canarias (TSJC) ha multado con 420 euros a un abogado que introdujo en un recurso hasta 48 citas de jurisprudencia falsas, que hacían referencia a sentencias inexistente ... (https://incidentdatabase.ai/cite/1920#8837)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://websitedc.s3.amazonaws.com/documents/1771188875411.pdf",
-    "title": "Auto de 10 de febrero de 2026, recurso de apelación 140/2025",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "ANTECEDENTES DE HECHO PRIMERO. En el fundamento cuarto de la sentencia de esta Sala, recaída en el rollo de apelación 140/2025, dijimos lo siguiente: En el fundamento segundo hemos dejado constancia de una cita espuria detectada en el esc ... (https://incidentdatabase.ai/cite/1920#8836)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.europapress.es/islas-canarias/noticia-tsjc-investigara-si-abogado-cito-sentencias-inexistentes-sugeridas-inteligencia-artificial-20260105121729.html",
-    "title": "El TSJC investigará si un abogado citó sentencias inexistentes sugeridas por inteligencia artificial",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "El Tribunal Superior de Justicia de Canarias (TSJC) ha acordado investigar una posible falta a la buena fe procesal de un abogado que presentó un recurso de apelación en el que citaba jurisprudencia e informes oficiales inexistentes presunt ... (https://incidentdatabase.ai/cite/1920#8835)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-superior-justicia-sala-lo-civil-y-penal-20-12-25-840738701",
-    "title": "Sentencia Penal 126/2025 Tribunal Superior de Justicia de Canarias . Sala de lo Civil y Penal, Rec. 140/2025 de 20 de diciembre del 2025",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "Encabezamiento Visto el recurso de apelación n.º 0000140/2025 de esta Sala, correspondiente al procedimiento sumario ordinario 0000885/2022 del Juzgado de Instrucción n.º 2 de Santa Cruz de Tenerife, en el que por la Sección Segunda de la ... (https://incidentdatabase.ai/cite/1920#8834)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://www.iberley.es/noticias/sancionan-un-abogado-uso-negligente-ia-36075",
-    "title": "Sancionan a un abogado por el uso negligente de la IA",
-    "source": "AI Incident Database",
-    "published": "2026-12-27",
-    "snippet": "El Tribunal Superior de Justicia de Canarias a través de un auto de 10 de febrero de 2026 en relación con un recurso de apelación en el que se detectaron múltiples irregularidades en las citas jurisprudenciales incluidas en el escrito proce ... (https://incidentdatabase.ai/cite/1920#8838)",
-    "feedId": "ai-incident-database",
-    "fetchedAt": "2026-12-29T07:00:23.534Z"
-  },
-  {
-    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-    "title": "The bitter lesson of biology: Compute doesn’t always win",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 319 # Comments: 344",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 196 # Comments: 50",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://gaissmai.github.io/bart/",
-    "title": "How BART Works",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 25 # Comments: 15",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://moonotype.jross.dev/",
-    "title": "Moonotype: A font that runs Lua",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 94 # Comments: 17",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://namios.dev/",
-    "title": "Simpler, Faster, Alternative to Nix",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 340 # Comments: 176",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=51061881",
-    "title": "Tell HN: Everyone is building something and no one is using anything",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is…",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-    "title": "Quoting Sholto Douglas, Anthropic",
-    "source": "Simon Willison's Weblog",
-    "published": "2026-12-26",
-    "snippet": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you…",
-    "feedId": "simon-willison",
-    "fetchedAt": "2026-12-27T04:39:11.102Z"
-  },
-  {
-    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-    "title": "The Art of the Holzhausen",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 43 # Comments: 10",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "source": "TechCrunch AI",
-    "published": "2026-12-26",
-    "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-    "feedId": "techcrunch-ai",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "source": "TechCrunch AI",
-    "published": "2026-12-26",
-    "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    "feedId": "techcrunch-ai",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
-    "title": "METR at Anthropic: The Misalignment Report",
-    "source": "Don't Worry About the Vase (Zvi Mowshowitz)",
-    "published": "2026-12-26",
-    "snippet": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
-    "feedId": "zvi",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://ukpirateradio.co.uk/",
-    "title": "UK Pirate Radio – Archive of British pirate radio stations",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 151 # Comments: 42",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.chinatalk.media/p/tibet",
-    "title": "Tibet",
-    "source": "ChinaTalk",
-    "published": "2026-12-26",
-    "snippet": "A modern history",
-    "feedId": "chinatalk",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "title": "London's facial recognition cameras blur the lines between security and privacy",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 151 # Comments: 164",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
-    "title": "🔮 Why AI might reverse the science slowdown",
-    "source": "Exponential View (Azeem Azhar)",
-    "published": "2026-12-26",
-    "snippet": "Silos, slow experiments and complexity are holding discovery back.",
-    "feedId": "exponential-view",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
-    "title": "Mexico’s drive to build a chip sector on back of AI boom",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-26",
-    "snippet": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
-    "title": "Amazon falls further behind Starlink in satellite internet race",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-26",
-    "snippet": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
-    "title": "Luxury yachts prove no safe harbour from cyber attack",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-26",
-    "snippet": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d",
-    "title": "The evolution of music mogul Lyor Cohen",
-    "source": "Financial Times Technology (headlines)",
-    "published": "2026-12-26",
-    "snippet": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
-    "feedId": "ft-technology",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 138 # Comments: 32",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 80 # Comments: 3",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 279 # Comments: 68",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-    "title": "Reflections on Gandhi (1949)",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL: https://news.ycombinator.com/item?id=51067022 Points: 48 # Comments: 27",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-12-26-26-striking-findings/",
-    "title": "⚡Striking findings from 2026",
-    "source": "Pew Research Center",
-    "published": "2026-12-26",
-    "snippet": "Weekly Roundup The latest findings from Pew Research Center · Subscribe ↗ Pew Research Center data provided context for some of the biggest news stories of 2026, including the rapid advancement of AI, the rise of prediction markets and Democrats’ sweeping election victories. Here are five charts…",
-    "feedId": "pew-research",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-    "source": "Hacker News front page",
-    "published": "2026-12-26",
-    "snippet": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 163 # Comments: 76",
-    "feedId": "hn-frontpage",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261225/p15",
-    "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates — Not so long ago, anyone with an iPhone and a personality could rack up a decent social-media following and…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261225/p16",
-    "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that hit more than…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p1",
-    "title": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Rafe Rosner-Uddin / Financial Times : Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites — Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue Origin — Amazon is…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p2",
-    "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Bloomberg : Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p3",
-    "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Lara O'Reilly / Business Insider : Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offered a rare peek…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p4",
-    "title": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Josh Spero / Financial Times : Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail — Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p5",
-    "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Wall Street Journal : A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is the flirty message…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p6",
-    "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more — For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p7",
-    "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p8",
-    "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated — Surveys show more are using generative AI tools for promotional materials — but customers…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
-  },
-  {
-    "url": "https://www.techmeme.com/261226/p9",
-    "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
-    "source": "Techmeme",
-    "published": "2026-12-26",
-    "snippet": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry — Traditionally over the holiday season I tend to take some time out and catch up on all…",
-    "feedId": "techmeme",
-    "fetchedAt": "2026-12-27T04:38:44.616Z"
   }
 ]

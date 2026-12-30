@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T07:03:45.004Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:04:23.517Z",
   "official": {
     "steady": 0.55,
     "acceleration": 0.2,
     "turbulence": 0.25
   },
   "provisional": {
-    "steady": 0.549987,
-    "acceleration": 0.199957,
-    "turbulence": 0.250056
+    "steady": 0.550193,
+    "acceleration": 0.200204,
+    "turbulence": 0.249603
   },
   "questions": [
     {
       "id": "Q001",
       "official": 0.446,
-      "provisional": 0.446
+      "provisional": 0.4462
     },
     {
       "id": "Q002",
       "official": 0.8605,
-      "provisional": 0.8605
+      "provisional": 0.8606
     },
     {
       "id": "Q003",
       "official": 0.2765,
-      "provisional": 0.2765
+      "provisional": 0.2763
     },
     {
       "id": "Q004",
       "official": 0.636,
-      "provisional": 0.636
+      "provisional": 0.6361
     },
     {
       "id": "Q005",
@@ -55,7 +55,7 @@
     {
       "id": "Q009",
       "official": 0.374,
-      "provisional": 0.374
+      "provisional": 0.3741
     },
     {
       "id": "Q010",
@@ -70,7 +70,7 @@
     {
       "id": "Q012",
       "official": 0.579,
-      "provisional": 0.579
+      "provisional": 0.5791
     },
     {
       "id": "Q013",
@@ -80,12 +80,12 @@
     {
       "id": "Q014",
       "official": 0.2035,
-      "provisional": 0.2035
+      "provisional": 0.2036
     },
     {
       "id": "Q015",
       "official": 0.3475,
-      "provisional": 0.3475
+      "provisional": 0.3476
     },
     {
       "id": "Q016",
@@ -95,7 +95,7 @@
     {
       "id": "Q017",
       "official": 0.546,
-      "provisional": 0.546
+      "provisional": 0.5461
     },
     {
       "id": "Q018",
@@ -105,22 +105,22 @@
     {
       "id": "Q019",
       "official": 0.411,
-      "provisional": 0.411
+      "provisional": 0.4109
     },
     {
       "id": "Q020",
       "official": 0.2245,
-      "provisional": 0.2245
+      "provisional": 0.2244
     },
     {
       "id": "Q021",
       "official": 0.314,
-      "provisional": 0.314
+      "provisional": 0.3139
     },
     {
       "id": "Q022",
       "official": 0.512,
-      "provisional": 0.512
+      "provisional": 0.5119
     },
     {
       "id": "Q023",
@@ -130,7 +130,7 @@
     {
       "id": "Q024",
       "official": 0.345,
-      "provisional": 0.345
+      "provisional": 0.3449
     },
     {
       "id": "Q025",
@@ -150,42 +150,42 @@
     {
       "id": "Q029",
       "official": 0.3825,
-      "provisional": 0.3825
+      "provisional": 0.3826
     },
     {
       "id": "Q030",
       "official": 0.5305,
-      "provisional": 0.5305
+      "provisional": 0.5306
     },
     {
       "id": "Q031",
       "official": 0.1985,
-      "provisional": 0.1985
+      "provisional": 0.1984
     },
     {
       "id": "Q032",
       "official": 0.1215,
-      "provisional": 0.1215
+      "provisional": 0.1214
     },
     {
       "id": "Q033",
       "official": 0.4575,
-      "provisional": 0.4575
+      "provisional": 0.4576
     },
     {
       "id": "Q034",
       "official": 0.435,
-      "provisional": 0.435
+      "provisional": 0.4351
     },
     {
       "id": "Q035",
       "official": 0.4235,
-      "provisional": 0.4235
+      "provisional": 0.4236
     },
     {
       "id": "Q036",
       "official": 0.475,
-      "provisional": 0.475
+      "provisional": 0.4751
     },
     {
       "id": "Q037",
@@ -195,27 +195,27 @@
     {
       "id": "Q038",
       "official": 0.5665,
-      "provisional": 0.5665
+      "provisional": 0.5666
     },
     {
       "id": "Q039",
       "official": 0.54,
-      "provisional": 0.54
+      "provisional": 0.5401
     },
     {
       "id": "Q041",
       "official": 0.506,
-      "provisional": 0.506
+      "provisional": 0.5061
     },
     {
       "id": "Q043",
       "official": 0.565,
-      "provisional": 0.565
+      "provisional": 0.5651
     },
     {
       "id": "Q044",
       "official": 0.8025,
-      "provisional": 0.8025
+      "provisional": 0.8026
     },
     {
       "id": "Q046",
@@ -230,17 +230,17 @@
     {
       "id": "Q040",
       "official": 0.1835,
-      "provisional": 0.1835
+      "provisional": 0.1834
     },
     {
       "id": "Q042",
       "official": 0.474,
-      "provisional": 0.474
+      "provisional": 0.4741
     },
     {
       "id": "Q045",
       "official": 0.4135,
-      "provisional": 0.4135
+      "provisional": 0.4134
     },
     {
       "id": "Q047",
@@ -260,32 +260,32 @@
     {
       "id": "Q050",
       "official": 0.435,
-      "provisional": 0.435
+      "provisional": 0.4352
     },
     {
       "id": "Q051",
       "official": 0.4525,
-      "provisional": 0.4525
+      "provisional": 0.4526
     },
     {
       "id": "Q052",
       "official": 0.5325,
-      "provisional": 0.5325
+      "provisional": 0.5326
     },
     {
       "id": "Q053",
       "official": 0.54,
-      "provisional": 0.54
+      "provisional": 0.5399
     },
     {
       "id": "Q054",
       "official": 0.2485,
-      "provisional": 0.2485
+      "provisional": 0.2483
     },
     {
       "id": "Q055",
       "official": 0.3325,
-      "provisional": 0.3325
+      "provisional": 0.3326
     }
   ],
   "indicatorStatus": [
@@ -512,33 +512,33 @@
     {
       "indicatorId": "nasdaq-100",
       "latest": {
-        "date": "2026-12-28",
-        "value": 27924.63,
+        "date": "2026-12-29",
+        "value": 27755.77,
         "source": "https://fred.stlouisfed.org/series/NASDAQ100",
         "method": "fetch",
-        "recordedAt": "2026-12-29T07:00:23.542Z"
+        "recordedAt": "2026-12-30T07:00:41.165Z"
       },
       "closestScenario": "turbulence",
       "zScores": {
-        "steady": -0.072,
-        "acceleration": -0.088,
-        "turbulence": 0.005
+        "steady": -0.191,
+        "acceleration": -0.211,
+        "turbulence": -0.095
       }
     },
     {
       "indicatorId": "hy-credit-spread",
       "latest": {
-        "date": "2026-12-24",
-        "value": 3.53,
+        "date": "2026-12-28",
+        "value": 3.52,
         "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
         "method": "fetch",
-        "recordedAt": "2026-12-29T07:00:23.542Z"
+        "recordedAt": "2026-12-30T07:00:41.165Z"
       },
       "closestScenario": "acceleration",
       "zScores": {
-        "steady": -0.067,
-        "acceleration": -0.064,
-        "turbulence": -0.085
+        "steady": -0.095,
+        "acceleration": -0.077,
+        "turbulence": -0.183
       }
     },
     {
@@ -584,17 +584,17 @@
     {
       "indicatorId": "sf-home-price-yoy",
       "latest": {
-        "date": "2026-09-01",
-        "value": 3.7102,
+        "date": "2026-10-01",
+        "value": 4.1492,
         "source": "https://fred.stlouisfed.org/series/SFXRSA",
         "method": "fetch",
-        "recordedAt": "2026-12-27T04:45:44.800Z"
+        "recordedAt": "2026-12-30T07:00:41.165Z"
       },
-      "closestScenario": "steady",
+      "closestScenario": "acceleration",
       "zScores": {
-        "steady": 0,
-        "acceleration": 0,
-        "turbulence": 0
+        "steady": 0.299,
+        "acceleration": 0.208,
+        "turbulence": 0.434
       }
     },
     {
