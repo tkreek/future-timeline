@@ -12,12 +12,6 @@
 # indicators/questions link to ids in model/indicators.yaml and model/questions.yaml.
 
 releases:
-  - date: "2026-12-31"
-    name: Census Business Trends and Outlook Survey biweekly release (est.)
-    source: Census Bureau
-    url: https://www.census.gov/programs-surveys/btos.html
-    indicators: [btos-ai-use-rate]
-    questions: []
   - date: "2027-01-05"
     name: JOLTS (Nov 2026)
     source: BLS
@@ -35,6 +29,12 @@ releases:
     source: "Challenger, Gray & Christmas"
     url: https://www.challengergray.com/blog/2027-challenger-report-release-dates/
     indicators: [challenger-ai-job-cuts-ytd]
+    questions: []
+  - date: "2027-01-07"
+    name: Census Business Trends and Outlook Survey biweekly release
+    source: Census Bureau
+    url: https://www.census.gov/programs-surveys/btos.html
+    indicators: [btos-ai-use-rate]
     questions: []
   - date: "2027-01-08"
     name: Employment Situation (Dec 2026)
