@@ -1,0 +1,14 @@
+{
+  "id": "eci-open-weight-gap",
+  "updatedAt": "2027-01-01T07:06:50.483Z",
+  "points": [
+    {
+      "date": "2026-12-21",
+      "value": 16.46,
+      "source": "https://epoch.ai/data/eci_scores.csv",
+      "method": "manual",
+      "recordedAt": "2027-01-01T07:06:50.483Z",
+      "note": "177.67 (GPT-Ada) minus 161.21 (Kimi K3.1 Pro); CSV read 2027-01-01"
+    }
+  ]
+}

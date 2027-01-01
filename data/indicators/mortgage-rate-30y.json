@@ -1,6 +1,6 @@
 {
   "id": "mortgage-rate-30y",
-  "updatedAt": "2026-12-31T07:00:30.631Z",
+  "updatedAt": "2027-01-01T07:00:16.347Z",
   "points": [
     {
       "date": "2019-01-03",
@@ -2920,6 +2920,13 @@
       "source": "https://fred.stlouisfed.org/series/MORTGAGE30US",
       "method": "fetch",
       "recordedAt": "2026-12-27T04:45:44.800Z"
+    },
+    {
+      "date": "2026-12-31",
+      "value": 7.25,
+      "source": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+      "method": "fetch",
+      "recordedAt": "2027-01-01T07:00:16.347Z"
     }
   ]
 }
